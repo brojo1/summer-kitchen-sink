@@ -26,3 +26,4 @@ config/collapsiblegroups/
 # Website files (GitHub Pages), not part of the pack (2026-12-18)
 /index.html
 downloads/
+.gitattributes
