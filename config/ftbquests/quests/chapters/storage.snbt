@@ -1,0 +1,783 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "storage"
+	group: ""
+	icon: {
+		count: 1
+		id: "sophisticatedbackpacks:backpack"
+	}
+	id: "03225CA1F1684E60"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3BC36A837690BB05"
+			rewards: [
+				{
+					id: "01902337E1B0C0E7"
+					table_id: 2598951015577484365L
+					type: "random"
+				}
+				{
+					id: "1F14FBFB4EF86379"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6713DD40D1BECD86"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3BC36A837690BB05"
+				"4692ACED437B6A56"
+			]
+			id: "3890E894C4C3B58D"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "4585B189AA80CA6E"
+					table_id: 2598951015577484365L
+					type: "random"
+				}
+				{
+					id: "58F95AAA5209DCFC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					id: "7E60A51C67977DF5"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:iron_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3890E894C4C3B58D"
+				"4692ACED437B6A56"
+			]
+			id: "273BD4966D6F678A"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "64D728A1D18DC972"
+					table_id: 8167895015987471853L
+					type: "random"
+				}
+				{
+					id: "5978B80A5CF517CC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2A8A29EE15FB44BC"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:gold_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"273BD4966D6F678A"
+				"4692ACED437B6A56"
+			]
+			id: "148D384CA7147B49"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "4D571331C6FD3304"
+					table_id: 4723546023172694418L
+					type: "random"
+				}
+				{
+					id: "4A7A32ABF66EB284"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					id: "3C9BC96319F62607"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:diamond_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"148D384CA7147B49"
+				"4692ACED437B6A56"
+			]
+			id: "5FD3AF61314A0392"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "18ECA4E371C2B5FC"
+					table_id: 4723546023172694418L
+					type: "random"
+				}
+				{
+					id: "0680B4821E4307AA"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "41FC8EB72D7DE5F2"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:netherite_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3BC36A837690BB05"
+				"4692ACED437B6A56"
+			]
+			id: "4454E27E019E6FB3"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "01983655B36D51F3"
+					table_id: 2598951015577484365L
+					type: "random"
+				}
+				{
+					id: "30C62D94ECFA8277"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [
+				{
+					id: "74557D262E6FCA26"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:pickup_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3890E894C4C3B58D"
+				"4692ACED437B6A56"
+			]
+			id: "01876E74D39E59B5"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "790C033E0F1062F8"
+					table_id: 2598951015577484365L
+					type: "random"
+				}
+				{
+					id: "360BE1DA7DCF3D6C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					id: "3A37F67E8A6DD7C9"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:magnet_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3890E894C4C3B58D"
+				"4692ACED437B6A56"
+			]
+			id: "7A84B4D813D1493B"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "7865C4504852FA14"
+					table_id: 2598951015577484365L
+					type: "random"
+				}
+				{
+					id: "2E07A2D37F5BB897"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [
+				{
+					id: "41F1F5E6C0CB2F1A"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:crafting_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"273BD4966D6F678A"
+				"4692ACED437B6A56"
+			]
+			id: "2041C0B3E84410E6"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "1C0746682F6D52B7"
+					table_id: 8167895015987471853L
+					type: "random"
+				}
+				{
+					id: "75966267FBEE92A5"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					id: "06E69D7A9A8EE08B"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_1"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"273BD4966D6F678A"
+				"4692ACED437B6A56"
+			]
+			id: "56F51DF5B19680B3"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "546B6190FCFE212B"
+					table_id: 8167895015987471853L
+					type: "random"
+				}
+				{
+					id: "7AE30B5B5F36D0D5"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0A313AC9A1AD3CD7"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:feeding_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"148D384CA7147B49"
+				"4692ACED437B6A56"
+			]
+			id: "6886C4F2914AE5D1"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "21F07A4095B81374"
+					table_id: 4723546023172694418L
+					type: "random"
+				}
+				{
+					id: "411A1D4938F982C6"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					id: "45DEBEC3649CA8F6"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:auto_smelting_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"148D384CA7147B49"
+				"4692ACED437B6A56"
+			]
+			id: "0221608A94BADD30"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "7EC347094C426FA6"
+					table_id: 4723546023172694418L
+					type: "random"
+				}
+				{
+					id: "231661337532DC45"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					id: "290A888B86BF7EA5"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:tool_swapper_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			id: "2FE49380577CF815"
+			rewards: [
+				{
+					id: "73B1BD2888FEBCC2"
+					table_id: 2598951015577484365L
+					type: "random"
+				}
+				{
+					id: "51580F66CDC8E7AB"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "03AAFD84F7023E29"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:chest"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"2FE49380577CF815"
+				"4692ACED437B6A56"
+			]
+			id: "39F6C56AB74D2451"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "14CE4E97CBD16AA6"
+					table_id: 2598951015577484365L
+					type: "random"
+				}
+				{
+					id: "3E16B052D4FC84AD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					id: "0E76556A1D1441BF"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:basic_to_iron_tier_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"39F6C56AB74D2451"
+				"4692ACED437B6A56"
+			]
+			id: "49E0E8E25A7D85C8"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "23E24BA4DD174555"
+					table_id: 8167895015987471853L
+					type: "random"
+				}
+				{
+					id: "7F8DEF205F7279E0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					id: "753E0C8EC8BC36B1"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:limited_barrel_1"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"49E0E8E25A7D85C8"
+				"4692ACED437B6A56"
+			]
+			id: "411DB39A34318F14"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "3CA8339780E885A0"
+					table_id: 4723546023172694418L
+					type: "random"
+				}
+				{
+					id: "32290BF85DEF95B2"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					id: "4810C141BCD10890"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			id: "19417659C1B8047A"
+			rewards: [
+				{
+					id: "6A762315EEC54248"
+					table_id: 2598951015577484365L
+					type: "random"
+				}
+				{
+					id: "50EB817AAC302B27"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 4L
+					id: "29F8F0E595009F3F"
+					item: {
+						count: 1
+						id: "functionalstorage:oak_1"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"19417659C1B8047A"
+				"4692ACED437B6A56"
+			]
+			id: "782AE850887003FB"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "78525BD952141EE4"
+					table_id: 2598951015577484365L
+					type: "random"
+				}
+				{
+					id: "5E0077208B429A43"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					id: "2F1435161230FE45"
+					item: {
+						count: 1
+						id: "functionalstorage:compacting_drawer"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"782AE850887003FB"
+				"4692ACED437B6A56"
+			]
+			id: "77F1D9BCCDAAADDE"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "60C7F0186E20B6BB"
+					table_id: 8167895015987471853L
+					type: "random"
+				}
+				{
+					id: "566672B39388F151"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					id: "63B0438EAB1188F6"
+					item: {
+						count: 1
+						id: "functionalstorage:copper_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"77F1D9BCCDAAADDE"
+				"4692ACED437B6A56"
+			]
+			id: "0EE6DC7C6E8D2A46"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "6988E7ED8C2A852F"
+					table_id: 4723546023172694418L
+					type: "random"
+				}
+				{
+					id: "678B3652A8F01948"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					id: "0D4C5E787A8D24E7"
+					item: {
+						count: 1
+						id: "functionalstorage:storage_controller"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 6.5d
+		}
+		{
+			id: "243DE12B3FF3DF8B"
+			rewards: [
+				{
+					id: "4BD5D70E22AC3B11"
+					table_id: 2598951015577484365L
+					type: "random"
+				}
+				{
+					id: "4D4E2B9433F35A6B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7C021A04791A505E"
+					item: {
+						count: 1
+						id: "dankstorage:dank_1"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"243DE12B3FF3DF8B"
+				"4692ACED437B6A56"
+			]
+			id: "29E9FF5987C6D09B"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "69EBF4DD0EB2A6A5"
+					table_id: 2598951015577484365L
+					type: "random"
+				}
+				{
+					id: "36C4F9DBB581AC5A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			tasks: [
+				{
+					id: "2AC2720EE120F04F"
+					item: {
+						count: 1
+						id: "dankstorage:dank_3"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"243DE12B3FF3DF8B"
+				"4692ACED437B6A56"
+			]
+			id: "51CE552249AC14DA"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "1F78A0D041760983"
+					table_id: 2598951015577484365L
+					type: "random"
+				}
+				{
+					id: "5855FDCD030BD583"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					id: "73DC1344550AB66F"
+					item: {
+						count: 1
+						id: "enderstorage:ender_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"51CE552249AC14DA"
+				"4692ACED437B6A56"
+			]
+			id: "6615BBACC68CED2E"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "4920DACED48FE1BC"
+					table_id: 2598951015577484365L
+					type: "random"
+				}
+				{
+					id: "7CD6DBB499C52518"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [
+				{
+					id: "7596971063CF7ABF"
+					item: {
+						count: 1
+						id: "enderstorage:ender_pouch"
+					}
+					type: "item"
+				}
+				{
+					id: "4E9B7475372155D4"
+					item: {
+						count: 1
+						id: "enderstorage:ender_tank"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 10.5d
+		}
+	]
+}

@@ -1,0 +1,60 @@
+{
+  "experience_per_level": {
+    "type": "expression",
+    "data": {
+      "expression": "60 + level * 40"
+    }
+  },
+  "level_limit": 22,
+  "sources": [
+    {
+      "type": "puffish_skills:deal_damage",
+      "data": {
+        "variables": {
+          "magic": {
+            "operations": [
+              {
+                "type": "get_damage_source"
+              },
+              {
+                "type": "puffish_skills:is_magic"
+              }
+            ]
+          },
+          "dmg": {
+            "operations": [
+              {
+                "type": "get_dealt_damage"
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "magic",
+            "expression": "min(dmg, 40) * 1.5"
+          }
+        ],
+        "anti_farming_per_entity": {
+          "limit_per_entity": 20,
+          "reset_after_seconds": 300
+        }
+      }
+    },
+    {
+      "type": "puffish_skills:enchant_item",
+      "data": {
+        "variables": {
+          "lv": {
+            "operations": [
+              {
+                "type": "get_levels"
+              }
+            ]
+          }
+        },
+        "experience": "lv * 3"
+      }
+    }
+  ]
+}

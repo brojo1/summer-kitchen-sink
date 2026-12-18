@@ -1,0 +1,112 @@
+{
+	id: "3F0FD769C798A4D3"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{
+			count: 4
+			id: "79F326DB3890754A"
+			item: {
+				count: 1
+				id: "silentgear:crimson_iron_ingot"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "6126BEB86369AFC9"
+			item: {
+				count: 1
+				id: "silentgear:azure_silver_ingot"
+			}
+			weight: 6.81f
+		}
+		{
+			count: 8
+			id: "59466DA2648C98B9"
+			item: {
+				count: 1
+				id: "silentgear:blueprint_paper"
+			}
+			weight: 10.29f
+		}
+		{
+			count: 8
+			id: "16992BAFB846FCAC"
+			item: {
+				count: 1
+				id: "silentgear:template_board"
+			}
+			weight: 8.76f
+		}
+		{
+			id: "4D272650FDC68FC4"
+			item: {
+				count: 1
+				id: "silentgear:sturdy_repair_kit"
+			}
+			weight: 6.62f
+		}
+		{
+			count: 8
+			id: "72CCC56FB9394409"
+			item: {
+				count: 1
+				id: "apotheosis:gem_dust"
+			}
+			weight: 15.02f
+		}
+		{
+			count: 2
+			id: "54E14DF759FE0EE8"
+			item: {
+				count: 1
+				id: "apotheosis:mysterious_scrap_metal"
+			}
+			weight: 10.65f
+		}
+		{
+			id: "41023673714362E5"
+			item: {
+				count: 1
+				id: "apotheosis:sigil_of_socketing"
+			}
+			weight: 7.25f
+		}
+		{
+			id: "28AD2DB606ADB689"
+			item: {
+				count: 1
+				id: "apotheosis:sigil_of_enhancement"
+			}
+			weight: 5.48f
+		}
+		{
+			count: 16
+			id: "6E41CBAE694D1F3D"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 24.87f
+		}
+		{
+			count: 16
+			id: "72E2F3B6E46E1644"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			weight: 28.21f
+		}
+		{
+			count: 4
+			id: "783DDA1CED1FBEC2"
+			item: {
+				count: 1
+				id: "allthemodium:allthemodium_nugget"
+			}
+			weight: 12.0f
+		}
+	]
+}

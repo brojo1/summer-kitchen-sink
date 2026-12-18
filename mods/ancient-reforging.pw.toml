@@ -1,0 +1,13 @@
+name = "Ancient Reforging"
+filename = "ancientreforging-1.8.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/S8F0jey8/versions/WmeRPRXI/ancientreforging-1.8.6.jar"
+hash-format = "sha512"
+hash = "9102fe6dbb41c3d324dfb0b516de626b442d3e9d693009d6157b5329c69856bfadb862a3350d0f2d9d7465f55e02a15a9616258d627529d6ccf07e90e2a0194a"
+
+[update]
+[update.modrinth]
+mod-id = "S8F0jey8"
+version = "WmeRPRXI"

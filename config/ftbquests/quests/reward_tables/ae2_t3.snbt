@@ -1,0 +1,104 @@
+{
+	id: "2DDD03B241CAE714"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{
+			count: 16
+			id: "63B654DBCB1CDBB7"
+			item: {
+				count: 1
+				id: "ae2:certus_quartz_crystal"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "2D8F487D51F3FE30"
+			item: {
+				count: 1
+				id: "ae2:fluix_crystal"
+			}
+			weight: 10.56f
+		}
+		{
+			count: 16
+			id: "30B02AD79036F466"
+			item: {
+				count: 1
+				id: "ae2:silicon"
+			}
+			weight: 13.93f
+		}
+		{
+			count: 4
+			id: "3186AFF1CFB8582D"
+			item: {
+				count: 1
+				id: "ae2:logic_processor"
+			}
+			weight: 13.78f
+		}
+		{
+			count: 4
+			id: "59E8782FD6A1BFFD"
+			item: {
+				count: 1
+				id: "ae2:calculation_processor"
+			}
+			weight: 18.19f
+		}
+		{
+			count: 4
+			id: "5386CED4D7286CE2"
+			item: {
+				count: 1
+				id: "ae2:engineering_processor"
+			}
+			weight: 24.0f
+		}
+		{
+			count: 16
+			id: "747BAD03DB17E4E3"
+			item: {
+				count: 1
+				id: "ae2:fluix_smart_cable"
+			}
+			weight: 31.67f
+		}
+		{
+			id: "3E7930056BF21AB5"
+			item: {
+				count: 1
+				id: "ae2:cell_component_4k"
+			}
+			weight: 27.86f
+		}
+		{
+			id: "6C8C48D772236328"
+			item: {
+				count: 1
+				id: "ae2:cell_component_16k"
+			}
+			weight: 18.38f
+		}
+		{
+			count: 8
+			id: "1D1D6D7FF7D99F26"
+			item: {
+				count: 1
+				id: "ae2:charged_certus_quartz_crystal"
+			}
+			weight: 60.63f
+		}
+		{
+			count: 2
+			id: "0AB7EDA97CFA0AA4"
+			item: {
+				count: 1
+				id: "megacells:sky_steel_ingot"
+			}
+			weight: 32.0f
+		}
+	]
+}

@@ -1,0 +1,13 @@
+name = "Infinite Water Block"
+filename = "infinitewaterblock-1.0-SNAPSHOT.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "671f08d627d32cb11bc1fa1cea3a00bf5bd3da24"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6999891
+project-id = 1347612

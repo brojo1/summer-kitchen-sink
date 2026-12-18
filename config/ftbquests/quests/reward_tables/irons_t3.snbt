@@ -1,0 +1,111 @@
+{
+	id: "783D941F6DE32E06"
+	loot_size: 1
+	order_index: 26
+	rewards: [
+		{
+			count: 16
+			id: "50092F4A9A82AE14"
+			item: {
+				count: 1
+				id: "irons_spellbooks:arcane_essence"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "07919AE5CC220163"
+			item: {
+				count: 1
+				id: "irons_spellbooks:common_ink"
+			}
+			weight: 10.29f
+		}
+		{
+			count: 2
+			id: "20F563095D779802"
+			item: {
+				count: 1
+				id: "irons_spellbooks:uncommon_ink"
+			}
+			weight: 9.93f
+		}
+		{
+			id: "598A54B13E8A7F7B"
+			item: {
+				count: 1
+				id: "irons_spellbooks:rare_ink"
+			}
+			weight: 8.52f
+		}
+		{
+			count: 2
+			id: "574EAC3789D8FF06"
+			item: {
+				count: 1
+				id: "irons_spellbooks:blank_rune"
+			}
+			weight: 16.44f
+		}
+		{
+			id: "33A98B4EA8EFFA59"
+			item: {
+				count: 1
+				id: "irons_spellbooks:upgrade_orb"
+			}
+			weight: 14.11f
+		}
+		{
+			count: 2
+			id: "3F36D43BF6815C29"
+			item: {
+				count: 1
+				id: "irons_spellbooks:mithril_scrap"
+			}
+			weight: 18.15f
+		}
+		{
+			count: 4
+			id: "46BBD3B0D973E389"
+			item: {
+				count: 1
+				id: "irons_spellbooks:cinder_essence"
+			}
+			weight: 29.19f
+		}
+		{
+			id: "46DB964AF483219A"
+			item: {
+				count: 1
+				id: "irons_spellbooks:arcane_ingot"
+			}
+			weight: 22.53f
+		}
+		{
+			count: 2
+			id: "55B90CA9CE686CD7"
+			item: {
+				count: 1
+				id: "irons_jewelry:garnet"
+			}
+			weight: 38.66f
+		}
+		{
+			count: 2
+			id: "77611A47453AE528"
+			item: {
+				count: 1
+				id: "irons_jewelry:moonstone"
+			}
+			weight: 49.74f
+		}
+		{
+			id: "393067BC0CC3CC64"
+			item: {
+				count: 1
+				id: "irons_spellbooks:epic_ink"
+			}
+			weight: 32.0f
+		}
+	]
+}

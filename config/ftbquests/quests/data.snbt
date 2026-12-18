@@ -1,0 +1,14 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	default_reward_team: false
+	drop_loot_crates: false
+	emergency_items_cooldown: 300
+	loot_crate_no_drop: {
+		boss: 4000
+		monster: 600
+		passive: 4000
+	}
+	progression_mode: "flexible"
+	title: "Summer Kitchen Sink"
+}

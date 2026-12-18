@@ -1,0 +1,333 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "root",
+    "root": true
+  },
+  "core_0": {
+    "x": 0,
+    "y": -62,
+    "definition": "core_0"
+  },
+  "core_1": {
+    "x": 54,
+    "y": -31,
+    "definition": "core_1"
+  },
+  "core_2": {
+    "x": 54,
+    "y": 31,
+    "definition": "core_2"
+  },
+  "core_3": {
+    "x": 0,
+    "y": 62,
+    "definition": "core_3"
+  },
+  "core_4": {
+    "x": -54,
+    "y": 31,
+    "definition": "core_4"
+  },
+  "core_5": {
+    "x": -54,
+    "y": -31,
+    "definition": "core_5"
+  },
+  "ironhide_entry": {
+    "x": 0,
+    "y": -115,
+    "definition": "ironhide_entry"
+  },
+  "ironhide_a1": {
+    "x": -26,
+    "y": -158,
+    "definition": "ironhide_a1"
+  },
+  "ironhide_a2": {
+    "x": -26,
+    "y": -198,
+    "definition": "ironhide_a2"
+  },
+  "ironhide_b1": {
+    "x": 26,
+    "y": -158,
+    "definition": "ironhide_b1"
+  },
+  "ironhide_b2": {
+    "x": 26,
+    "y": -198,
+    "definition": "ironhide_b2"
+  },
+  "ironhide_b3": {
+    "x": 26,
+    "y": -238,
+    "definition": "ironhide_b3"
+  },
+  "ironhide_keystone": {
+    "x": 0,
+    "y": -285,
+    "definition": "ironhide_keystone"
+  },
+  "ironhide_ma1": {
+    "x": -26,
+    "y": -330,
+    "definition": "ironhide_ma1"
+  },
+  "ironhide_ma2": {
+    "x": -26,
+    "y": -370,
+    "definition": "ironhide_ma2"
+  },
+  "ironhide_ma3": {
+    "x": -26,
+    "y": -410,
+    "definition": "ironhide_ma3"
+  },
+  "ironhide_ma4": {
+    "x": -26,
+    "y": -450,
+    "definition": "ironhide_ma4"
+  },
+  "ironhide_mb1": {
+    "x": 26,
+    "y": -330,
+    "definition": "ironhide_mb1"
+  },
+  "ironhide_mb2": {
+    "x": 26,
+    "y": -370,
+    "definition": "ironhide_mb2"
+  },
+  "ironhide_mb3": {
+    "x": 26,
+    "y": -410,
+    "definition": "ironhide_mb3"
+  },
+  "ironhide_mb4": {
+    "x": 26,
+    "y": -450,
+    "definition": "ironhide_mb4"
+  },
+  "ironhide_capstone": {
+    "x": 0,
+    "y": -500,
+    "definition": "ironhide_capstone"
+  },
+  "ironhide_t1": {
+    "x": 0,
+    "y": -545,
+    "definition": "ironhide_t1"
+  },
+  "ironhide_t2": {
+    "x": 0,
+    "y": -585,
+    "definition": "ironhide_t2"
+  },
+  "ironhide_t3": {
+    "x": 0,
+    "y": -625,
+    "definition": "ironhide_t3"
+  },
+  "scout_entry": {
+    "x": 100,
+    "y": 57,
+    "definition": "scout_entry"
+  },
+  "scout_a1": {
+    "x": 150,
+    "y": 56,
+    "definition": "scout_a1"
+  },
+  "scout_a2": {
+    "x": 184,
+    "y": 76,
+    "definition": "scout_a2"
+  },
+  "scout_a3": {
+    "x": 219,
+    "y": 96,
+    "definition": "scout_a3"
+  },
+  "scout_b1": {
+    "x": 124,
+    "y": 102,
+    "definition": "scout_b1"
+  },
+  "scout_b2": {
+    "x": 158,
+    "y": 122,
+    "definition": "scout_b2"
+  },
+  "scout_b3": {
+    "x": 193,
+    "y": 142,
+    "definition": "scout_b3"
+  },
+  "scout_keystone": {
+    "x": 247,
+    "y": 142,
+    "definition": "scout_keystone"
+  },
+  "scout_ma1": {
+    "x": 299,
+    "y": 142,
+    "definition": "scout_ma1"
+  },
+  "scout_ma2": {
+    "x": 333,
+    "y": 162,
+    "definition": "scout_ma2"
+  },
+  "scout_ma3": {
+    "x": 368,
+    "y": 182,
+    "definition": "scout_ma3"
+  },
+  "scout_ma4": {
+    "x": 403,
+    "y": 202,
+    "definition": "scout_ma4"
+  },
+  "scout_mb1": {
+    "x": 273,
+    "y": 188,
+    "definition": "scout_mb1"
+  },
+  "scout_mb2": {
+    "x": 307,
+    "y": 208,
+    "definition": "scout_mb2"
+  },
+  "scout_mb3": {
+    "x": 342,
+    "y": 228,
+    "definition": "scout_mb3"
+  },
+  "scout_mb4": {
+    "x": 377,
+    "y": 248,
+    "definition": "scout_mb4"
+  },
+  "scout_capstone": {
+    "x": 433,
+    "y": 250,
+    "definition": "scout_capstone"
+  },
+  "scout_t1": {
+    "x": 472,
+    "y": 272,
+    "definition": "scout_t1"
+  },
+  "scout_t2": {
+    "x": 507,
+    "y": 292,
+    "definition": "scout_t2"
+  },
+  "scout_t3": {
+    "x": 541,
+    "y": 312,
+    "definition": "scout_t3"
+  },
+  "forager_entry": {
+    "x": -100,
+    "y": 58,
+    "definition": "forager_entry"
+  },
+  "forager_a1": {
+    "x": -124,
+    "y": 102,
+    "definition": "forager_a1"
+  },
+  "forager_a2": {
+    "x": -158,
+    "y": 122,
+    "definition": "forager_a2"
+  },
+  "forager_a3": {
+    "x": -193,
+    "y": 142,
+    "definition": "forager_a3"
+  },
+  "forager_b1": {
+    "x": -150,
+    "y": 56,
+    "definition": "forager_b1"
+  },
+  "forager_b2": {
+    "x": -184,
+    "y": 76,
+    "definition": "forager_b2"
+  },
+  "forager_b3": {
+    "x": -219,
+    "y": 96,
+    "definition": "forager_b3"
+  },
+  "forager_keystone": {
+    "x": -247,
+    "y": 143,
+    "definition": "forager_keystone"
+  },
+  "forager_ma1": {
+    "x": -273,
+    "y": 188,
+    "definition": "forager_ma1"
+  },
+  "forager_ma2": {
+    "x": -307,
+    "y": 208,
+    "definition": "forager_ma2"
+  },
+  "forager_ma3": {
+    "x": -342,
+    "y": 228,
+    "definition": "forager_ma3"
+  },
+  "forager_ma4": {
+    "x": -377,
+    "y": 248,
+    "definition": "forager_ma4"
+  },
+  "forager_mb1": {
+    "x": -299,
+    "y": 142,
+    "definition": "forager_mb1"
+  },
+  "forager_mb2": {
+    "x": -333,
+    "y": 162,
+    "definition": "forager_mb2"
+  },
+  "forager_mb3": {
+    "x": -368,
+    "y": 182,
+    "definition": "forager_mb3"
+  },
+  "forager_mb4": {
+    "x": -403,
+    "y": 202,
+    "definition": "forager_mb4"
+  },
+  "forager_capstone": {
+    "x": -433,
+    "y": 250,
+    "definition": "forager_capstone"
+  },
+  "forager_t1": {
+    "x": -472,
+    "y": 273,
+    "definition": "forager_t1"
+  },
+  "forager_t2": {
+    "x": -507,
+    "y": 293,
+    "definition": "forager_t2"
+  },
+  "forager_t3": {
+    "x": -541,
+    "y": 313,
+    "definition": "forager_t3"
+  }
+}

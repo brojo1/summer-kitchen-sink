@@ -1,0 +1,338 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "root",
+    "root": true
+  },
+  "core_0": {
+    "x": 0,
+    "y": -62,
+    "definition": "core_0"
+  },
+  "core_1": {
+    "x": 54,
+    "y": -31,
+    "definition": "core_1"
+  },
+  "core_2": {
+    "x": 54,
+    "y": 31,
+    "definition": "core_2"
+  },
+  "core_3": {
+    "x": 0,
+    "y": 62,
+    "definition": "core_3"
+  },
+  "core_4": {
+    "x": -54,
+    "y": 31,
+    "definition": "core_4"
+  },
+  "core_5": {
+    "x": -54,
+    "y": -31,
+    "definition": "core_5"
+  },
+  "battlemage_entry": {
+    "x": 0,
+    "y": -115,
+    "definition": "battlemage_entry"
+  },
+  "battlemage_a1": {
+    "x": -26,
+    "y": -158,
+    "definition": "battlemage_a1"
+  },
+  "battlemage_a2": {
+    "x": -26,
+    "y": -198,
+    "definition": "battlemage_a2"
+  },
+  "battlemage_a3": {
+    "x": -26,
+    "y": -238,
+    "definition": "battlemage_a3"
+  },
+  "battlemage_b1": {
+    "x": 26,
+    "y": -158,
+    "definition": "battlemage_b1"
+  },
+  "battlemage_b2": {
+    "x": 26,
+    "y": -198,
+    "definition": "battlemage_b2"
+  },
+  "battlemage_b3": {
+    "x": 26,
+    "y": -238,
+    "definition": "battlemage_b3"
+  },
+  "battlemage_keystone": {
+    "x": 0,
+    "y": -285,
+    "definition": "battlemage_keystone"
+  },
+  "battlemage_ma1": {
+    "x": -26,
+    "y": -330,
+    "definition": "battlemage_ma1"
+  },
+  "battlemage_ma2": {
+    "x": -26,
+    "y": -370,
+    "definition": "battlemage_ma2"
+  },
+  "battlemage_ma3": {
+    "x": -26,
+    "y": -410,
+    "definition": "battlemage_ma3"
+  },
+  "battlemage_ma4": {
+    "x": -26,
+    "y": -450,
+    "definition": "battlemage_ma4"
+  },
+  "battlemage_mb1": {
+    "x": 26,
+    "y": -330,
+    "definition": "battlemage_mb1"
+  },
+  "battlemage_mb2": {
+    "x": 26,
+    "y": -370,
+    "definition": "battlemage_mb2"
+  },
+  "battlemage_mb3": {
+    "x": 26,
+    "y": -410,
+    "definition": "battlemage_mb3"
+  },
+  "battlemage_mb4": {
+    "x": 26,
+    "y": -450,
+    "definition": "battlemage_mb4"
+  },
+  "battlemage_capstone": {
+    "x": 0,
+    "y": -500,
+    "definition": "battlemage_capstone"
+  },
+  "battlemage_t1": {
+    "x": 0,
+    "y": -545,
+    "definition": "battlemage_t1"
+  },
+  "battlemage_t2": {
+    "x": 0,
+    "y": -585,
+    "definition": "battlemage_t2"
+  },
+  "battlemage_t3": {
+    "x": 0,
+    "y": -625,
+    "definition": "battlemage_t3"
+  },
+  "scholar_entry": {
+    "x": 100,
+    "y": 57,
+    "definition": "scholar_entry"
+  },
+  "scholar_a1": {
+    "x": 150,
+    "y": 56,
+    "definition": "scholar_a1"
+  },
+  "scholar_a2": {
+    "x": 184,
+    "y": 76,
+    "definition": "scholar_a2"
+  },
+  "scholar_a3": {
+    "x": 219,
+    "y": 96,
+    "definition": "scholar_a3"
+  },
+  "scholar_b1": {
+    "x": 124,
+    "y": 102,
+    "definition": "scholar_b1"
+  },
+  "scholar_b2": {
+    "x": 158,
+    "y": 122,
+    "definition": "scholar_b2"
+  },
+  "scholar_b3": {
+    "x": 193,
+    "y": 142,
+    "definition": "scholar_b3"
+  },
+  "scholar_keystone": {
+    "x": 247,
+    "y": 142,
+    "definition": "scholar_keystone"
+  },
+  "scholar_ma1": {
+    "x": 299,
+    "y": 142,
+    "definition": "scholar_ma1"
+  },
+  "scholar_ma2": {
+    "x": 333,
+    "y": 162,
+    "definition": "scholar_ma2"
+  },
+  "scholar_ma3": {
+    "x": 368,
+    "y": 182,
+    "definition": "scholar_ma3"
+  },
+  "scholar_ma4": {
+    "x": 403,
+    "y": 202,
+    "definition": "scholar_ma4"
+  },
+  "scholar_mb1": {
+    "x": 273,
+    "y": 188,
+    "definition": "scholar_mb1"
+  },
+  "scholar_mb2": {
+    "x": 307,
+    "y": 208,
+    "definition": "scholar_mb2"
+  },
+  "scholar_mb3": {
+    "x": 342,
+    "y": 228,
+    "definition": "scholar_mb3"
+  },
+  "scholar_mb4": {
+    "x": 377,
+    "y": 248,
+    "definition": "scholar_mb4"
+  },
+  "scholar_capstone": {
+    "x": 433,
+    "y": 250,
+    "definition": "scholar_capstone"
+  },
+  "scholar_t1": {
+    "x": 472,
+    "y": 272,
+    "definition": "scholar_t1"
+  },
+  "scholar_t2": {
+    "x": 507,
+    "y": 292,
+    "definition": "scholar_t2"
+  },
+  "scholar_t3": {
+    "x": 541,
+    "y": 312,
+    "definition": "scholar_t3"
+  },
+  "chronomancer_entry": {
+    "x": -100,
+    "y": 58,
+    "definition": "chronomancer_entry"
+  },
+  "chronomancer_a1": {
+    "x": -124,
+    "y": 102,
+    "definition": "chronomancer_a1"
+  },
+  "chronomancer_a2": {
+    "x": -158,
+    "y": 122,
+    "definition": "chronomancer_a2"
+  },
+  "chronomancer_a3": {
+    "x": -193,
+    "y": 142,
+    "definition": "chronomancer_a3"
+  },
+  "chronomancer_b1": {
+    "x": -150,
+    "y": 56,
+    "definition": "chronomancer_b1"
+  },
+  "chronomancer_b2": {
+    "x": -184,
+    "y": 76,
+    "definition": "chronomancer_b2"
+  },
+  "chronomancer_b3": {
+    "x": -219,
+    "y": 96,
+    "definition": "chronomancer_b3"
+  },
+  "chronomancer_keystone": {
+    "x": -247,
+    "y": 143,
+    "definition": "chronomancer_keystone"
+  },
+  "chronomancer_ma1": {
+    "x": -273,
+    "y": 188,
+    "definition": "chronomancer_ma1"
+  },
+  "chronomancer_ma2": {
+    "x": -307,
+    "y": 208,
+    "definition": "chronomancer_ma2"
+  },
+  "chronomancer_ma3": {
+    "x": -342,
+    "y": 228,
+    "definition": "chronomancer_ma3"
+  },
+  "chronomancer_ma4": {
+    "x": -377,
+    "y": 248,
+    "definition": "chronomancer_ma4"
+  },
+  "chronomancer_mb1": {
+    "x": -299,
+    "y": 142,
+    "definition": "chronomancer_mb1"
+  },
+  "chronomancer_mb2": {
+    "x": -333,
+    "y": 162,
+    "definition": "chronomancer_mb2"
+  },
+  "chronomancer_mb3": {
+    "x": -368,
+    "y": 182,
+    "definition": "chronomancer_mb3"
+  },
+  "chronomancer_mb4": {
+    "x": -403,
+    "y": 202,
+    "definition": "chronomancer_mb4"
+  },
+  "chronomancer_capstone": {
+    "x": -433,
+    "y": 250,
+    "definition": "chronomancer_capstone"
+  },
+  "chronomancer_t1": {
+    "x": -472,
+    "y": 273,
+    "definition": "chronomancer_t1"
+  },
+  "chronomancer_t2": {
+    "x": -507,
+    "y": 293,
+    "definition": "chronomancer_t2"
+  },
+  "chronomancer_t3": {
+    "x": -541,
+    "y": 313,
+    "definition": "chronomancer_t3"
+  }
+}

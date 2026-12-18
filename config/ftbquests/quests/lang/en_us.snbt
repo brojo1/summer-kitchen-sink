@@ -1,0 +1,1268 @@
+{
+	chapter.03225CA1F1684E60.chapter_subtitle: [
+		"Backpacks, chests, drawers and danks."
+	]
+	chapter.03225CA1F1684E60.title: "Storage"
+	chapter.0BDCD0178E106588.chapter_subtitle: [
+		"Every boss, roughly easiest to hardest."
+	]
+	chapter.0BDCD0178E106588.title: "Boss Ladder"
+	chapter.2E0267CE8EB89E7C.chapter_subtitle: [
+		"Generate, store and send energy."
+	]
+	chapter.2E0267CE8EB89E7C.title: "Power"
+	chapter.3664AE662EA0BE8F.chapter_subtitle: [
+		"Gears, belts, trains and flying ships."
+	]
+	chapter.3664AE662EA0BE8F.title: "Create"
+	chapter.4A4776C69C0E1E55.chapter_subtitle: [
+		"Spellbooks, scrolls and rings."
+	]
+	chapter.4A4776C69C0E1E55.title: "Iron's Spells"
+	chapter.4FDE0DE9D558C781.chapter_subtitle: [
+		"A digital storage network for everything."
+	]
+	chapter.4FDE0DE9D558C781.title: "Applied Energistics 2"
+	chapter.661B37E1E74737CE.chapter_subtitle: [
+		"The end goal of the pack."
+	]
+	chapter.661B37E1E74737CE.title: "The Shooting Star"
+	chapter.734772F723E56EFC.chapter_subtitle: [
+		"Summon spirits to work for you."
+	]
+	chapter.734772F723E56EFC.title: "Occultism"
+	chapter.760A1770F623943D.chapter_subtitle: [
+		"Ore processing, gadgets and antimatter."
+	]
+	chapter.760A1770F623943D.title: "Mekanism"
+	chapter.784264411983748F.chapter_subtitle: [
+		"Build your tools, then make them legendary."
+	]
+	chapter.784264411983748F.title: "Gear and Enchanting"
+	chapter.7BC1B3A41BAC2309.chapter_subtitle: [
+		"Design your own spells."
+	]
+	chapter.7BC1B3A41BAC2309.title: "Ars Nouveau"
+	quest.00143DEA59D09A4E.quest_desc: [
+		"Stores FE."
+	]
+	quest.00143DEA59D09A4E.title: "Energy Cells"
+	quest.0059AA1EA0DDD8B2.quest_desc: [
+		"A Marid that mines for you. The strongest spirit work there is."
+	]
+	quest.0059AA1EA0DDD8B2.title: "Master Miner"
+	quest.00647B741E6E6928.quest_desc: [
+		"The first endgame mage armor."
+	]
+	quest.00647B741E6E6928.title: "Allthemodium Mage Armor"
+	quest.01876E74D39E59B5.quest_desc: [
+		"Pulls nearby items to you."
+	]
+	quest.01876E74D39E59B5.title: "Magnet Upgrade"
+	quest.020A0AF14C8134E8.quest_desc: [
+		"Stronger spirits for better jobs."
+	]
+	quest.020A0AF14C8134E8.title: "Djinni"
+	quest.0221608A94BADD30.quest_desc: [
+		"Grabs the right tool for the block you hit."
+	]
+	quest.0221608A94BADD30.title: "Tool Swapper"
+	quest.0237A75A027B10C2.quest_desc: [
+		"Crafts and brews for you."
+	]
+	quest.0237A75A027B10C2.title: "Wixie"
+	quest.02397012671CA73A.quest_desc: [
+		"2x ingots per ore."
+	]
+	quest.02397012671CA73A.title: "Ore Doubling"
+	quest.0251C657E030AC65.quest_desc: [
+		"Presses ingots into sheets and compacts items in a basin."
+	]
+	quest.0251C657E030AC65.title: "Under Pressure"
+	quest.03653DC124125CB6.title: "Never"
+	quest.0393D3F0A9748082.quest_desc: [
+		"&6Trophy&r for the Stellar Remote."
+		"Three Mechanical Crafter recipes: the Wand of Symmetry, the Extendo Grip and the Potato Cannon."
+	]
+	quest.0393D3F0A9748082.title: "Mechanical Mastery"
+	quest.045A0D90312D4F19.quest_desc: [
+		"Azure silver comes from the End. Alloy it for azure electrum."
+	]
+	quest.045A0D90312D4F19.title: "Azure Electrum"
+	quest.049C8D4D20F13ABD.quest_desc: [
+		"A grid of crafters makes recipes up to 9x9."
+	]
+	quest.049C8D4D20F13ABD.title: "Mechanical Crafting"
+	quest.0553CFEC908A6EF3.quest_desc: [
+		"Upgrade affixes on your favourite gear."
+	]
+	quest.0553CFEC908A6EF3.title: "Augmenting"
+	quest.05C79AA4E367A2F5.quest_desc: [
+		"&eWhere:&r Obsidilith Arena, in the End."
+		"&eHow:&r put an Eye of Ender in each Obsidian Altar."
+	]
+	quest.05C79AA4E367A2F5.title: "Obsidilith"
+	quest.06748FA862E740D8.quest_desc: [
+		"Sourcelinks make source; jars store it."
+	]
+	quest.06748FA862E740D8.title: "Source Jar"
+	quest.068C212C13B17596.quest_desc: [
+		"Combine glyphs into spells. Start with a projectile and a harm."
+	]
+	quest.068C212C13B17596.title: "Novice Spell Book"
+	quest.06B04A5102CD94A8.quest_desc: [
+		"Directional pattern providers."
+	]
+	quest.06B04A5102CD94A8.title: "Advanced Pattern Provider"
+	quest.06C26BBEE768473D.quest_desc: [
+		"Armor with mana and spell power."
+	]
+	quest.06C26BBEE768473D.title: "Wizard Robes"
+	quest.0799EEDA2DFAEDF2.quest_desc: [
+		"Enchantment Industry: strip enchantments and collect the XP as a fluid."
+	]
+	quest.0799EEDA2DFAEDF2.title: "Liquid Experience"
+	quest.0852AA114AF68FB6.quest_desc: [
+		"Create: Connected: blocks that copy the look of any block."
+	]
+	quest.0852AA114AF68FB6.title: "Copycats"
+	quest.085CD2A9C6B8753D.quest_desc: [
+		"&eWhere:&r Underworld Arena, under the Nether Wastes and Soul Sand Valleys."
+		"&eHow:&r open the arena door with an Underworld Arena Key (from the arena's rare chests, trial spawners, Soul Skeletons and Wither Knights)."
+	]
+	quest.085CD2A9C6B8753D.title: "Helvar, the Underworld Knight"
+	quest.09062F0030984DF6.quest_desc: [
+		"&eWhere:&r a pirate ship in deep oceans."
+		"&eHow:&r get close to the ship's front, kill the 3 pirates, then fire the ship's cannons at the Kraken."
+	]
+	quest.09062F0030984DF6.title: "Nerakyss, the Kraken"
+	quest.0975D85D74D10307.quest_desc: [
+		"&eWhere:&r Cursed Pyramid, in deserts."
+		"&eHow:&r brush the suspicious sand inside the pyramid to wake it."
+	]
+	quest.0975D85D74D10307.title: "Ancient Remnant"
+	quest.09B6A9C9A13DADE2.quest_desc: [
+		"Grades materials for better stats."
+	]
+	quest.09B6A9C9A13DADE2.title: "Quality Control"
+	quest.0A0DAE9AC6551388.quest_desc: [
+		"Charges items on belts below it. Don't stand too close."
+	]
+	quest.0A0DAE9AC6551388.title: "Tesla Coil"
+	quest.0A9BB5F90853C892.quest_desc: [
+		"Charged certus + redstone + quartz, thrown in water."
+	]
+	quest.0A9BB5F90853C892.title: "Fluix"
+	quest.0C8441489579F122.quest_desc: [
+		"Turns polonium into antimatter. Needs a LOT of power."
+	]
+	quest.0C8441489579F122.title: "Supercritical Phase Shifter"
+	quest.0CAC9F0D414814E8.quest_desc: [
+		"Mine it or grow it from budding certus."
+	]
+	quest.0CAC9F0D414814E8.title: "Certus Quartz"
+	quest.0D6DF33DEA5A0DC8.quest_desc: [
+		"&6Trophy&r for the Stellar Remote."
+	]
+	quest.0D6DF33DEA5A0DC8.title: "Netherite Spell Book"
+	quest.0DEE424E523A655F.quest_desc: [
+		"4x ingots, using hydrogen chloride."
+	]
+	quest.0DEE424E523A655F.title: "Ore Quadrupling"
+	quest.0E611D055BBFC70B.quest_desc: [
+		"Copies items using UU matter. Very expensive."
+	]
+	quest.0E611D055BBFC70B.title: "Replication"
+	quest.0E84323283846B0E.quest_desc: [
+		"Osmium infused with redstone. In almost every machine."
+	]
+	quest.0E84323283846B0E.title: "Circuits"
+	quest.0EE6DC7C6E8D2A46.quest_desc: [
+		"One interface for a wall of drawers."
+	]
+	quest.0EE6DC7C6E8D2A46.title: "Drawer Controller"
+	quest.0F060383C774C7FD.quest_desc: [
+		"Infuses metals with carbon, redstone and more."
+	]
+	quest.0F060383C774C7FD.title: "Metallurgic Infuser"
+	quest.0F37AC70C27403E4.quest_desc: [
+		"Silent Gear tools are built from parts. Blueprints shape the parts."
+	]
+	quest.0F37AC70C27403E4.title: "Blueprints"
+	quest.1087EBEDF72A4A28.quest_desc: [
+		"Links to a container for quick access."
+	]
+	quest.1087EBEDF72A4A28.title: "Handy Haversack"
+	quest.10D1ACF9850EED96.quest_desc: [
+		"Templates make upgrade parts: tips, grips, coatings."
+	]
+	quest.10D1ACF9850EED96.title: "Upgrades"
+	quest.10F6F2565736551F.quest_desc: [
+		"Run the reactor on steam for more power."
+	]
+	quest.10F6F2565736551F.title: "Colossal Turbine"
+	quest.11D25908206438ED.quest_desc: [
+		"Flat light sources."
+	]
+	quest.11D25908206438ED.title: "Glow Panels"
+	quest.121FAEA7C62B6A39.quest_desc: [
+		"Grows certus buds much faster."
+	]
+	quest.121FAEA7C62B6A39.title: "Growth Accelerator"
+	quest.124C6F028CBB9A3E.quest_desc: [
+		"The most powerful spirits."
+	]
+	quest.124C6F028CBB9A3E.title: "Marid"
+	quest.12B197F16E30827C.quest_desc: [
+		"The frame of most Mekanism machines."
+	]
+	quest.12B197F16E30827C.title: "Steel Casing"
+	quest.12CFB10B082550C0.quest_desc: [
+		"Right-click a blaze with an empty burner. Heats basins; blaze cakes super-heat."
+	]
+	quest.12CFB10B082550C0.title: "Captured Flame"
+	quest.12E00C1EA952A1C5.quest_desc: [
+		"Rotation your vehicle can carry with it."
+	]
+	quest.12E00C1EA952A1C5.title: "Portable Power"
+	quest.132D0076F1DEBB38.quest_desc: [
+		"Propellers on a bearing push your craft."
+	]
+	quest.132D0076F1DEBB38.title: "Propellers"
+	quest.13D6B1CC89FD235E.quest_desc: [
+		"Crafts and Additions: turns ingots into rods and wires."
+	]
+	quest.13D6B1CC89FD235E.title: "Rolling Mill"
+	quest.13E23456E364423C.quest_desc: [
+		"Stores FE; forms a multiblock."
+	]
+	quest.13E23456E364423C.title: "Store the Charge"
+	quest.14203D15B7FFDC6B.quest_desc: [
+		"Harvesters on a contraption collect and replant crops."
+	]
+	quest.14203D15B7FFDC6B.title: "Harvest Time"
+	quest.143D1235B1E741C8.quest_desc: [
+		"Uses whatever it holds: places, clicks, attacks."
+	]
+	quest.143D1235B1E741C8.title: "Robot Arm"
+	quest.148D384CA7147B49.quest_desc: [
+		"Nearly a chest on your back."
+	]
+	quest.148D384CA7147B49.title: "Diamond Backpack"
+	quest.15B5398B8A49DCD2.quest_desc: [
+		"Found in loot and mined."
+	]
+	quest.15B5398B8A49DCD2.title: "Rare Gems"
+	quest.1625C4B191E7AD58.quest_desc: [
+		"Instant travel between linked teleporters."
+	]
+	quest.1625C4B191E7AD58.title: "Teleporter"
+	quest.162F79666B5E9228.quest_desc: [
+		"Takes power out of the reactor."
+	]
+	quest.162F79666B5E9228.title: "Power Out"
+	quest.1653580E544BC524.quest_desc: [
+		"Runs on hydrogen. Fly!"
+	]
+	quest.1653580E544BC524.title: "Jetpack"
+	quest.1686AE1E0D9E96E4.quest_desc: [
+		"Process several stacks at once."
+	]
+	quest.1686AE1E0D9E96E4.title: "Factories"
+	quest.16A874AF195E5A0A.quest_desc: [
+		"The modular tool to match."
+	]
+	quest.16A874AF195E5A0A.title: "Meka-Tool"
+	quest.16C655543EB51E73.quest_desc: [
+		"Needed to mine vibranium and unobtainium."
+	]
+	quest.16C655543EB51E73.title: "Allthemodium Pickaxe"
+	quest.16C84F0456416F8A.quest_desc: [
+		"5x ingots: dissolve, wash, crystallize."
+	]
+	quest.16C84F0456416F8A.title: "Ore Quintupling"
+	quest.17D0CE3ABC40350A.quest_desc: [
+		"Package items, send them by frogport, order them from the stock ticker."
+	]
+	quest.17D0CE3ABC40350A.title: "Special Delivery"
+	quest.1901FB7C9D1DFB65.quest_desc: [
+		"Bind a familiar for permanent buffs."
+	]
+	quest.1901FB7C9D1DFB65.title: "Familiars"
+	quest.190310CB8A335023.quest_desc: [
+		"Melts metals into Silent Gear's special alloys."
+	]
+	quest.190310CB8A335023.title: "Alloy Forge"
+	quest.19417659C1B8047A.quest_desc: [
+		"&bFunctional Storage&r: drawers hold lots of one item."
+	]
+	quest.19417659C1B8047A.title: "Drawers"
+	quest.1BFCBF4E18F6F69A.quest_desc: [
+		"Teleport to a saved location."
+	]
+	quest.1BFCBF4E18F6F69A.title: "Warp Scroll"
+	quest.1CDDA477F4156CD2.quest_desc: [
+		"Blow through water to wash, lava to smelt, soul fire to haunt."
+	]
+	quest.1CDDA477F4156CD2.title: "Bulk Processing"
+	quest.1D3DC00CE0E4596A.quest_desc: [
+		"&bAll The Wizard Gear&r: Allthemodium spell books and mage armor."
+	]
+	quest.1D3DC00CE0E4596A.title: "All The Wizard Gear"
+	quest.1DDAFA75B261B13E.quest_desc: [
+		"Turns water into brine and lithium."
+	]
+	quest.1DDAFA75B261B13E.title: "Thermal Evaporation"
+	quest.1DDF5AC1B17BD407.quest_desc: [
+		"Capture a mob and carry it with you."
+	]
+	quest.1DDF5AC1B17BD407.title: "Soul Gem"
+	quest.1DEEC9578E0BA9BB.quest_desc: [
+		"Enclose air with envelopes and heat it with a burner to lift off."
+	]
+	quest.1DEEC9578E0BA9BB.title: "Hot Air"
+	quest.1DF4290D1EE23557.quest_desc: [
+		"Pour molten metal into casts."
+	]
+	quest.1DF4290D1EE23557.title: "Casting"
+	quest.1E080967966C67CF.quest_desc: [
+		"The first of the three endgame metals. Find it deep underground and in the mining dimension."
+	]
+	quest.1E080967966C67CF.title: "Allthemodium"
+	quest.1F258D802DBEDCCB.quest_desc: [
+		"Simple power storage."
+	]
+	quest.1F258D802DBEDCCB.title: "Energy Cube"
+	quest.1FA4E593A9F69234.quest_desc: [
+		"Mix copper and zinc in a heated basin."
+	]
+	quest.1FA4E593A9F69234.title: "Heavy Metal"
+	quest.1FE1E29CD36EF53F.quest_desc: [
+		"Faster machines, less power per operation."
+	]
+	quest.1FE1E29CD36EF53F.title: "Upgrades"
+	quest.2041C0B3E84410E6.quest_desc: [
+		"Bigger stacks per slot."
+	]
+	quest.2041C0B3E84410E6.title: "Stack Upgrade"
+	quest.20B0129BEC0FD1B9.quest_desc: [
+		"A 256M storage cell. You'll never run out of space again."
+	]
+	quest.20B0129BEC0FD1B9.title: "Bottomless"
+	quest.21329CB663781B7B.quest_desc: [
+		"Crushed ores give more ingots than a furnace."
+	]
+	quest.21329CB663781B7B.title: "Ore Doubling"
+	quest.216C4963531ECA56.quest_desc: [
+		"Charges items in your inventory from anywhere."
+	]
+	quest.216C4963531ECA56.title: "Wireless Charging"
+	quest.21A619D00EF744F7.quest_desc: [
+		"&eWhere:&r the Ice Maze (frozen oceans)."
+		"&eHow:&r loot a Shell Horn from a frozen pirate ship, then use it near water in the maze."
+	]
+	quest.21A619D00EF744F7.title: "Captain Cornelia"
+	quest.2216FB508DE3CB7C.quest_desc: [
+		"&bMekanism: More Machine&r adds new machines. The recycler turns junk into scrap."
+	]
+	quest.2216FB508DE3CB7C.title: "More Machines"
+	quest.2249ED7FAF7507B8.quest_desc: [
+		"Rods hold the fuel."
+	]
+	quest.2249ED7FAF7507B8.title: "Fuel Rods"
+	quest.225A5C9B7F26DF6E.quest_desc: [
+		"Moves items between any inputs and outputs you choose."
+	]
+	quest.225A5C9B7F26DF6E.title: "Pick and Place"
+	quest.23726AF9A1B85C80.quest_desc: [
+		"Pumps push fluids through pipes into tanks."
+	]
+	quest.23726AF9A1B85C80.title: "Going with the Flow"
+	quest.23EBC61E697EB902.quest_desc: [
+		"Buffers power in the network."
+	]
+	quest.23EBC61E697EB902.title: "Flux Storage"
+	quest.241EF10FE7153F47.quest_desc: [
+		"Powerful area effects."
+	]
+	quest.241EF10FE7153F47.title: "Rituals"
+	quest.243DE12B3FF3DF8B.quest_desc: [
+		"&bDank Storage&r: a portable bag with huge stacks."
+	]
+	quest.243DE12B3FF3DF8B.title: "Dank Storage"
+	quest.24CF19E2EA108AC4.quest_desc: [
+		"Gems from loot go into sockets on your gear."
+	]
+	quest.24CF19E2EA108AC4.title: "Gem Cutting"
+	quest.24E7E8343185198F.quest_desc: [
+		"&bArs Énergistique&r: store Ars Nouveau source."
+	]
+	quest.24E7E8343185198F.title: "Source Storage"
+	quest.24FDC6FE977176DE.quest_desc: [
+		"&bApotheosis&r: bookshelves change Eterna, Quanta and Arcana. Hellshelves add power."
+	]
+	quest.24FDC6FE977176DE.title: "Enchanting, Improved"
+	quest.2538714C9B71F61B.quest_desc: [
+		"Four times the solar power."
+	]
+	quest.2538714C9B71F61B.title: "Advanced Solar"
+	quest.256F948498E3F27B.quest_desc: [
+		"Crush and smelt with power."
+	]
+	quest.256F948498E3F27B.title: "Crusher"
+	quest.25A97EEE3309B430.quest_desc: [
+		"Holds spell books and foci."
+	]
+	quest.25A97EEE3309B430.title: "Caster Bag"
+	quest.266ED06B0D670DFC.quest_desc: [
+		"The best book there is."
+	]
+	quest.266ED06B0D670DFC.title: "Unobtainium Spell Book"
+	quest.273BD4966D6F678A.quest_desc: [
+		"Even more room."
+	]
+	quest.273BD4966D6F678A.title: "Gold Backpack"
+	quest.276DF089869D0EA4.quest_desc: [
+		"Curios rings for mana, cooldowns and more."
+	]
+	quest.276DF089869D0EA4.title: "Rings"
+	quest.28576E79CE3FA69C.quest_desc: [
+		"Fiery spirits; summon one in the Nether."
+	]
+	quest.28576E79CE3FA69C.title: "Afrit"
+	quest.289CF811531AA2B5.quest_desc: [
+		"Charges players' items anywhere in the network."
+	]
+	quest.289CF811531AA2B5.title: "Flux Controller"
+	quest.29A311ECA9C06C1E.quest_desc: [
+		"Ignite fusion with a laser into a filled hohlraum."
+	]
+	quest.29A311ECA9C06C1E.title: "Fusion Fuel"
+	quest.29DAA14CAC44CEE1.quest_desc: [
+		"&eWhere:&r Dragon Tower, in plains, jungles, swamps and savannas."
+		"&eHow:&r fight up through the guards and get close to the Boss Spawner at the top."
+	]
+	quest.29DAA14CAC44CEE1.title: "Ashlord, the Infernal Dragon"
+	quest.29E9FF5987C6D09B.quest_desc: [
+		"Upgrade danks for more slots and bigger stacks."
+	]
+	quest.29E9FF5987C6D09B.title: "Bigger Dank"
+	quest.2B31B3161EE6BC41.quest_desc: [
+		"Lock two vehicles, or a vehicle and your base, together."
+	]
+	quest.2B31B3161EE6BC41.title: "Docking"
+	quest.2C5D716C49CCA944.quest_desc: [
+		"Power lines that carry FE across your base."
+	]
+	quest.2C5D716C49CCA944.title: "Wired Up"
+	quest.2D75FADF9CF656EB.quest_desc: [
+		"See your network's layout and channels."
+	]
+	quest.2D75FADF9CF656EB.title: "Network Analyser"
+	quest.2E172D843C92297C.quest_desc: [
+		"Look the part."
+	]
+	quest.2E172D843C92297C.title: "Aviator"
+	quest.2EB1ABC09DB9A1A1.quest_desc: [
+		"&eWhere:&r Ruined Citadel, in the End's outer islands."
+		"&eHow:&r it appears when you get close to the Altar of Void."
+	]
+	quest.2EB1ABC09DB9A1A1.title: "Ender Guardian"
+	quest.2FBB1919026CAEB0.quest_desc: [
+		"Mined in the Nether. A big step up from iron."
+	]
+	quest.2FBB1919026CAEB0.title: "Crimson Iron"
+	quest.2FE49380577CF815.quest_desc: [
+		"&bSophisticated Storage&r: chests and barrels that take upgrades."
+	]
+	quest.2FE49380577CF815.title: "Sophisticated Storage"
+	quest.301A801FA3391255.quest_desc: [
+		"Air for diving gear and pressure tools."
+	]
+	quest.301A801FA3391255.title: "Deep Breath"
+	quest.303ECEFCE2B1D7FB.quest_desc: [
+		"More slots and stronger glyphs."
+	]
+	quest.303ECEFCE2B1D7FB.title: "Apprentice Spell Book"
+	quest.30975958B083CE28.quest_desc: [
+		"Ars Nouveau's crafting altar."
+	]
+	quest.30975958B083CE28.title: "Enchanting Apparatus"
+	quest.30AFAED3AE1BE0FE.quest_desc: [
+		"Belts move items and mobs between two shafts."
+	]
+	quest.30AFAED3AE1BE0FE.title: "On the Move"
+	quest.30CDC6A6696C1FFA.quest_desc: [
+		"&eWhere:&r the Lost Citadel, in the Nether."
+		"&eHow:&r use a Cinderous Soulcaller next to the Cinderous Soul Rune."
+	]
+	quest.30CDC6A6696C1FFA.title: "Echo of Tyros"
+	quest.314E188491E4A8BA.quest_desc: [
+		"Used to write books of binding."
+	]
+	quest.314E188491E4A8BA.title: "Purified Ink"
+	quest.31B3D2CF548EE598.quest_desc: [
+		"Rare ore for the best gear."
+	]
+	quest.31B3D2CF548EE598.title: "Mithril"
+	quest.32D3BC8CE83AEF80.quest_desc: [
+		"&cMeltdowns are on.&r Keep it cool and empty its waste."
+	]
+	quest.32D3BC8CE83AEF80.title: "Fission Reactor"
+	quest.32D61E2608E8974C.quest_desc: [
+		"&bArs Additions&r: warp anywhere with an index."
+	]
+	quest.32D61E2608E8974C.title: "Ars Additions"
+	quest.3405355F155145DC.quest_desc: [
+		"Store molten metal for casting."
+	]
+	quest.3405355F155145DC.title: "Molten Metal"
+	quest.3417AF4271A76E33.quest_desc: [
+		"&bReliquified Ars Nouveau&r: relics that level up."
+	]
+	quest.3417AF4271A76E33.title: "Relics"
+	quest.342B7642378D9519.quest_desc: [
+		"Give old gear a second life."
+	]
+	quest.342B7642378D9519.title: "Ancient Reforging"
+	quest.350E5F557DB039CF.quest_desc: [
+		"Mines whatever you filter for in a big radius."
+	]
+	quest.350E5F557DB039CF.title: "Digital Miner"
+	quest.352F117C464618C6.quest_desc: [
+		"A spirit mines ores from another dimension."
+	]
+	quest.352F117C464618C6.title: "Dimensional Mineshaft"
+	quest.3593325BF106BB6D.quest_desc: [
+		"&eWhere:&r Burning Arena, in the Nether Wastes."
+		"&eHow:&r place Burning Ashes on the Altar of Fire."
+	]
+	quest.3593325BF106BB6D.title: "Ignis"
+	quest.370BA26A7426AE47.quest_desc: [
+		"A powered tool for everything."
+	]
+	quest.370BA26A7426AE47.title: "Atomic Disassembler"
+	quest.374E53FDD986D068.quest_desc: [
+		"&eWhere:&r Soul Forge, in the Nether."
+		"&eHow:&r it sleeps in the lava; hit it to wake it up."
+	]
+	quest.374E53FDD986D068.title: "Netherite Monstrosity"
+	quest.37815C4F76FC313F.quest_desc: [
+		"&6The finale.&r Complete every trophy around this quest, then claim the remote."
+		"It can't be crafted: this quest is the only way to get it, and your team gets &eone&r."
+		"It works &eonce&r: after the first strike it crumbles."
+		"&cIt permanently changes the world: back up first.&r"
+	]
+	quest.37815C4F76FC313F.title: "The Stellar Remote"
+	quest.380EFF4C423F1713.quest_desc: [
+		"Even more slots."
+	]
+	quest.380EFF4C423F1713.title: "Gold Spell Book"
+	quest.3890E894C4C3B58D.quest_desc: [
+		"More slots, more upgrade slots."
+	]
+	quest.3890E894C4C3B58D.title: "Iron Backpack"
+	quest.394F60C0EB5F60A8.quest_desc: [
+		"&eWhere:&r the Ice Maze (frozen oceans)."
+		"&eHow:&r spawns there on its own; explore the maze."
+	]
+	quest.394F60C0EB5F60A8.title: "Maze Mother"
+	quest.39504BCF132F154B.quest_desc: [
+		"The three processors behind every AE2 device."
+	]
+	quest.39504BCF132F154B.title: "Processors"
+	quest.39F6C56AB74D2451.quest_desc: [
+		"Upgrade a placed chest without emptying it."
+	]
+	quest.39F6C56AB74D2451.title: "Tier Upgrades"
+	quest.3AF68337B4B21504.quest_desc: [
+		"&bPowah&r: energizing rods charge items placed in the orb."
+	]
+	quest.3AF68337B4B21504.title: "Powah!"
+	quest.3B0CAFE912FF45BC.quest_desc: [
+		"Necklaces hold bigger effects."
+	]
+	quest.3B0CAFE912FF45BC.title: "A Necklace"
+	quest.3B7B230DBE56881C.quest_desc: [
+		"A water wheel in flowing water is the easiest power. Watch the &estress&r limit."
+	]
+	quest.3B7B230DBE56881C.title: "First Rotation"
+	quest.3BC27BD8FF419970.quest_desc: [
+		"Turns steam into massive power."
+	]
+	quest.3BC27BD8FF419970.title: "Industrial Turbine"
+	quest.3BC36A837690BB05.quest_desc: [
+		"Extra storage you can wear."
+	]
+	quest.3BC36A837690BB05.title: "Backpack"
+	quest.3BE801F28802DAD3.quest_desc: [
+		"Tires on wheel mounts make cars and trucks."
+	]
+	quest.3BE801F28802DAD3.title: "Off-Road"
+	quest.3C0BFAACAAC8E5E1.quest_desc: [
+		"Better the higher you build it."
+	]
+	quest.3C0BFAACAAC8E5E1.title: "Wind Power"
+	quest.3CFE300167B9ADB4.quest_desc: [
+		"&bArs Elemental&r: elemental foci boost one school of magic."
+	]
+	quest.3CFE300167B9ADB4.title: "Ars Elemental"
+	quest.3D2B4B981492095E.quest_desc: [
+		"A much bigger bang."
+	]
+	quest.3D2B4B981492095E.title: "Obsidian TNT"
+	quest.3D7567F995DB65CC.quest_desc: [
+		"Learn new glyphs here."
+	]
+	quest.3D7567F995DB65CC.title: "Scribe's Table"
+	quest.3DD0C36DC076F594.quest_desc: [
+		"Draw pentacles with chalk."
+	]
+	quest.3DD0C36DC076F594.title: "Chalk"
+	quest.3EE2058153605D1D.quest_desc: [
+		"Burns fuel for FE."
+	]
+	quest.3EE2058153605D1D.title: "Furnator"
+	quest.3FE9F2E57076DDF4.quest_desc: [
+		"Iron infused with carbon, then smelted."
+	]
+	quest.3FE9F2E57076DDF4.title: "Steel"
+	quest.4076EAA49322C1C8.quest_desc: [
+		"A rare metal from the Otherworld."
+	]
+	quest.4076EAA49322C1C8.title: "Iesnium"
+	quest.411DB39A34318F14.quest_desc: [
+		"Access every connected chest from one block."
+	]
+	quest.411DB39A34318F14.title: "Storage Controller"
+	quest.41B15A8EBE881C57.quest_desc: [
+		"&bColossal Reactors&r: build a reactor of any size around uranium rods."
+	]
+	quest.41B15A8EBE881C57.title: "Colossal Reactors"
+	quest.421B57C4718CB469.quest_desc: [
+		"Head + rod = tool. Better materials give better stats; mix them freely."
+	]
+	quest.421B57C4718CB469.title: "Your Own Pickaxe"
+	quest.4263E4E621FC3A2A.quest_desc: [
+		"Set which side of a machine does what."
+	]
+	quest.4263E4E621FC3A2A.title: "Configurator"
+	quest.42D8C2BEE5D627CB.quest_desc: [
+		"Enchants items automatically with liquid XP."
+	]
+	quest.42D8C2BEE5D627CB.title: "Blaze Enchanting"
+	quest.4389BA1A58EF2FAC.quest_desc: [
+		"Three skulls, soul sand, and a safe place to fight."
+	]
+	quest.4389BA1A58EF2FAC.title: "The Wither"
+	quest.438B5232ACDE5B1B.quest_desc: [
+		"A storage system run by a djinni."
+	]
+	quest.438B5232ACDE5B1B.title: "Magic Storage"
+	quest.43C4860054168044.quest_desc: [
+		"A huge crafting CPU multiblock."
+	]
+	quest.43C4860054168044.title: "Quantum Computer"
+	quest.4425B98DDCEE4126.quest_desc: [
+		"The classic."
+	]
+	quest.4425B98DDCEE4126.title: "The Ender Dragon"
+	quest.4454E27E019E6FB3.quest_desc: [
+		"Picks up items straight into the backpack."
+	]
+	quest.4454E27E019E6FB3.title: "Pickup Upgrade"
+	quest.4507C12AADB678E2.quest_desc: [
+		"Crafting CPUs to match."
+	]
+	quest.4507C12AADB678E2.title: "MEGA Crafting"
+	quest.4562CAACAC97E44D.quest_desc: [
+		"&bApplied Flux&r: store FE in your network."
+	]
+	quest.4562CAACAC97E44D.title: "FE Storage"
+	quest.45A3BEF08030E57F.quest_desc: [
+		"For powerful spells."
+	]
+	quest.45A3BEF08030E57F.title: "Rare Inks"
+	quest.4621AFFAB66F01E2.quest_desc: [
+		"&6Trophy&r for the Stellar Remote."
+	]
+	quest.4621AFFAB66F01E2.title: "Archmage"
+	quest.4652167A7541EACE.quest_desc: [
+		"See Otherworld blocks without datura."
+	]
+	quest.4652167A7541EACE.title: "Otherworld Goggles"
+	quest.4692ACED437B6A56.title: "Pack Started"
+	quest.46F80D005312C676.quest_desc: [
+		"Plugs take power in, points send it out, wirelessly."
+	]
+	quest.46F80D005312C676.title: "Plugs and Points"
+	quest.4716865A77438306.quest_desc: [
+		"Takes old gear apart into its parts."
+	]
+	quest.4716865A77438306.title: "Salvage"
+	quest.4886A40140DA7AC1.quest_desc: [
+		"Build a train and give it a schedule. Carries players and cargo."
+	]
+	quest.4886A40140DA7AC1.title: "All Aboard!"
+	quest.49441E52A8D99289.quest_desc: [
+		"Use your terminal from anywhere in range."
+	]
+	quest.49441E52A8D99289.title: "Wireless Access"
+	quest.49B7746AFDBD9491.quest_desc: [
+		"Twice the cells per drive."
+	]
+	quest.49B7746AFDBD9491.title: "Extended Drive"
+	quest.49E0E8E25A7D85C8.quest_desc: [
+		"Huge storage for a single item."
+	]
+	quest.49E0E8E25A7D85C8.title: "Limited Barrels"
+	quest.49E25F705340BE3C.quest_desc: [
+		"Polished rose quartz on an iron sheet."
+	]
+	quest.49E25F705340BE3C.title: "Electron Tubes"
+	quest.4BF28D4D2828EBF0.quest_desc: [
+		"Found in the End. The rarest metal in the pack."
+	]
+	quest.4BF28D4D2828EBF0.title: "Unobtainium"
+	quest.4C7708EB29890A5B.quest_desc: [
+		"Grinds flour, dyes and crushed ores."
+	]
+	quest.4C7708EB29890A5B.title: "Grind It Down"
+	quest.4C9B9BC2035316AB.quest_desc: [
+		"Better ink, better scrolls."
+	]
+	quest.4C9B9BC2035316AB.title: "Inks"
+	quest.4CB9F7F483450B4A.quest_desc: [
+		"Build the multiblock around the controller."
+	]
+	quest.4CB9F7F483450B4A.title: "Smeltery"
+	quest.4D48F0257E788AA8.quest_desc: [
+		"The golden bowl starts rituals; the others hold ingredients."
+	]
+	quest.4D48F0257E788AA8.title: "Sacrificial Bowls"
+	quest.4D77BAD949B7FB35.quest_desc: [
+		"&eWhere:&r the Catacombs, underground in the Overworld. A Wayward Compass points there."
+	]
+	quest.4D77BAD949B7FB35.title: "The Dead King"
+	quest.4D7B702C34C61AE2.quest_desc: [
+		"Stabilizers expand magic storage."
+	]
+	quest.4D7B702C34C61AE2.title: "Bigger Storage"
+	quest.4DD64D9B32DA886D.quest_desc: [
+		"Boost a piece of gear's power."
+	]
+	quest.4DD64D9B32DA886D.title: "Upgrade Orbs"
+	quest.4ED1EE0A5D52572D.quest_desc: [
+		"Your first spirit: weak but useful."
+	]
+	quest.4ED1EE0A5D52572D.title: "Foliot"
+	quest.4F2A982A9AC2BBAE.quest_desc: [
+		"&eWhere:&r Sandworm Nest, in deserts."
+		"&eHow:&r he circles under the sand nearby and bursts out on his own; hit him only while he is above the sand. Tip: an Explorer's Compass finds every boss structure in this chapter."
+	]
+	quest.4F2A982A9AC2BBAE.title: "Sirok, the Sandworm"
+	quest.4F418EA3312B63A3.quest_desc: [
+		"Imbue lapis or amethyst into source gems."
+	]
+	quest.4F418EA3312B63A3.title: "Source Gems"
+	quest.4F6AA9509C799D4B.quest_desc: [
+		"&eWhere:&r Sunken City, in deep oceans."
+		"&eHow:&r place an Abyssal Sacrifice on the Altar of Abyss."
+	]
+	quest.4F6AA9509C799D4B.title: "The Leviathan"
+	quest.4F8B9514D1EC2D77.quest_desc: [
+		"Upgrade machines and factories in place."
+	]
+	quest.4F8B9514D1EC2D77.title: "Tier Up"
+	quest.4FDEED2EA72560FD.quest_desc: [
+		"&eWhere:&r Lich Tower, in cold biomes."
+		"&eHow:&r every 50 undead you kill drops a Soul Star (throw it to find the tower). Put Soul Stars in the altars at the top."
+	]
+	quest.4FDEED2EA72560FD.title: "Night Lich"
+	quest.502F4DF152B8FA88.quest_desc: [
+		"&bMekanism Additions&r: colourful plastic blocks for building."
+	]
+	quest.502F4DF152B8FA88.title: "Plastic"
+	quest.50B9B78FBBE9BB42.quest_desc: [
+		"Alternator: rotation to FE. Motor: FE to rotation."
+	]
+	quest.50B9B78FBBE9BB42.title: "Electric Motors"
+	quest.50C86534143D9A02.quest_desc: [
+		"Shows speed, stress and contents of Create blocks."
+	]
+	quest.50C86534143D9A02.title: "Engineer's Goggles"
+	quest.517B7A087F51EE00.quest_desc: [
+		"Holds a few spells. Press &eR&r to cast."
+	]
+	quest.517B7A087F51EE00.title: "First Spell Book"
+	quest.51CE552249AC14DA.quest_desc: [
+		"Colour-coded chests that share one inventory, anywhere."
+	]
+	quest.51CE552249AC14DA.title: "Ender Storage"
+	quest.52736ABB0FC6F928.quest_desc: [
+		"&eWhere:&r Frosted Prison, in snowy plains."
+		"&eHow:&r right-click the Cursed Tombstone (it needs a while to charge)."
+	]
+	quest.52736ABB0FC6F928.title: "Maledictus"
+	quest.5300893C3ACF20C2.quest_desc: [
+		"Controller + drive + terminal + a cell = your first storage network."
+	]
+	quest.5300893C3ACF20C2.title: "ME Network"
+	quest.53BA730D5BA4F8FB.quest_desc: [
+		"Copies enchanted books and written books."
+	]
+	quest.53BA730D5BA4F8FB.title: "Copy That"
+	quest.53F21B9116DDC0BC.quest_desc: [
+		"Points to meteorites and their presses."
+	]
+	quest.53F21B9116DDC0BC.title: "Meteorite Compass"
+	quest.53F32994A8A8C69F.quest_desc: [
+		"Charges your gear while you're nearby."
+	]
+	quest.53F32994A8A8C69F.title: "Wireless Charging"
+	quest.54A5D7FB5DDDA6FE.quest_desc: [
+		"Powah's solar panels."
+	]
+	quest.54A5D7FB5DDDA6FE.title: "Solar Panels"
+	quest.54C846AABD232809.quest_desc: [
+		"More storage and co-processors for big crafts."
+	]
+	quest.54C846AABD232809.title: "Bigger CPUs"
+	quest.54CB1D67887C161B.quest_desc: [
+		"Iron + redstone. Higher alloys come later."
+	]
+	quest.54CB1D67887C161B.title: "Infused Alloy"
+	quest.552520FD00599557.quest_desc: [
+		"Spouts fill items on belts; drains empty them."
+	]
+	quest.552520FD00599557.title: "Filling Station"
+	quest.557E8983C8147A67.quest_desc: [
+		"Everything starts with andesite alloy."
+		"Hold &eW&r over Create blocks for a &ePonder&r tutorial."
+	]
+	quest.557E8983C8147A67.title: "Sticks and Stones"
+	quest.56BC2A21A92FAD22.quest_desc: [
+		"Precise metalworking machines."
+	]
+	quest.56BC2A21A92FAD22.title: "CNC Machining"
+	quest.56E8D58B7B55CD1B.quest_desc: [
+		"A tough metal only the forge can make."
+	]
+	quest.56E8D58B7B55CD1B.title: "Cobalt"
+	quest.56F51DF5B19680B3.quest_desc: [
+		"Eats for you when you're hungry."
+	]
+	quest.56F51DF5B19680B3.title: "Feeding Upgrade"
+	quest.5768CE3D39F347AB.quest_desc: [
+		"A multiblock that crafts many patterns at once."
+	]
+	quest.5768CE3D39F347AB.title: "Assembler Matrix"
+	quest.5772A2DEB7ED8612.quest_desc: [
+		"Turns lava into FE."
+	]
+	quest.5772A2DEB7ED8612.title: "Magmator"
+	quest.57ABF9B0F31019C9.quest_desc: [
+		"Builds saved schematics from a chest of materials."
+	]
+	quest.57ABF9B0F31019C9.title: "Blueprints"
+	quest.585B00AF15ACA22C.quest_desc: [
+		"&bIron's Gems 'n Jewelry&r: craft rings and necklaces from gems and metals."
+	]
+	quest.585B00AF15ACA22C.title: "Gems 'n Jewelry"
+	quest.586651E864B879CF.quest_desc: [
+		"Modular power armor. Add modules for flight, vision and more."
+	]
+	quest.586651E864B879CF.title: "MekaSuit"
+	quest.58C392BED8524BFE.quest_desc: [
+		"Defeat the Wilden Chimera."
+	]
+	quest.58C392BED8524BFE.title: "Wilden Hunt"
+	quest.59694353741ACF69.quest_desc: [
+		"A serious caster's book."
+	]
+	quest.59694353741ACF69.title: "Diamond Spell Book"
+	quest.59917FEDF85EA45A.quest_desc: [
+		"&bAdvanced AE&r: quantum alloy and the reaction chamber."
+	]
+	quest.59917FEDF85EA45A.title: "Advanced AE"
+	quest.59D848B0B37D5812.quest_desc: [
+		"Stores rotation for later."
+	]
+	quest.59D848B0B37D5812.title: "Wind It Up"
+	quest.5A9B166E66212779.quest_desc: [
+		"Brew potions and recycle scrolls."
+	]
+	quest.5A9B166E66212779.title: "Alchemist Cauldron"
+	quest.5AA728187CF24A9B.quest_desc: [
+		"One-use charms for emergencies."
+	]
+	quest.5AA728187CF24A9B.title: "Charms"
+	quest.5AE382AC914AB4E6.quest_desc: [
+		"&6Trophy&r for the Stellar Remote. Dropped by the Piglich in the Allthemodium dimensions."
+	]
+	quest.5AE382AC914AB4E6.title: "Heart of the Piglich"
+	quest.5B12488027C26F98.quest_desc: [
+		"The base for discount and mana rings."
+	]
+	quest.5B12488027C26F98.title: "Ring of Potential"
+	quest.5B8FF4D4046FA0D2.quest_desc: [
+		"Burns bio fuel made from crops."
+	]
+	quest.5B8FF4D4046FA0D2.title: "Bio Generator"
+	quest.5C07FC626C9CA688.quest_desc: [
+		"Crimson iron alloyed in the forge."
+	]
+	quest.5C07FC626C9CA688.title: "Crimson Steel"
+	quest.5C097217B0D9A084.quest_desc: [
+		"&bFlux Networks&r: drop redstone on obsidian over bedrock to make flux."
+	]
+	quest.5C097217B0D9A084.title: "Flux"
+	quest.5D0D7C87ADB3D9EF.quest_desc: [
+		"Grows crops from seeds with power."
+	]
+	quest.5D0D7C87ADB3D9EF.title: "Planting Station"
+	quest.5E3471A6AF5E52A4.quest_desc: [
+		"Break affix gear into materials."
+	]
+	quest.5E3471A6AF5E52A4.title: "Salvaging"
+	quest.5E7388470D0EAAE2.quest_desc: [
+		"&bExtendedAE&r: bigger pattern providers and interfaces."
+	]
+	quest.5E7388470D0EAAE2.title: "ExtendedAE"
+	quest.5E8D4FB12400C57C.quest_desc: [
+		"Pulls gas out of thin air."
+	]
+	quest.5E8D4FB12400C57C.title: "Gas Collector"
+	quest.5EA8107255BFA027.quest_desc: [
+		"Move source between jars."
+	]
+	quest.5EA8107255BFA027.title: "Relays"
+	quest.5FD3AF61314A0392.quest_desc: [
+		"The biggest backpack there is."
+	]
+	quest.5FD3AF61314A0392.title: "Netherite Backpack"
+	quest.600E891CC5E9142A.quest_desc: [
+		"&eWhere:&r Gauntlet Arena, underground in the Nether."
+		"&eHow:&r it wakes when you get close."
+	]
+	quest.600E891CC5E9142A.title: "Nether Gauntlet"
+	quest.6126FB768E4438E9.quest_desc: [
+		"A huge multiblock battery."
+	]
+	quest.6126FB768E4438E9.title: "Induction Matrix"
+	quest.61C34639262E0590.quest_desc: [
+		"Blaze burners under a water tank make a boiler; engines on top make lots of power."
+	]
+	quest.61C34639262E0590.title: "Full Steam Ahead"
+	quest.61D02012E934C5EC.quest_desc: [
+		"Armor that boosts mana."
+	]
+	quest.61D02012E934C5EC.title: "Mage Armor"
+	quest.61FBF508E53D3D8B.quest_desc: [
+		"A uraninite-fuelled multiblock."
+	]
+	quest.61FBF508E53D3D8B.title: "Powah Reactor"
+	quest.626CA74905BCBC44.quest_desc: [
+		"Make your own scrolls from ink and paper."
+	]
+	quest.626CA74905BCBC44.title: "Scroll Forge"
+	quest.6339474B82066DFC.quest_desc: [
+		"&eWhere:&r the Catacombs, underground in the Overworld. A Wayward Compass points there."
+		"&eHow:&r he waits at the end of the catacombs."
+	]
+	quest.6339474B82066DFC.title: "The Dead King"
+	quest.635BC96828835E1E.quest_desc: [
+		"Encode patterns and let the network craft for you."
+	]
+	quest.635BC96828835E1E.title: "Autocrafting"
+	quest.6506B00C6002D74E.quest_desc: [
+		"Grow datura; its fruit lets you see the Otherworld."
+	]
+	quest.6506B00C6002D74E.title: "Demon's Dream"
+	quest.655E9424A032AE19.quest_desc: [
+		"Writes scrolls into spell books."
+	]
+	quest.655E9424A032AE19.title: "Inscription Table"
+	quest.65A1D3133A10B173.quest_desc: [
+		"Found in the Nether's depths."
+	]
+	quest.65A1D3133A10B173.title: "Vibranium"
+	quest.6615BBACC68CED2E.quest_desc: [
+		"Open your ender chest from your pocket; tanks share fluids."
+	]
+	quest.6615BBACC68CED2E.title: "Ender Pouch"
+	quest.663CDB78D57A534D.quest_desc: [
+		"Rotate blocks; shift + right-click to pick them up."
+	]
+	quest.663CDB78D57A534D.title: "The Right Tool"
+	quest.669FBAD77509AE90.quest_desc: [
+		"Andesite alloy on stripped logs. The frame for early machines."
+	]
+	quest.669FBAD77509AE90.title: "Encased"
+	quest.679635CF7D3AAE49.quest_desc: [
+		"Repair kits fix gear without an anvil."
+	]
+	quest.679635CF7D3AAE49.title: "Patch It Up"
+	quest.679F93B7C8D5071A.quest_desc: [
+		"&6Trophy&r for the Stellar Remote. The hardest fight in the pack."
+		"&eWhere:&r Ancient Factory, underground in the Overworld. &eHow:&r right-click it with a Nether Star."
+	]
+	quest.679F93B7C8D5071A.title: "The Harbinger"
+	quest.67FE606E96CAB57B.quest_desc: [
+		"Bangles add elemental effects."
+	]
+	quest.67FE606E96CAB57B.title: "Bangles"
+	quest.687B9E4ED3D3282D.quest_desc: [
+		"Keeps a stock of items crafted automatically."
+	]
+	quest.687B9E4ED3D3282D.title: "ME Requester"
+	quest.6886C4F2914AE5D1.quest_desc: [
+		"Smelts ores as you pick them up."
+	]
+	quest.6886C4F2914AE5D1.title: "Auto-Smelting"
+	quest.68F30D56F99F81C9.quest_desc: [
+		"Each gem and metal gives different bonuses."
+	]
+	quest.68F30D56F99F81C9.title: "A Ring"
+	quest.68FFFC2EC67EA245.quest_desc: [
+		"&bHephaestus Forge&r: a smeltery that melts ores into more metal."
+	]
+	quest.68FFFC2EC67EA245.title: "Hephaestus Forge"
+	quest.6A5B73474D0E467E.quest_desc: [
+		"Move items between the network and other blocks."
+	]
+	quest.6A5B73474D0E467E.title: "Import and Export"
+	quest.6A97E4BA8532EFF4.quest_desc: [
+		"A mixer over a basin handles mixing recipes and alloys."
+	]
+	quest.6A97E4BA8532EFF4.title: "Mix It Up"
+	quest.6AAC81A186F5B3FD.quest_desc: [
+		"Burns ethylene or hydrogen."
+	]
+	quest.6AAC81A186F5B3FD.title: "Gas Burning"
+	quest.6BB7907C62D46E4D.quest_desc: [
+		"MEGA Cells: storage in the millions."
+	]
+	quest.6BB7907C62D46E4D.title: "MEGA Cells"
+	quest.6C070B683B0A4758.quest_desc: [
+		"Upgrade spells and gear."
+	]
+	quest.6C070B683B0A4758.title: "Arcane Anvil"
+	quest.6C4A30AAD7E0E700.quest_desc: [
+		"Teleport pads lead to the Allthemodium dimensions."
+	]
+	quest.6C4A30AAD7E0E700.title: "Other Worlds"
+	quest.6C53FDBE417BD45E.quest_desc: [
+		"The best armor in the pack."
+	]
+	quest.6C53FDBE417BD45E.title: "Unobtainium Armor"
+	quest.6C79DA90810DFAF2.quest_desc: [
+		"Charges certus quartz."
+	]
+	quest.6C79DA90810DFAF2.title: "Charger"
+	quest.6CD6B2EF05FFFFD9.quest_desc: [
+		"3x ingots, using oxygen."
+	]
+	quest.6CD6B2EF05FFFFD9.title: "Ore Tripling"
+	quest.6E9D67E93CD8DDAD.quest_desc: [
+		"More Eterna and more control over results."
+	]
+	quest.6E9D67E93CD8DDAD.title: "Seashelves"
+	quest.6EFBEEF58CD2DB70.quest_desc: [
+		"Burns fuel, or sits next to lava, for power."
+	]
+	quest.6EFBEEF58CD2DB70.title: "Heat Generator"
+	quest.6F25BDD78FFF410F.quest_desc: [
+		"A helper that carries items between chests."
+	]
+	quest.6F25BDD78FFF410F.title: "Starbuncle"
+	quest.6F7127D30C27513F.quest_desc: [
+		"&bAeronautics&r: the Physics Assembler turns any build into a vehicle with real physics."
+		"Envelopes and levitite lift, propellers push. Use Ponder (&eW&r)."
+	]
+	quest.6F7127D30C27513F.title: "Taking to the Skies"
+	quest.703FFD9B967F5626.quest_desc: [
+		"High-end shelves from End materials."
+	]
+	quest.703FFD9B967F5626.title: "Endshelves"
+	quest.709128A4616AC229.quest_desc: [
+		"More spell slots."
+	]
+	quest.709128A4616AC229.title: "Iron Spell Book"
+	quest.719003CF8DA2AE02.quest_desc: [
+		"Stores and combines enchanted books."
+	]
+	quest.719003CF8DA2AE02.title: "The Library"
+	quest.730D02D03D7AB80D.quest_desc: [
+		"Finer control and self-levelling."
+	]
+	quest.730D02D03D7AB80D.title: "Smart Propulsion"
+	quest.73300CBDDCF14320.quest_desc: [
+		"Iron and gold, energized."
+	]
+	quest.73300CBDDCF14320.title: "Energized Steel"
+	quest.73D92E4006932D2A.quest_desc: [
+		"Splits water into hydrogen and oxygen."
+	]
+	quest.73D92E4006932D2A.title: "Electrolysis"
+	quest.746748847321C0AD.quest_desc: [
+		"Reroll the affixes on loot gear."
+	]
+	quest.746748847321C0AD.title: "Reforging"
+	quest.7485047194C90B7A.quest_desc: [
+		"&6Trophy&r for the Stellar Remote."
+	]
+	quest.7485047194C90B7A.title: "Antimatter"
+	quest.7654B822516B9541.quest_desc: [
+		"Cables carry power, transporters items, pipes fluids."
+	]
+	quest.7654B822516B9541.title: "Hook It Up"
+	quest.766D0FF201301AB5.quest_desc: [
+		"&bAll The Arcanist Gear&r: endgame spell books and robes."
+	]
+	quest.766D0FF201301AB5.title: "Allthemodium Spell Book"
+	quest.775290FB2B912D27.quest_desc: [
+		"Presses circuits. Find the presses in meteorites."
+	]
+	quest.775290FB2B912D27.title: "Inscriber"
+	quest.777A0590BCF82AEA.quest_desc: [
+		"Deepshelves push enchanting past vanilla limits."
+	]
+	quest.777A0590BCF82AEA.title: "From the Depths"
+	quest.7799161A46526604.quest_desc: [
+		"Free power while the sun is up."
+	]
+	quest.7799161A46526604.title: "Solar Power"
+	quest.77DE7040B40E1EF9.quest_desc: [
+		"&eWhere:&r Yeti Hideout, in snowy plains."
+		"&eHow:&r he is frozen in ice: break a plain Ice block near him (not Packed or Blue Ice)."
+	]
+	quest.77DE7040B40E1EF9.title: "Skor, the Yeti"
+	quest.77F1D9BCCDAAADDE.quest_desc: [
+		"Multiply a drawer's capacity."
+	]
+	quest.77F1D9BCCDAAADDE.title: "Drawer Upgrades"
+	quest.780BBD5819B29C33.quest_desc: [
+		"Steer and throttle from on board."
+	]
+	quest.780BBD5819B29C33.title: "At the Helm"
+	quest.7810B3CA99E9D1FC.quest_desc: [
+		"Tie them to mobs and watch them float."
+	]
+	quest.7810B3CA99E9D1FC.title: "Balloons"
+	quest.782AE850887003FB.quest_desc: [
+		"Turns ingots into blocks and back automatically."
+	]
+	quest.782AE850887003FB.title: "Compacting Drawer"
+	quest.78C9C6718D2C558F.quest_desc: [
+		"Your first sequenced assembly. Check the steps in JEI."
+	]
+	quest.78C9C6718D2C558F.title: "Precision Engineering"
+	quest.7910441C711A0647.quest_desc: [
+		"Some mobs drop ritual ingredients with it."
+	]
+	quest.7910441C711A0647.title: "Butcher Knife"
+	quest.7914A22D647BE608.quest_desc: [
+		"The top of the power ladder: a fusion reactor."
+	]
+	quest.7914A22D647BE608.title: "Fusion"
+	quest.79A005D2E2FB8C3D.quest_desc: [
+		"&bApplied Mekanistics&r: store Mekanism gases."
+	]
+	quest.79A005D2E2FB8C3D.title: "Chemical Storage"
+	quest.79CB5EEF5C443914.quest_desc: [
+		"Grows plants and makes source."
+	]
+	quest.79CB5EEF5C443914.title: "Whirlisprig"
+	quest.79CC7A761A8497D4.quest_desc: [
+		"Mekanism's wireless storage network."
+	]
+	quest.79CC7A761A8497D4.title: "QIO Storage"
+	quest.79F4B930157F500B.quest_desc: [
+		"Silent Gear's best alloy."
+	]
+	quest.79F4B930157F500B.title: "Tyrian Steel"
+	quest.7A84B4D813D1493B.quest_desc: [
+		"A crafting grid inside the backpack."
+	]
+	quest.7A84B4D813D1493B.title: "Crafting Upgrade"
+	quest.7AC2EFAFED5200D4.quest_desc: [
+		"Dropped by magical mobs; the base of everything here."
+	]
+	quest.7AC2EFAFED5200D4.title: "Arcane Essence"
+	quest.7AECCD15FAD43015.quest_desc: [
+		"The core of every flux block."
+	]
+	quest.7AECCD15FAD43015.title: "Flux Core"
+	quest.7B29065F0C417DC5.quest_desc: [
+		"Cables that show channel use."
+	]
+	quest.7B29065F0C417DC5.title: "Smart Cables"
+	quest.7B57D298C25C3934.quest_desc: [
+		"Mekanism's main metal. Mine and smelt it."
+	]
+	quest.7B57D298C25C3934.title: "Osmium"
+	quest.7BC706CEDFBA37E5.quest_desc: [
+		"Shafts carry rotation; cogwheels pass it on and change speed."
+	]
+	quest.7BC706CEDFBA37E5.title: "Shafts and Cogs"
+	quest.7C1B657AEB0ECBDD.quest_desc: [
+		"&eWhere:&r deep underground in the Overworld. Void Lilies point toward it."
+		"&eHow:&r it wakes when you get close."
+	]
+	quest.7C1B657AEB0ECBDD.title: "Void Blossom"
+	quest.7C6DEAAF6E2CDF88.quest_desc: [
+		"&eWhere:&r the Acropolis, in warm oceans."
+		"&eHow:&r right-click her to wake her."
+	]
+	quest.7C6DEAAF6E2CDF88.title: "Scylla"
+	quest.7C8AA2782DB1A03E.quest_desc: [
+		"Runes are used in school-specific gear."
+	]
+	quest.7C8AA2782DB1A03E.title: "Runes"
+	quest.7EE31CBDCCA9BAFD.quest_desc: [
+		"Drills mine, saws cut trees. Put them on moving contraptions."
+	]
+	quest.7EE31CBDCCA9BAFD.title: "Automated Labour"
+	quest.7F1F782B95C9F91E.quest_desc: [
+		"Lift without a balloon. Crystallising blend can break nearby blocks."
+	]
+	quest.7F1F782B95C9F91E.title: "Lighter Than Air"
+	quest.7F8FF31F810D117D.quest_desc: [
+		"Every airship needs a cannon."
+	]
+	quest.7F8FF31F810D117D.title: "Broadside"
+	reward_table.03EAD616EBD75833.title: "Boss Spoils (early)"
+	reward_table.07D1D056EBFF5D79.title: "Occult Supplies (late)"
+	reward_table.0CC41C68B7C8E3C9.title: "AE2 Components (early)"
+	reward_table.14FD9658651F5D6B.title: "Arcane Supplies (early)"
+	reward_table.15E59B57B236F2DC.title: "Gear and Enchanting Loot (early)"
+	reward_table.16EB81C398120F4F.title: "Spellcaster Supplies (early)"
+	reward_table.2411542DC822FC4D.title: "Storage Supplies (early)"
+	reward_table.25B150AB9B697CEB.title: "Power Supplies (early)"
+	reward_table.25E09C9AB0175FB3.title: "Aeronautics Parts (mid)"
+	reward_table.26E7E438F5B63E6A.title: "Spellcaster Supplies (mid)"
+	reward_table.277431FD73E71256.title: "Mekanism Supplies (early)"
+	reward_table.295D0537A5BDFF4B.title: "Arcane Supplies (mid)"
+	reward_table.2DDD03B241CAE714.title: "AE2 Components (late)"
+	reward_table.2E6CE68D934B6D55.title: "Create Parts (early)"
+	reward_table.312F076B1D5D7C6D.title: "Boss Spoils (late)"
+	reward_table.320796AE0E49176B.title: "AE2 Components (mid)"
+	reward_table.3343AFD758FE607C.title: "Aeronautics Parts (early)"
+	reward_table.35270BF43EFB5175.title: "Aeronautics Parts (late)"
+	reward_table.39F88D4369F00BA5.title: "Occult Supplies (mid)"
+	reward_table.3A73BD4832B7FF7B.title: "Boss Spoils (mid)"
+	reward_table.3C683EEB8A27D362.title: "Power Supplies (late)"
+	reward_table.3F0FD769C798A4D3.title: "Gear and Enchanting Loot (mid)"
+	reward_table.418D6814E76AE192.title: "Storage Supplies (late)"
+	reward_table.53CAE679122F6837.title: "Create Parts (mid)"
+	reward_table.54362CBB8114FC67.title: "Arcane Supplies (late)"
+	reward_table.5FCD35F55B250661.title: "Create Parts (late)"
+	reward_table.68D8DB150963206C.title: "Gear and Enchanting Loot (late)"
+	reward_table.6FD4ACEE96B065FC.title: "Mekanism Supplies (mid)"
+	reward_table.715A313DDE9DE5ED.title: "Storage Supplies (mid)"
+	reward_table.75DCAE3BBD222759.title: "Power Supplies (mid)"
+	reward_table.77316A105F90FBF7.title: "Mekanism Supplies (late)"
+	reward_table.77FD3C2643944CC7.title: "Occult Supplies (early)"
+	reward_table.783D941F6DE32E06.title: "Spellcaster Supplies (late)"
+}

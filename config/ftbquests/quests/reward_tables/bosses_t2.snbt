@@ -1,0 +1,109 @@
+{
+	id: "3A73BD4832B7FF7B"
+	loot_size: 1
+	order_index: 31
+	rewards: [
+		{
+			count: 4
+			id: "1EFD03D4C013B709"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 8.0f
+		}
+		{
+			id: "150AC61696CD4159"
+			item: {
+				count: 1
+				id: "minecraft:enchanted_golden_apple"
+			}
+			weight: 2.27f
+		}
+		{
+			count: 4
+			id: "0EDD8EC1D278850F"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 10.29f
+		}
+		{
+			count: 2
+			id: "7F997FC05571B385"
+			item: {
+				count: 1
+				id: "minecraft:netherite_scrap"
+			}
+			weight: 5.84f
+		}
+		{
+			id: "687129A778A060D7"
+			item: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+			weight: 4.97f
+		}
+		{
+			count: 32
+			id: "5F6B947F8CAEA2D4"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 15.02f
+		}
+		{
+			count: 2
+			id: "3F74BACA7572F047"
+			item: {
+				count: 1
+				id: "cataclysm:witherite_ingot"
+			}
+			weight: 6.39f
+		}
+		{
+			id: "763A40A80DCD0F1C"
+			item: {
+				count: 1
+				id: "cataclysm:ignitium_ingot"
+			}
+			weight: 4.83f
+		}
+		{
+			count: 2
+			id: "2463A06BE5B87B33"
+			item: {
+				count: 1
+				id: "aquamirae:abyssal_amethyst"
+			}
+			weight: 8.22f
+		}
+		{
+			id: "2EB37AE9BEB456FB"
+			item: {
+				count: 1
+				id: "bosses_of_mass_destruction:ancient_anima"
+			}
+			weight: 9.33f
+		}
+		{
+			id: "4A88C3D2B1130AA7"
+			item: {
+				count: 1
+				id: "apotheosis:sigil_of_enhancement"
+			}
+			weight: 10.58f
+		}
+		{
+			id: "6C66DAF6340C2064"
+			item: {
+				count: 1
+				id: "minecraft:nether_star"
+			}
+			weight: 4.0f
+		}
+	]
+}

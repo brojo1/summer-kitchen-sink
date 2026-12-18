@@ -1,0 +1,112 @@
+{
+	id: "6FD4ACEE96B065FC"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{
+			count: 16
+			id: "454DF436A13D2128"
+			item: {
+				count: 1
+				id: "mekanism:ingot_osmium"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "18D8F2153FFA3B39"
+			item: {
+				count: 1
+				id: "mekanism:ingot_steel"
+			}
+			weight: 9.07f
+		}
+		{
+			count: 8
+			id: "0FCE846B52DBF196"
+			item: {
+				count: 1
+				id: "mekanism:alloy_infused"
+			}
+			weight: 10.29f
+		}
+		{
+			count: 4
+			id: "5A1A06BBB723B563"
+			item: {
+				count: 1
+				id: "mekanism:basic_control_circuit"
+			}
+			weight: 11.68f
+		}
+		{
+			count: 4
+			id: "2A21DD60C9DFC3FF"
+			item: {
+				count: 1
+				id: "mekanism:alloy_reinforced"
+			}
+			weight: 8.28f
+		}
+		{
+			count: 2
+			id: "2B3D059EFC0736BC"
+			item: {
+				count: 1
+				id: "mekanism:advanced_control_circuit"
+			}
+			weight: 9.39f
+		}
+		{
+			id: "18582781AE93342C"
+			item: {
+				count: 1
+				id: "mekanism:upgrade_speed"
+			}
+			weight: 8.52f
+		}
+		{
+			id: "12D37CFB474D5D9A"
+			item: {
+				count: 1
+				id: "mekanism:upgrade_energy"
+			}
+			weight: 9.66f
+		}
+		{
+			count: 2
+			id: "5F6E886FB1625D59"
+			item: {
+				count: 1
+				id: "mekanism:alloy_atomic"
+			}
+			weight: 5.48f
+		}
+		{
+			id: "2D608A5339C57D90"
+			item: {
+				count: 1
+				id: "mekanism:elite_control_circuit"
+			}
+			weight: 6.22f
+		}
+		{
+			count: 8
+			id: "47EBE79AE5AE0958"
+			item: {
+				count: 1
+				id: "mekanism:hdpe_pellet"
+			}
+			weight: 10.58f
+		}
+		{
+			count: 2
+			id: "41B709E122E6238D"
+			item: {
+				count: 1
+				id: "mekanism:ingot_refined_obsidian"
+			}
+			weight: 8.0f
+		}
+	]
+}

@@ -1,0 +1,111 @@
+{
+	id: "77FD3C2643944CC7"
+	loot_size: 1
+	order_index: 27
+	rewards: [
+		{
+			count: 8
+			id: "240B5FC48B6192F0"
+			item: {
+				count: 1
+				id: "occultism:datura_seeds"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "28989DD5D36483F1"
+			item: {
+				count: 1
+				id: "occultism:otherworld_essence"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 4
+			id: "050D0781D381DAD2"
+			item: {
+				count: 1
+				id: "occultism:demons_dream_essence"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "00AAE049AF44F797"
+			item: {
+				count: 1
+				id: "occultism:chalk_white"
+			}
+			weight: 5.0f
+		}
+		{
+			id: "180EC61B951DFB97"
+			item: {
+				count: 1
+				id: "occultism:chalk_gold"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "5098E11C853C2962"
+			item: {
+				count: 1
+				id: "occultism:purified_ink"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 8
+			id: "5BDEA20CE9897F4A"
+			item: {
+				count: 1
+				id: "occultism:tallow"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "79F1963AC6B6172E"
+			item: {
+				count: 1
+				id: "occultism:iesnium_ingot"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "317150150AB0BE94"
+			item: {
+				count: 1
+				id: "occultism:afrit_essence"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "7257BFBCAFD4C66D"
+			item: {
+				count: 1
+				id: "occultism:spirit_attuned_gem"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "0F2468FF55011072"
+			item: {
+				count: 1
+				id: "occultism:otherworld_sapling"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "050CB98F893CEB3C"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 6.0f
+		}
+	]
+}

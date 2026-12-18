@@ -1,0 +1,44 @@
+{
+  "title": {
+    "translate": "ssk.tree.survival",
+    "fallback": "Survival"
+  },
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:golden_apple"
+    }
+  },
+  "background": {
+    "texture": "minecraft:textures/block/moss_block.png",
+    "width": 16,
+    "height": 16,
+    "position": "tile"
+  },
+  "colors": {
+    "connections": {
+      "locked": {
+        "fill": "#3A3A3A",
+        "stroke": "#000000"
+      },
+      "available": {
+        "fill": "#B0B0B0",
+        "stroke": "#000000"
+      },
+      "affordable": {
+        "fill": "#FFFFFF",
+        "stroke": "#000000"
+      },
+      "unlocked": {
+        "fill": "#5CC060",
+        "stroke": "#000000"
+      },
+      "excluded": {
+        "fill": "#5A1010",
+        "stroke": "#000000"
+      }
+    }
+  },
+  "unlocked_by_default": true,
+  "starting_points": 1
+}

@@ -1,0 +1,23 @@
+{
+ "item.kubejs.infinity_lava_cell": "ME Infinity Lava Cell",
+ "ssk.command.disabled": "That command is disabled on this server.",
+ "ssk.remote.already_used": "§cThe Stellar Remote has already been used.",
+ "ssk.remote.used": "§6The Stellar Remote has been used. It will crumble soon.",
+ "ssk.tpa.level": "%s level",
+ "ssk.tpa.levels": "%s levels",
+ "ssk.tpa.self": "You can't teleport to yourself.",
+ "ssk.tpa.cant_afford": "Teleporting to %s costs %s; you have %s.",
+ "ssk.tpa.sent": "Teleport request sent to %s (costs you %s if accepted, expires in 60 s).",
+ "ssk.tpa.incoming": "%s wants to teleport to you. ",
+ "ssk.tpa.accept": "[Accept]",
+ "ssk.tpa.deny": "[Deny]",
+ "ssk.tpa.none_accept": "No teleport request to accept (they expire after 60 s).",
+ "ssk.tpa.offline": "%s is no longer online.",
+ "ssk.tpa.failed": "Teleport to %s failed: it now costs %s and you have %s.",
+ "ssk.tpa.poor": "%s no longer has enough levels to teleport.",
+ "ssk.tpa.done": "Teleported to %s for %s.",
+ "ssk.tpa.arrived": "%s teleported to you.",
+ "ssk.tpa.none_deny": "No teleport request to deny.",
+ "ssk.tpa.denied_you": "%s denied your teleport request.",
+ "ssk.tpa.denied": "Teleport request from %s denied."
+}

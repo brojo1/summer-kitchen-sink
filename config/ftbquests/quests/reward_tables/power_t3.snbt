@@ -1,0 +1,97 @@
+{
+	id: "3C683EEB8A27D362"
+	loot_size: 1
+	order_index: 14
+	rewards: [
+		{
+			count: 16
+			id: "426583635B3557B2"
+			item: {
+				count: 1
+				id: "powah:dielectric_paste"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "4274B1BDF5816BA7"
+			item: {
+				count: 1
+				id: "powah:steel_energized"
+			}
+			weight: 10.89f
+		}
+		{
+			count: 4
+			id: "6AA0ABF3A6907961"
+			item: {
+				count: 1
+				id: "powah:crystal_blazing"
+			}
+			weight: 9.26f
+		}
+		{
+			count: 2
+			id: "7CFFA009FEEA9730"
+			item: {
+				count: 1
+				id: "powah:crystal_niotic"
+			}
+			weight: 7.56f
+		}
+		{
+			count: 4
+			id: "05CB7C7C51374E95"
+			item: {
+				count: 1
+				id: "mekanismgenerators:solar_panel"
+			}
+			weight: 20.57f
+		}
+		{
+			count: 4
+			id: "5AAF6348AA62C6E1"
+			item: {
+				count: 1
+				id: "mekanismgenerators:turbine_blade"
+			}
+			weight: 18.66f
+		}
+		{
+			count: 16
+			id: "0B3ABD99B63EFFB4"
+			item: {
+				count: 1
+				id: "fluxnetworks:flux_dust"
+			}
+			weight: 50.8f
+		}
+		{
+			count: 2
+			id: "7CFF6279BF38132D"
+			item: {
+				count: 1
+				id: "fluxnetworks:flux_core"
+			}
+			weight: 34.56f
+		}
+		{
+			count: 8
+			id: "1214EE6FB4BE0ACF"
+			item: {
+				count: 1
+				id: "colossal_reactors:graphite_ingot"
+			}
+			weight: 58.79f
+		}
+		{
+			count: 8
+			id: "67F5D2C988122515"
+			item: {
+				count: 1
+				id: "mekanism:ingot_steel"
+			}
+			weight: 96.0f
+		}
+	]
+}

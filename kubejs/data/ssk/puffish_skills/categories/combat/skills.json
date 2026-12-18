@@ -1,0 +1,338 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "root",
+    "root": true
+  },
+  "core_0": {
+    "x": 0,
+    "y": -62,
+    "definition": "core_0"
+  },
+  "core_1": {
+    "x": 54,
+    "y": -31,
+    "definition": "core_1"
+  },
+  "core_2": {
+    "x": 54,
+    "y": 31,
+    "definition": "core_2"
+  },
+  "core_3": {
+    "x": 0,
+    "y": 62,
+    "definition": "core_3"
+  },
+  "core_4": {
+    "x": -54,
+    "y": 31,
+    "definition": "core_4"
+  },
+  "core_5": {
+    "x": -54,
+    "y": -31,
+    "definition": "core_5"
+  },
+  "berserker_entry": {
+    "x": 0,
+    "y": -115,
+    "definition": "berserker_entry"
+  },
+  "berserker_a1": {
+    "x": -26,
+    "y": -158,
+    "definition": "berserker_a1"
+  },
+  "berserker_a2": {
+    "x": -26,
+    "y": -198,
+    "definition": "berserker_a2"
+  },
+  "berserker_a3": {
+    "x": -26,
+    "y": -238,
+    "definition": "berserker_a3"
+  },
+  "berserker_b1": {
+    "x": 26,
+    "y": -158,
+    "definition": "berserker_b1"
+  },
+  "berserker_b2": {
+    "x": 26,
+    "y": -198,
+    "definition": "berserker_b2"
+  },
+  "berserker_b3": {
+    "x": 26,
+    "y": -238,
+    "definition": "berserker_b3"
+  },
+  "berserker_keystone": {
+    "x": 0,
+    "y": -285,
+    "definition": "berserker_keystone"
+  },
+  "berserker_ma1": {
+    "x": -26,
+    "y": -330,
+    "definition": "berserker_ma1"
+  },
+  "berserker_ma2": {
+    "x": -26,
+    "y": -370,
+    "definition": "berserker_ma2"
+  },
+  "berserker_ma3": {
+    "x": -26,
+    "y": -410,
+    "definition": "berserker_ma3"
+  },
+  "berserker_ma4": {
+    "x": -26,
+    "y": -450,
+    "definition": "berserker_ma4"
+  },
+  "berserker_mb1": {
+    "x": 26,
+    "y": -330,
+    "definition": "berserker_mb1"
+  },
+  "berserker_mb2": {
+    "x": 26,
+    "y": -370,
+    "definition": "berserker_mb2"
+  },
+  "berserker_mb3": {
+    "x": 26,
+    "y": -410,
+    "definition": "berserker_mb3"
+  },
+  "berserker_mb4": {
+    "x": 26,
+    "y": -450,
+    "definition": "berserker_mb4"
+  },
+  "berserker_capstone": {
+    "x": 0,
+    "y": -500,
+    "definition": "berserker_capstone"
+  },
+  "berserker_t1": {
+    "x": 0,
+    "y": -545,
+    "definition": "berserker_t1"
+  },
+  "berserker_t2": {
+    "x": 0,
+    "y": -585,
+    "definition": "berserker_t2"
+  },
+  "berserker_t3": {
+    "x": 0,
+    "y": -625,
+    "definition": "berserker_t3"
+  },
+  "marksman_entry": {
+    "x": 100,
+    "y": 57,
+    "definition": "marksman_entry"
+  },
+  "marksman_a1": {
+    "x": 150,
+    "y": 56,
+    "definition": "marksman_a1"
+  },
+  "marksman_a2": {
+    "x": 184,
+    "y": 76,
+    "definition": "marksman_a2"
+  },
+  "marksman_a3": {
+    "x": 219,
+    "y": 96,
+    "definition": "marksman_a3"
+  },
+  "marksman_b1": {
+    "x": 124,
+    "y": 102,
+    "definition": "marksman_b1"
+  },
+  "marksman_b2": {
+    "x": 158,
+    "y": 122,
+    "definition": "marksman_b2"
+  },
+  "marksman_b3": {
+    "x": 193,
+    "y": 142,
+    "definition": "marksman_b3"
+  },
+  "marksman_keystone": {
+    "x": 247,
+    "y": 142,
+    "definition": "marksman_keystone"
+  },
+  "marksman_ma1": {
+    "x": 299,
+    "y": 142,
+    "definition": "marksman_ma1"
+  },
+  "marksman_ma2": {
+    "x": 333,
+    "y": 162,
+    "definition": "marksman_ma2"
+  },
+  "marksman_ma3": {
+    "x": 368,
+    "y": 182,
+    "definition": "marksman_ma3"
+  },
+  "marksman_ma4": {
+    "x": 403,
+    "y": 202,
+    "definition": "marksman_ma4"
+  },
+  "marksman_mb1": {
+    "x": 273,
+    "y": 188,
+    "definition": "marksman_mb1"
+  },
+  "marksman_mb2": {
+    "x": 307,
+    "y": 208,
+    "definition": "marksman_mb2"
+  },
+  "marksman_mb3": {
+    "x": 342,
+    "y": 228,
+    "definition": "marksman_mb3"
+  },
+  "marksman_mb4": {
+    "x": 377,
+    "y": 248,
+    "definition": "marksman_mb4"
+  },
+  "marksman_capstone": {
+    "x": 433,
+    "y": 250,
+    "definition": "marksman_capstone"
+  },
+  "marksman_t1": {
+    "x": 472,
+    "y": 272,
+    "definition": "marksman_t1"
+  },
+  "marksman_t2": {
+    "x": 507,
+    "y": 292,
+    "definition": "marksman_t2"
+  },
+  "marksman_t3": {
+    "x": 541,
+    "y": 312,
+    "definition": "marksman_t3"
+  },
+  "guardian_entry": {
+    "x": -100,
+    "y": 58,
+    "definition": "guardian_entry"
+  },
+  "guardian_a1": {
+    "x": -124,
+    "y": 102,
+    "definition": "guardian_a1"
+  },
+  "guardian_a2": {
+    "x": -158,
+    "y": 122,
+    "definition": "guardian_a2"
+  },
+  "guardian_a3": {
+    "x": -193,
+    "y": 142,
+    "definition": "guardian_a3"
+  },
+  "guardian_b1": {
+    "x": -150,
+    "y": 56,
+    "definition": "guardian_b1"
+  },
+  "guardian_b2": {
+    "x": -184,
+    "y": 76,
+    "definition": "guardian_b2"
+  },
+  "guardian_b3": {
+    "x": -219,
+    "y": 96,
+    "definition": "guardian_b3"
+  },
+  "guardian_keystone": {
+    "x": -247,
+    "y": 143,
+    "definition": "guardian_keystone"
+  },
+  "guardian_ma1": {
+    "x": -273,
+    "y": 188,
+    "definition": "guardian_ma1"
+  },
+  "guardian_ma2": {
+    "x": -307,
+    "y": 208,
+    "definition": "guardian_ma2"
+  },
+  "guardian_ma3": {
+    "x": -342,
+    "y": 228,
+    "definition": "guardian_ma3"
+  },
+  "guardian_ma4": {
+    "x": -377,
+    "y": 248,
+    "definition": "guardian_ma4"
+  },
+  "guardian_mb1": {
+    "x": -299,
+    "y": 142,
+    "definition": "guardian_mb1"
+  },
+  "guardian_mb2": {
+    "x": -333,
+    "y": 162,
+    "definition": "guardian_mb2"
+  },
+  "guardian_mb3": {
+    "x": -368,
+    "y": 182,
+    "definition": "guardian_mb3"
+  },
+  "guardian_mb4": {
+    "x": -403,
+    "y": 202,
+    "definition": "guardian_mb4"
+  },
+  "guardian_capstone": {
+    "x": -433,
+    "y": 250,
+    "definition": "guardian_capstone"
+  },
+  "guardian_t1": {
+    "x": -472,
+    "y": 273,
+    "definition": "guardian_t1"
+  },
+  "guardian_t2": {
+    "x": -507,
+    "y": 293,
+    "definition": "guardian_t2"
+  },
+  "guardian_t3": {
+    "x": -541,
+    "y": 313,
+    "definition": "guardian_t3"
+  }
+}

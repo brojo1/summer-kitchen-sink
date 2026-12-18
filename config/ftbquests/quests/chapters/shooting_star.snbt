@@ -1,0 +1,130 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "shooting_star"
+	group: ""
+	icon: {
+		count: 1
+		id: "shooting_star_demo:stellar_remote"
+	}
+	id: "661B37E1E74737CE"
+	images: [ ]
+	order_index: 0
+	quest_links: [
+		{
+			id: "7DB89683430FD94E"
+			linked_quest: "0393D3F0A9748082"
+			shape: "gear"
+			size: 1.5d
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			id: "218FB60F2096508A"
+			linked_quest: "5AE382AC914AB4E6"
+			shape: "gear"
+			size: 1.5d
+			x: 3.9d
+			y: -2.25d
+		}
+		{
+			id: "65BE4CB828CD41AC"
+			linked_quest: "7485047194C90B7A"
+			shape: "gear"
+			size: 1.5d
+			x: 3.9d
+			y: 2.25d
+		}
+		{
+			id: "69C2D0ECD83C5E14"
+			linked_quest: "4621AFFAB66F01E2"
+			shape: "gear"
+			size: 1.5d
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			id: "5604B8B45190F5BC"
+			linked_quest: "0D6DF33DEA5A0DC8"
+			shape: "gear"
+			size: 1.5d
+			x: -3.9d
+			y: 2.25d
+		}
+		{
+			id: "64E19C72CEC2620A"
+			linked_quest: "679F93B7C8D5071A"
+			shape: "gear"
+			size: 1.5d
+			x: -3.9d
+			y: -2.25d
+		}
+	]
+	quests: [
+		{
+			id: "03653DC124125CB6"
+			invisible: true
+			progression_mode: "linear"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "461AC3828E0FD07A"
+					type: "checkmark"
+				}
+			]
+			x: -12.0d
+			y: -13.5d
+		}
+		{
+			dependencies: [
+				"03653DC124125CB6"
+			]
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			id: "4692ACED437B6A56"
+			progression_mode: "linear"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "1829430E48C611F6"
+					type: "checkmark"
+				}
+			]
+			x: -12.0d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"0393D3F0A9748082"
+				"5AE382AC914AB4E6"
+				"7485047194C90B7A"
+				"4621AFFAB66F01E2"
+				"0D6DF33DEA5A0DC8"
+				"679F93B7C8D5071A"
+			]
+			id: "37815C4F76FC313F"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "0028813F138FAE16"
+					item: {
+						count: 1
+						id: "shooting_star_demo:stellar_remote"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "610BCD5888E048CE"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

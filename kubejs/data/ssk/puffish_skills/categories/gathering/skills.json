@@ -1,0 +1,338 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "root",
+    "root": true
+  },
+  "core_0": {
+    "x": 0,
+    "y": -62,
+    "definition": "core_0"
+  },
+  "core_1": {
+    "x": 54,
+    "y": -31,
+    "definition": "core_1"
+  },
+  "core_2": {
+    "x": 54,
+    "y": 31,
+    "definition": "core_2"
+  },
+  "core_3": {
+    "x": 0,
+    "y": 62,
+    "definition": "core_3"
+  },
+  "core_4": {
+    "x": -54,
+    "y": 31,
+    "definition": "core_4"
+  },
+  "core_5": {
+    "x": -54,
+    "y": -31,
+    "definition": "core_5"
+  },
+  "miner_entry": {
+    "x": 0,
+    "y": -115,
+    "definition": "miner_entry"
+  },
+  "miner_a1": {
+    "x": -26,
+    "y": -158,
+    "definition": "miner_a1"
+  },
+  "miner_a2": {
+    "x": -26,
+    "y": -198,
+    "definition": "miner_a2"
+  },
+  "miner_a3": {
+    "x": -26,
+    "y": -238,
+    "definition": "miner_a3"
+  },
+  "miner_b1": {
+    "x": 26,
+    "y": -158,
+    "definition": "miner_b1"
+  },
+  "miner_b2": {
+    "x": 26,
+    "y": -198,
+    "definition": "miner_b2"
+  },
+  "miner_b3": {
+    "x": 26,
+    "y": -238,
+    "definition": "miner_b3"
+  },
+  "miner_keystone": {
+    "x": 0,
+    "y": -285,
+    "definition": "miner_keystone"
+  },
+  "miner_ma1": {
+    "x": -26,
+    "y": -330,
+    "definition": "miner_ma1"
+  },
+  "miner_ma2": {
+    "x": -26,
+    "y": -370,
+    "definition": "miner_ma2"
+  },
+  "miner_ma3": {
+    "x": -26,
+    "y": -410,
+    "definition": "miner_ma3"
+  },
+  "miner_ma4": {
+    "x": -26,
+    "y": -450,
+    "definition": "miner_ma4"
+  },
+  "miner_mb1": {
+    "x": 26,
+    "y": -330,
+    "definition": "miner_mb1"
+  },
+  "miner_mb2": {
+    "x": 26,
+    "y": -370,
+    "definition": "miner_mb2"
+  },
+  "miner_mb3": {
+    "x": 26,
+    "y": -410,
+    "definition": "miner_mb3"
+  },
+  "miner_mb4": {
+    "x": 26,
+    "y": -450,
+    "definition": "miner_mb4"
+  },
+  "miner_capstone": {
+    "x": 0,
+    "y": -500,
+    "definition": "miner_capstone"
+  },
+  "miner_t1": {
+    "x": 0,
+    "y": -545,
+    "definition": "miner_t1"
+  },
+  "miner_t2": {
+    "x": 0,
+    "y": -585,
+    "definition": "miner_t2"
+  },
+  "miner_t3": {
+    "x": 0,
+    "y": -625,
+    "definition": "miner_t3"
+  },
+  "lumberjack_entry": {
+    "x": 100,
+    "y": 57,
+    "definition": "lumberjack_entry"
+  },
+  "lumberjack_a1": {
+    "x": 150,
+    "y": 56,
+    "definition": "lumberjack_a1"
+  },
+  "lumberjack_a2": {
+    "x": 184,
+    "y": 76,
+    "definition": "lumberjack_a2"
+  },
+  "lumberjack_a3": {
+    "x": 219,
+    "y": 96,
+    "definition": "lumberjack_a3"
+  },
+  "lumberjack_b1": {
+    "x": 124,
+    "y": 102,
+    "definition": "lumberjack_b1"
+  },
+  "lumberjack_b2": {
+    "x": 158,
+    "y": 122,
+    "definition": "lumberjack_b2"
+  },
+  "lumberjack_b3": {
+    "x": 193,
+    "y": 142,
+    "definition": "lumberjack_b3"
+  },
+  "lumberjack_keystone": {
+    "x": 247,
+    "y": 142,
+    "definition": "lumberjack_keystone"
+  },
+  "lumberjack_ma1": {
+    "x": 299,
+    "y": 142,
+    "definition": "lumberjack_ma1"
+  },
+  "lumberjack_ma2": {
+    "x": 333,
+    "y": 162,
+    "definition": "lumberjack_ma2"
+  },
+  "lumberjack_ma3": {
+    "x": 368,
+    "y": 182,
+    "definition": "lumberjack_ma3"
+  },
+  "lumberjack_ma4": {
+    "x": 403,
+    "y": 202,
+    "definition": "lumberjack_ma4"
+  },
+  "lumberjack_mb1": {
+    "x": 273,
+    "y": 188,
+    "definition": "lumberjack_mb1"
+  },
+  "lumberjack_mb2": {
+    "x": 307,
+    "y": 208,
+    "definition": "lumberjack_mb2"
+  },
+  "lumberjack_mb3": {
+    "x": 342,
+    "y": 228,
+    "definition": "lumberjack_mb3"
+  },
+  "lumberjack_mb4": {
+    "x": 377,
+    "y": 248,
+    "definition": "lumberjack_mb4"
+  },
+  "lumberjack_capstone": {
+    "x": 433,
+    "y": 250,
+    "definition": "lumberjack_capstone"
+  },
+  "lumberjack_t1": {
+    "x": 472,
+    "y": 272,
+    "definition": "lumberjack_t1"
+  },
+  "lumberjack_t2": {
+    "x": 507,
+    "y": 292,
+    "definition": "lumberjack_t2"
+  },
+  "lumberjack_t3": {
+    "x": 541,
+    "y": 312,
+    "definition": "lumberjack_t3"
+  },
+  "excavator_entry": {
+    "x": -100,
+    "y": 58,
+    "definition": "excavator_entry"
+  },
+  "excavator_a1": {
+    "x": -124,
+    "y": 102,
+    "definition": "excavator_a1"
+  },
+  "excavator_a2": {
+    "x": -158,
+    "y": 122,
+    "definition": "excavator_a2"
+  },
+  "excavator_a3": {
+    "x": -193,
+    "y": 142,
+    "definition": "excavator_a3"
+  },
+  "excavator_b1": {
+    "x": -150,
+    "y": 56,
+    "definition": "excavator_b1"
+  },
+  "excavator_b2": {
+    "x": -184,
+    "y": 76,
+    "definition": "excavator_b2"
+  },
+  "excavator_b3": {
+    "x": -219,
+    "y": 96,
+    "definition": "excavator_b3"
+  },
+  "excavator_keystone": {
+    "x": -247,
+    "y": 143,
+    "definition": "excavator_keystone"
+  },
+  "excavator_ma1": {
+    "x": -273,
+    "y": 188,
+    "definition": "excavator_ma1"
+  },
+  "excavator_ma2": {
+    "x": -307,
+    "y": 208,
+    "definition": "excavator_ma2"
+  },
+  "excavator_ma3": {
+    "x": -342,
+    "y": 228,
+    "definition": "excavator_ma3"
+  },
+  "excavator_ma4": {
+    "x": -377,
+    "y": 248,
+    "definition": "excavator_ma4"
+  },
+  "excavator_mb1": {
+    "x": -299,
+    "y": 142,
+    "definition": "excavator_mb1"
+  },
+  "excavator_mb2": {
+    "x": -333,
+    "y": 162,
+    "definition": "excavator_mb2"
+  },
+  "excavator_mb3": {
+    "x": -368,
+    "y": 182,
+    "definition": "excavator_mb3"
+  },
+  "excavator_mb4": {
+    "x": -403,
+    "y": 202,
+    "definition": "excavator_mb4"
+  },
+  "excavator_capstone": {
+    "x": -433,
+    "y": 250,
+    "definition": "excavator_capstone"
+  },
+  "excavator_t1": {
+    "x": -472,
+    "y": 273,
+    "definition": "excavator_t1"
+  },
+  "excavator_t2": {
+    "x": -507,
+    "y": 293,
+    "definition": "excavator_t2"
+  },
+  "excavator_t3": {
+    "x": -541,
+    "y": 313,
+    "definition": "excavator_t3"
+  }
+}

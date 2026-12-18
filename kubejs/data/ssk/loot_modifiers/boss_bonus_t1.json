@@ -1,0 +1,31 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "block_factorys_bosses:entities/infernal_dragon"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "block_factorys_bosses:entities/kraken"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "block_factorys_bosses:entities/sandworm"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "block_factorys_bosses:entities/underworld_knight"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "block_factorys_bosses:entities/yeti"
+        }
+      ]
+    }
+  ],
+  "table": "ssk:boss_bonus_t1"
+}

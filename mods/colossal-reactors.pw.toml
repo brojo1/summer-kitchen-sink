@@ -1,0 +1,13 @@
+name = "Colossal Reactors"
+filename = "colossal_reactors-2.3.2.0.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/x18RjbsF/versions/vEqPFJY7/colossal_reactors-2.3.2.0.2-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "16176192833edb1d88e506e58c06a89e1af9f1139e942efa73471d0b1f499a00d9a5f200c73ac5bef27c17ad8fcc4a13152b0791019ecf7fb88f7f925046bb94"
+
+[update]
+[update.modrinth]
+mod-id = "x18RjbsF"
+version = "vEqPFJY7"

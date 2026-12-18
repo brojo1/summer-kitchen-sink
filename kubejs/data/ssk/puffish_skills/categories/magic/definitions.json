@@ -1,0 +1,2798 @@
+{
+  "root": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:book"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": 10,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 10,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 1.5,
+    "title": {
+      "translate": "ssk.skill.magic.root.title",
+      "fallback": "Apprentice"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.root.desc",
+      "fallback": "+10 max mana (Iron's), +10 max mana (Ars)"
+    },
+    "extra_description": {
+      "translate": "ssk.skill.magic.root.extra",
+      "fallback": "Iron's Spells and Ars Nouveau both count."
+    }
+  },
+  "core_0": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.core_0.title",
+      "fallback": "Arcane Spark"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.core_0.desc",
+      "fallback": "+5% magic damage"
+    }
+  },
+  "core_1": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:lapis_lazuli"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": 0.07,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.core_1.title",
+      "fallback": "Deep Breath"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.core_1.desc",
+      "fallback": "+7% max mana (Iron's)"
+    }
+  },
+  "core_2": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:amethyst_shard"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.core_2.title",
+      "fallback": "Focus"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.core_2.desc",
+      "fallback": "+5% magic damage"
+    }
+  },
+  "core_3": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "ars_nouveau:source_gem"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 7,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.core_3.title",
+      "fallback": "Source Attunement"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.core_3.desc",
+      "fallback": "+7 max mana (Ars)"
+    }
+  },
+  "core_4": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:mana_regen",
+          "value": 0.07,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.core_4.title",
+      "fallback": "Steady Flow"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.core_4.desc",
+      "fallback": "+7% mana regen (Iron's)"
+    }
+  },
+  "core_5": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "ars_nouveau:magebloom"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.core_5.title",
+      "fallback": "Source Flow"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.core_5.desc",
+      "fallback": "+0.35 mana/s (Ars)"
+    }
+  },
+  "battlemage_entry": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "irons_spellbooks:arcane_essence"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_power",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 1.25,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_entry.title",
+      "fallback": "Battlemage"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_entry.desc",
+      "fallback": "+5% magic damage, +5% spell power (Iron's)"
+    },
+    "extra_description": {
+      "translate": "ssk.skill.magic.battlemage_entry.extra",
+      "fallback": "Magic is just another weapon."
+    }
+  },
+  "battlemage_a1": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:fire_charge"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.07,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_a1.title",
+      "fallback": "Destruction I"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_a1.desc",
+      "fallback": "+7% magic damage (choosing this path locks the other one)"
+    }
+  },
+  "battlemage_a2": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:fire_charge"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.07,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_a2.title",
+      "fallback": "Destruction II"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_a2.desc",
+      "fallback": "+7% magic damage"
+    }
+  },
+  "battlemage_a3": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:fire_charge"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.07,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_a3.title",
+      "fallback": "Destruction III"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_a3.desc",
+      "fallback": "+7% magic damage"
+    }
+  },
+  "battlemage_b1": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_rod"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_power",
+          "value": 0.07,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_b1.title",
+      "fallback": "Empower I"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_b1.desc",
+      "fallback": "+7% spell power (Iron's) (choosing this path locks the other one)"
+    }
+  },
+  "battlemage_b2": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_rod"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_power",
+          "value": 0.07,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_b2.title",
+      "fallback": "Empower II"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_b2.desc",
+      "fallback": "+7% spell power (Iron's)"
+    }
+  },
+  "battlemage_b3": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_rod"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_power",
+          "value": 0.07,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_b3.title",
+      "fallback": "Empower III"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_b3.desc",
+      "fallback": "+7% spell power (Iron's)"
+    }
+  },
+  "battlemage_keystone": {
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "irons_spellbooks:instant_mana"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_power",
+          "value": 0.09,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "ssk_perk_mana_siphon"
+        }
+      }
+    ],
+    "cost": 2,
+    "size": 1.5,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_keystone.title",
+      "fallback": "Mana Siphon"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_keystone.desc",
+      "fallback": "✦ Kills refill mana (Iron's Instant Mana + Ars Mana Regeneration), Always active: Spell Damage I (Ars) + Charged I (Iron's), +9% spell power (Iron's) (costs 2 points)"
+    }
+  },
+  "battlemage_ma1": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:fire_charge"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:fire_spell_power",
+          "value": 0.08,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:ice_spell_power",
+          "value": 0.08,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:lightning_spell_power",
+          "value": 0.08,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_ma1.title",
+      "fallback": "Elementalist I"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_ma1.desc",
+      "fallback": "+8% fire spell power (Iron's), +8% ice spell power (Iron's), +8% lightning spell power (Iron's) (choosing this branch locks the other one)"
+    }
+  },
+  "battlemage_ma2": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:fire_charge"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:fire_spell_power",
+          "value": 0.08,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:ice_spell_power",
+          "value": 0.08,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:lightning_spell_power",
+          "value": 0.08,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_ma2.title",
+      "fallback": "Elementalist II"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_ma2.desc",
+      "fallback": "+8% fire spell power (Iron's), +8% ice spell power (Iron's), +8% lightning spell power (Iron's)"
+    }
+  },
+  "battlemage_ma3": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:fire_charge"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:fire_spell_power",
+          "value": 0.08,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:ice_spell_power",
+          "value": 0.08,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:lightning_spell_power",
+          "value": 0.08,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_ma3.title",
+      "fallback": "Elementalist III"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_ma3.desc",
+      "fallback": "+8% fire spell power (Iron's), +8% ice spell power (Iron's), +8% lightning spell power (Iron's)"
+    }
+  },
+  "battlemage_ma4": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:lightning_rod"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:fire_damage",
+          "value": 2,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:cold_damage",
+          "value": 2,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_ma4.title",
+      "fallback": "Elemental Fury"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_ma4.desc",
+      "fallback": "+2 fire damage per hit, +2 cold damage per hit, +10% magic damage"
+    }
+  },
+  "battlemage_mb1": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_sword"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_mb1.title",
+      "fallback": "Spellblade I"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_mb1.desc",
+      "fallback": "+10% magic damage, +8% melee damage (choosing this branch locks the other one)"
+    }
+  },
+  "battlemage_mb2": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_sword"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_mb2.title",
+      "fallback": "Spellblade II"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_mb2.desc",
+      "fallback": "+10% magic damage, +8% melee damage"
+    }
+  },
+  "battlemage_mb3": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_sword"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_mb3.title",
+      "fallback": "Spellblade III"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_mb3.desc",
+      "fallback": "+10% magic damage, +8% melee damage"
+    }
+  },
+  "battlemage_mb4": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:diamond_sword"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_mb4.title",
+      "fallback": "Runeblade"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_mb4.desc",
+      "fallback": "+10% magic damage, +10% melee damage, +10% attack speed"
+    }
+  },
+  "battlemage_capstone": {
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "irons_spellbooks:charged"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_power",
+          "value": 0.1,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "ssk_perk_archon"
+        }
+      }
+    ],
+    "cost": 3,
+    "size": 1.5,
+    "required_spent_points": 16,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_capstone.title",
+      "fallback": "Archon"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_capstone.desc",
+      "fallback": "✦ Magic kills give Iron's Instant Mana and Strength I for 5 s, Always active: Spell Damage II (Ars) + Charged II (Iron's), +10% magic damage, +10% spell power (Iron's) (costs 3 points) (needs 16 points spent in this tree)"
+    }
+  },
+  "battlemage_t1": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:amethyst_cluster"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.12,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_power",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_t1.title",
+      "fallback": "Arcane Mastery I"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_t1.desc",
+      "fallback": "+12% magic damage, +5% spell power (Iron's)"
+    }
+  },
+  "battlemage_t2": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:amethyst_cluster"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.12,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_power",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_t2.title",
+      "fallback": "Arcane Mastery II"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_t2.desc",
+      "fallback": "+12% magic damage, +5% spell power (Iron's)"
+    }
+  },
+  "battlemage_t3": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:amethyst_cluster"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.12,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_power",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.battlemage_t3.title",
+      "fallback": "Arcane Mastery III"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.battlemage_t3.desc",
+      "fallback": "+12% magic damage, +5% spell power (Iron's)"
+    }
+  },
+  "scholar_entry": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:writable_book"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": 0.07,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 7,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 1.25,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_entry.title",
+      "fallback": "Scholar"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_entry.desc",
+      "fallback": "+7% max mana (Iron's), +7 max mana (Ars)"
+    },
+    "extra_description": {
+      "translate": "ssk.skill.magic.scholar_entry.extra",
+      "fallback": "A deeper well, a faster spring."
+    }
+  },
+  "scholar_a1": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:lapis_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": 0.07,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 7,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_a1.title",
+      "fallback": "Deep Reserves I"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_a1.desc",
+      "fallback": "+7% max mana (Iron's), +7 max mana (Ars) (choosing this path locks the other one)"
+    }
+  },
+  "scholar_a2": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:lapis_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": 0.07,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 7,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_a2.title",
+      "fallback": "Deep Reserves II"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_a2.desc",
+      "fallback": "+7% max mana (Iron's), +7 max mana (Ars)"
+    }
+  },
+  "scholar_a3": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:lapis_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": 0.07,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 7,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_a3.title",
+      "fallback": "Deep Reserves III"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_a3.desc",
+      "fallback": "+7% max mana (Iron's), +7 max mana (Ars)"
+    }
+  },
+  "scholar_b1": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:prismarine_crystals"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:mana_regen",
+          "value": 0.07,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_b1.title",
+      "fallback": "Flowing Mana I"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_b1.desc",
+      "fallback": "+7% mana regen (Iron's), +0.35 mana/s (Ars) (choosing this path locks the other one)"
+    }
+  },
+  "scholar_b2": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:prismarine_crystals"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:mana_regen",
+          "value": 0.07,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_b2.title",
+      "fallback": "Flowing Mana II"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_b2.desc",
+      "fallback": "+7% mana regen (Iron's), +0.35 mana/s (Ars)"
+    }
+  },
+  "scholar_b3": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:prismarine_crystals"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:mana_regen",
+          "value": 0.07,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_b3.title",
+      "fallback": "Flowing Mana III"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_b3.desc",
+      "fallback": "+7% mana regen (Iron's), +0.35 mana/s (Ars)"
+    }
+  },
+  "scholar_keystone": {
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "ars_nouveau:mana_regen"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:mana_regen",
+          "value": 0.07,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "ssk_perk_meditation"
+        }
+      }
+    ],
+    "cost": 2,
+    "size": 1.5,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_keystone.title",
+      "fallback": "Meditation"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_keystone.desc",
+      "fallback": "✦ Crouch and stand still to regain mana fast, Always active: Mana Regen I (Ars) + Instant Mana I (Iron's) every 10 s, +7% mana regen (Iron's), +0.35 mana/s (Ars) (costs 2 points)"
+    }
+  },
+  "scholar_ma1": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bookshelf"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": 0.15,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 20,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_ma1.title",
+      "fallback": "Archive I"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_ma1.desc",
+      "fallback": "+15% max mana (Iron's), +20 max mana (Ars) (choosing this branch locks the other one)"
+    }
+  },
+  "scholar_ma2": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bookshelf"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": 0.15,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 20,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_ma2.title",
+      "fallback": "Archive II"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_ma2.desc",
+      "fallback": "+15% max mana (Iron's), +20 max mana (Ars)"
+    }
+  },
+  "scholar_ma3": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bookshelf"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": 0.15,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 20,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_ma3.title",
+      "fallback": "Archive III"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_ma3.desc",
+      "fallback": "+15% max mana (Iron's), +20 max mana (Ars)"
+    }
+  },
+  "scholar_ma4": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:chiseled_bookshelf"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": 0.2,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 30,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_ma4.title",
+      "fallback": "Grand Library"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_ma4.desc",
+      "fallback": "+20% max mana (Iron's), +30 max mana (Ars)"
+    }
+  },
+  "scholar_mb1": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:heart_of_the_sea"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:mana_regen",
+          "value": 0.15,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.75,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_mb1.title",
+      "fallback": "Wellspring I"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_mb1.desc",
+      "fallback": "+15% mana regen (Iron's), +0.75 mana/s (Ars) (choosing this branch locks the other one)"
+    }
+  },
+  "scholar_mb2": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:heart_of_the_sea"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:mana_regen",
+          "value": 0.15,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.75,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_mb2.title",
+      "fallback": "Wellspring II"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_mb2.desc",
+      "fallback": "+15% mana regen (Iron's), +0.75 mana/s (Ars)"
+    }
+  },
+  "scholar_mb3": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:heart_of_the_sea"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:mana_regen",
+          "value": 0.15,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.75,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_mb3.title",
+      "fallback": "Wellspring III"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_mb3.desc",
+      "fallback": "+15% mana regen (Iron's), +0.75 mana/s (Ars)"
+    }
+  },
+  "scholar_mb4": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:conduit"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:mana_regen",
+          "value": 0.2,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_mb4.title",
+      "fallback": "Ley Line"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_mb4.desc",
+      "fallback": "+20% mana regen (Iron's), +1 mana/s (Ars)"
+    }
+  },
+  "scholar_capstone": {
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "ars_nouveau:mana_regen"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": 0.15,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:mana_regen",
+          "value": 0.15,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "ssk_perk_infinite_well"
+        }
+      }
+    ],
+    "cost": 3,
+    "size": 1.5,
+    "required_spent_points": 16,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_capstone.title",
+      "fallback": "Infinite Well"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_capstone.desc",
+      "fallback": "✦ Iron's Instant Mana every 4 s instead of every 10 s, Always active: Mana Regen II (Ars) + Instant Mana I (Iron's) every 4 s, +15% max mana (Iron's), +15% mana regen (Iron's) (costs 3 points) (needs 16 points spent in this tree)"
+    }
+  },
+  "scholar_t1": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:end_crystal"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:mana_regen",
+          "value": 0.1,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 10,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_t1.title",
+      "fallback": "Boundless I"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_t1.desc",
+      "fallback": "+10% max mana (Iron's), +10% mana regen (Iron's), +10 max mana (Ars), +0.35 mana/s (Ars)"
+    }
+  },
+  "scholar_t2": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:end_crystal"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:mana_regen",
+          "value": 0.1,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 10,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_t2.title",
+      "fallback": "Boundless II"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_t2.desc",
+      "fallback": "+10% max mana (Iron's), +10% mana regen (Iron's), +10 max mana (Ars), +0.35 mana/s (Ars)"
+    }
+  },
+  "scholar_t3": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:end_crystal"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:mana_regen",
+          "value": 0.1,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 10,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.scholar_t3.title",
+      "fallback": "Boundless III"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.scholar_t3.desc",
+      "fallback": "+10% max mana (Iron's), +10% mana regen (Iron's), +10 max mana (Ars), +0.35 mana/s (Ars)"
+    }
+  },
+  "chronomancer_entry": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:clock"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": 0.07,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "size": 1.25,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_entry.title",
+      "fallback": "Chronomancer"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_entry.desc",
+      "fallback": "+7% spell cooldown reduction, +0.35 mana/s (Ars)"
+    },
+    "extra_description": {
+      "translate": "ssk.skill.magic.chronomancer_entry.extra",
+      "fallback": "Cast sooner, cast again."
+    }
+  },
+  "chronomancer_a1": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:sugar"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": 0.07,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_a1.title",
+      "fallback": "Haste I"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_a1.desc",
+      "fallback": "+7% spell cooldown reduction, +0.35 mana/s (Ars) (choosing this path locks the other one)"
+    }
+  },
+  "chronomancer_a2": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:sugar"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": 0.07,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_a2.title",
+      "fallback": "Haste II"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_a2.desc",
+      "fallback": "+7% spell cooldown reduction, +0.35 mana/s (Ars)"
+    }
+  },
+  "chronomancer_a3": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:sugar"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": 0.07,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_a3.title",
+      "fallback": "Haste III"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_a3.desc",
+      "fallback": "+7% spell cooldown reduction, +0.35 mana/s (Ars)"
+    }
+  },
+  "chronomancer_b1": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:honey_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cast_time_reduction",
+          "value": 0.07,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 7,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_b1.title",
+      "fallback": "Quick Tongue I"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_b1.desc",
+      "fallback": "+7% faster casting, +7 max mana (Ars) (choosing this path locks the other one)"
+    }
+  },
+  "chronomancer_b2": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:honey_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cast_time_reduction",
+          "value": 0.07,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 7,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_b2.title",
+      "fallback": "Quick Tongue II"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_b2.desc",
+      "fallback": "+7% faster casting, +7 max mana (Ars)"
+    }
+  },
+  "chronomancer_b3": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:honey_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cast_time_reduction",
+          "value": 0.07,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 7,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_b3.title",
+      "fallback": "Quick Tongue III"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_b3.desc",
+      "fallback": "+7% faster casting, +7 max mana (Ars)"
+    }
+  },
+  "chronomancer_keystone": {
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "irons_spellbooks:hastened"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": 0.07,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cast_time_reduction",
+          "value": 0.14,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "ssk_perk_time_warp"
+        }
+      }
+    ],
+    "cost": 2,
+    "size": 1.5,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_keystone.title",
+      "fallback": "Time Warp"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_keystone.desc",
+      "fallback": "✦ Magic kills give Speed II and Haste I for 5 s, Always active: Hastened I (Iron's), +7% spell cooldown reduction, +14% faster casting (costs 2 points)"
+    }
+  },
+  "chronomancer_ma1": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:sugar"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cast_time_reduction",
+          "value": 0.08,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_ma1.title",
+      "fallback": "Quickcast I"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_ma1.desc",
+      "fallback": "+8% faster casting, +5% spell cooldown reduction (choosing this branch locks the other one)"
+    }
+  },
+  "chronomancer_ma2": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:sugar"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cast_time_reduction",
+          "value": 0.08,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_ma2.title",
+      "fallback": "Quickcast II"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_ma2.desc",
+      "fallback": "+8% faster casting, +5% spell cooldown reduction"
+    }
+  },
+  "chronomancer_ma3": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:sugar"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cast_time_reduction",
+          "value": 0.08,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_ma3.title",
+      "fallback": "Quickcast III"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_ma3.desc",
+      "fallback": "+8% faster casting, +5% spell cooldown reduction"
+    }
+  },
+  "chronomancer_ma4": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glow_ink_sac"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cast_time_reduction",
+          "value": 0.12,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": 0.08,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_ma4.title",
+      "fallback": "Snapcast"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_ma4.desc",
+      "fallback": "+12% faster casting, +8% spell cooldown reduction"
+    }
+  },
+  "chronomancer_mb1": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:clock"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_mb1.title",
+      "fallback": "Timeless I"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_mb1.desc",
+      "fallback": "+5% spell cooldown reduction, +3% movement speed (choosing this branch locks the other one)"
+    }
+  },
+  "chronomancer_mb2": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:clock"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_mb2.title",
+      "fallback": "Timeless II"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_mb2.desc",
+      "fallback": "+5% spell cooldown reduction, +3% movement speed"
+    }
+  },
+  "chronomancer_mb3": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:clock"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_mb3.title",
+      "fallback": "Timeless III"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_mb3.desc",
+      "fallback": "+5% spell cooldown reduction, +3% movement speed"
+    }
+  },
+  "chronomancer_mb4": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:phantom_membrane"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:casting_movespeed",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_mb4.title",
+      "fallback": "Unbound"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_mb4.desc",
+      "fallback": "+5% spell cooldown reduction, +25% movement while casting (Iron's)"
+    }
+  },
+  "chronomancer_capstone": {
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "irons_spellbooks:hastened"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cast_time_reduction",
+          "value": 0.08,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "ssk_perk_paradox"
+        }
+      }
+    ],
+    "cost": 3,
+    "size": 1.5,
+    "required_spent_points": 16,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_capstone.title",
+      "fallback": "Paradox"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_capstone.desc",
+      "fallback": "✦ Below 30% health: Speed III and Invisibility for 4 s (2 min cooldown), Always active: Hastened II (Iron's), +5% spell cooldown reduction, +8% faster casting (costs 3 points) (needs 16 points spent in this tree)"
+    }
+  },
+  "chronomancer_t1": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:echo_shard"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cast_time_reduction",
+          "value": 0.06,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_t1.title",
+      "fallback": "Eternity I"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_t1.desc",
+      "fallback": "+6% faster casting, +0.35 mana/s (Ars)"
+    }
+  },
+  "chronomancer_t2": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:echo_shard"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cast_time_reduction",
+          "value": 0.06,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_t2.title",
+      "fallback": "Eternity II"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_t2.desc",
+      "fallback": "+6% faster casting, +0.35 mana/s (Ars)"
+    }
+  },
+  "chronomancer_t3": {
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:echo_shard"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cast_time_reduction",
+          "value": 0.06,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "cost": 1,
+    "title": {
+      "translate": "ssk.skill.magic.chronomancer_t3.title",
+      "fallback": "Eternity III"
+    },
+    "description": {
+      "translate": "ssk.skill.magic.chronomancer_t3.desc",
+      "fallback": "+6% faster casting, +0.35 mana/s (Ars)"
+    }
+  }
+}

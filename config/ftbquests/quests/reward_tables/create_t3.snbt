@@ -1,0 +1,158 @@
+{
+	id: "5FCD35F55B250661"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 16
+			id: "063B7A74D08E5DE0"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 16
+			id: "013D4E866D11B0C9"
+			item: {
+				count: 1
+				id: "create:zinc_ingot"
+			}
+			weight: 9.51f
+		}
+		{
+			count: 16
+			id: "2BD96331259DEB1C"
+			item: {
+				count: 1
+				id: "create:shaft"
+			}
+			weight: 11.31f
+		}
+		{
+			count: 8
+			id: "47F8F693F1406FE9"
+			item: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			weight: 13.45f
+		}
+		{
+			count: 8
+			id: "5686353024F78E01"
+			item: {
+				count: 1
+				id: "create:andesite_casing"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "281DE9DAEE65A20C"
+			item: {
+				count: 1
+				id: "create:belt_connector"
+			}
+			weight: 14.27f
+		}
+		{
+			count: 8
+			id: "78DF6F683910ADEC"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			weight: 16.97f
+		}
+		{
+			count: 4
+			id: "684C8A554FD9BC6D"
+			item: {
+				count: 1
+				id: "create:rose_quartz"
+			}
+			weight: 16.82f
+		}
+		{
+			count: 4
+			id: "235044A051F7D3DF"
+			item: {
+				count: 1
+				id: "create:electron_tube"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 4
+			id: "0EE5414091FD996E"
+			item: {
+				count: 1
+				id: "create:brass_casing"
+			}
+			weight: 19.03f
+		}
+		{
+			id: "7F7822C13D35873C"
+			item: {
+				count: 1
+				id: "create:super_glue"
+			}
+			weight: 16.97f
+		}
+		{
+			count: 2
+			id: "5EED5DAE6C4BEBA7"
+			item: {
+				count: 1
+				id: "create:sturdy_sheet"
+			}
+			weight: 20.18f
+		}
+		{
+			count: 2
+			id: "21FA59A6D33AC238"
+			item: {
+				count: 1
+				id: "create:blaze_cake"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "31E415B700E5ED6B"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			weight: 19.03f
+		}
+		{
+			count: 2
+			id: "60E5171A47A66DC9"
+			item: {
+				count: 1
+				id: "createaddition:copper_spool"
+			}
+			weight: 33.94f
+		}
+		{
+			count: 4
+			id: "3F83190F02002778"
+			item: {
+				count: 1
+				id: "createaddition:electrum_ingot"
+			}
+			weight: 26.91f
+		}
+		{
+			count: 8
+			id: "16B9B63378F7A48A"
+			item: {
+				count: 1
+				id: "create:experience_nugget"
+			}
+			weight: 48.0f
+		}
+	]
+}

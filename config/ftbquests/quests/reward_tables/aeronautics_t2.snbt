@@ -1,0 +1,90 @@
+{
+	id: "25E09C9AB0175FB3"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{
+			count: 8
+			id: "3E65221EF145C69A"
+			item: {
+				count: 1
+				id: "aeronautics:white_envelope"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "670F59DC2CE9D2D3"
+			item: {
+				count: 1
+				id: "aeronautics:wooden_propeller"
+			}
+			weight: 9.33f
+		}
+		{
+			id: "2385438235AA0B8E"
+			item: {
+				count: 1
+				id: "simulated:honey_glue"
+			}
+			weight: 8.16f
+		}
+		{
+			id: "43726118FA4F6A12"
+			item: {
+				count: 1
+				id: "aeronautics:levitite_blend_bucket"
+			}
+			weight: 6.35f
+		}
+		{
+			id: "2B98D22A1BFE6E86"
+			item: {
+				count: 1
+				id: "aeronautics:andesite_propeller"
+			}
+			weight: 9.26f
+		}
+		{
+			id: "1955C5CA018F09E6"
+			item: {
+				count: 1
+				id: "simulated:rope_winch"
+			}
+			weight: 8.64f
+		}
+		{
+			count: 2
+			id: "3DE0C75CCDF6AE32"
+			item: {
+				count: 1
+				id: "offroad:tire"
+			}
+			weight: 10.08f
+		}
+		{
+			id: "28FE2C9A6259B945"
+			item: {
+				count: 1
+				id: "aeronautics:aviators_goggles"
+			}
+			weight: 5.88f
+		}
+		{
+			id: "3B600BC7539A23C6"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			weight: 10.29f
+		}
+		{
+			count: 8
+			id: "4FF48835457CAEDD"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			weight: 24.0f
+		}
+	]
+}

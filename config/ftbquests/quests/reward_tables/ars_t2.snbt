@@ -1,0 +1,112 @@
+{
+	id: "295D0537A5BDFF4B"
+	loot_size: 1
+	order_index: 22
+	rewards: [
+		{
+			count: 16
+			id: "09A5662063948112"
+			item: {
+				count: 1
+				id: "ars_nouveau:source_gem"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "757ECDB8D7F3DCBD"
+			item: {
+				count: 1
+				id: "ars_nouveau:magebloom_fiber"
+			}
+			weight: 7.94f
+		}
+		{
+			count: 4
+			id: "1A579B505D4D287F"
+			item: {
+				count: 1
+				id: "ars_nouveau:blank_parchment"
+			}
+			weight: 9.01f
+		}
+		{
+			count: 2
+			id: "0486AABE71BA117E"
+			item: {
+				count: 1
+				id: "ars_nouveau:fire_essence"
+			}
+			weight: 5.84f
+		}
+		{
+			count: 2
+			id: "56102EDE94B7056D"
+			item: {
+				count: 1
+				id: "ars_nouveau:water_essence"
+			}
+			weight: 6.62f
+		}
+		{
+			count: 2
+			id: "070EF801A3925166"
+			item: {
+				count: 1
+				id: "ars_nouveau:earth_essence"
+			}
+			weight: 7.51f
+		}
+		{
+			count: 2
+			id: "5BF7BBC7949F79A1"
+			item: {
+				count: 1
+				id: "ars_nouveau:air_essence"
+			}
+			weight: 8.52f
+		}
+		{
+			id: "0C103E5CE5E13C7D"
+			item: {
+				count: 1
+				id: "ars_nouveau:manipulation_essence"
+			}
+			weight: 7.25f
+		}
+		{
+			id: "3D233F534798795D"
+			item: {
+				count: 1
+				id: "ars_nouveau:abjuration_essence"
+			}
+			weight: 8.22f
+		}
+		{
+			id: "6E707C5EB5A7B2E0"
+			item: {
+				count: 1
+				id: "ars_nouveau:conjuration_essence"
+			}
+			weight: 9.33f
+		}
+		{
+			count: 2
+			id: "5D199CEF6FDB6ABE"
+			item: {
+				count: 1
+				id: "ars_nouveau:wilden_horn"
+			}
+			weight: 14.11f
+		}
+		{
+			count: 32
+			id: "1371634A37A18779"
+			item: {
+				count: 1
+				id: "ars_nouveau:sourcestone"
+			}
+			weight: 24.0f
+		}
+	]
+}

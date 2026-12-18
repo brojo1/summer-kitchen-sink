@@ -1,0 +1,24 @@
+# Project files that are not part of the modpack itself
+HANDOFF.md
+README.md
+tools/
+wiki/
+mods-modrinth.txt
+mods-curseforge.txt
+mods-sides.txt
+server-mods.txt
+failed-mods.txt
+install-mods.ps1
+install-mods.sh
+packwiz.exe
+packwiz
+packwiz-installer-bootstrap.jar
+*.zip
+*.mrpack
+
+# Collapsible Groups was removed 2026-12-16; its generated group files stay here (tools/gen_jei_groups.py) but are not served.
+config/collapsiblegroups/
+
+# Git / GitHub Pages files (2026-12-18)
+.gitignore
+.nojekyll

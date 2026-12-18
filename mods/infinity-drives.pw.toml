@@ -1,0 +1,13 @@
+name = "Infinity Drives"
+filename = "infinitystorage-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AmuEkcO2/versions/cFE0ma3k/infinitystorage-1.21.1-1.0.1.jar"
+hash-format = "sha512"
+hash = "473f28447975dcd2f66d8400eabf538bc6186faceb4393eaaee245e72a784d1209604f6ac1ee81fe29ba71a93fe6c305a51d1ae5d4591c96c7778c8304f68d25"
+
+[update]
+[update.modrinth]
+mod-id = "AmuEkcO2"
+version = "cFE0ma3k"

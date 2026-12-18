@@ -1,0 +1,23 @@
+{
+ "item.kubejs.infinity_lava_cell": "Celda ME infinita (lava)",
+ "ssk.command.disabled": "Ese comando está desactivado en este server.",
+ "ssk.remote.already_used": "§cEl Stellar Remote ya se usó.",
+ "ssk.remote.used": "§6Usaste el Stellar Remote. En un rato se desarma.",
+ "ssk.tpa.level": "%s nivel",
+ "ssk.tpa.levels": "%s niveles",
+ "ssk.tpa.self": "No te podés teletransportar a vos mismo.",
+ "ssk.tpa.cant_afford": "Teletransportarte a %s cuesta %s; tenés %s.",
+ "ssk.tpa.sent": "Le mandaste un pedido de teletransporte a %s (te cuesta %s si lo acepta; vence en 60 s).",
+ "ssk.tpa.incoming": "%s se quiere teletransportar a vos. ",
+ "ssk.tpa.accept": "[Aceptar]",
+ "ssk.tpa.deny": "[Rechazar]",
+ "ssk.tpa.none_accept": "No tenés ningún pedido de teletransporte para aceptar (vencen a los 60 s).",
+ "ssk.tpa.offline": "%s ya no está conectado.",
+ "ssk.tpa.failed": "No se pudo teletransportarte a %s: ahora cuesta %s y tenés %s.",
+ "ssk.tpa.poor": "A %s ya no le alcanzan los niveles para teletransportarse.",
+ "ssk.tpa.done": "Te teletransportaste a %s por %s.",
+ "ssk.tpa.arrived": "%s se teletransportó hasta vos.",
+ "ssk.tpa.none_deny": "No tenés ningún pedido de teletransporte para rechazar.",
+ "ssk.tpa.denied_you": "%s rechazó tu pedido de teletransporte.",
+ "ssk.tpa.denied": "Rechazaste el pedido de teletransporte de %s."
+}
