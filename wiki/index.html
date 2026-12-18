@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Summer Kitchen Sink Mod Wiki</title>
+<meta name="claude:search" content="A player wiki for a Minecraft modpack: a searchable, filterable card list of every mod, plus guide tabs for custom skill trees with their keystone and late-game capstone perks, the quest book and boss ladder, bonus loot tables, recipe changes, teleporting and player commands. A home page of section tiles leads to each part; plain, modern look in white or dark grey with one blue accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly field guide for friends. IDEA: a quiet docs site. PICTURE: the home page's grid of section tiles.
+   COLOUR: white / near-black, neutral greys, one blue accent. TYPE: Inter only. LAYOUT: top bar, one centred column. */
+:root{--bg:#fff;--soft:#f6f7f9;--ink:#111418;--muted:#5f6670;--line:#e4e7eb;--accent:#2f6fed;--accent-soft:#edf2fe;--accent-ink:#fff;--warn:#d4453b;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1115;--soft:#171a20;--ink:#e8eaed;--muted:#9aa1ab;--line:#262a31;--accent:#7aa2ff;--accent-soft:#1a2440;--accent-ink:#0f1115;--warn:#ff7b72;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1115;--soft:#171a20;--ink:#e8eaed;--muted:#9aa1ab;--line:#262a31;--accent:#7aa2ff;--accent-soft:#1a2440;--accent-ink:#0f1115;--warn:#ff7b72;color-scheme:dark}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3,h4,h5{font-weight:700;letter-spacing:-.01em;text-wrap:balance;margin:0}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* top bar */
+.top{border-bottom:1px solid var(--line);background:var(--bg)}
+.top .wrap{display:flex;align-items:center;gap:20px;min-height:56px;flex-wrap:wrap}
+.brand{font-weight:700;text-decoration:none;white-space:nowrap}
+.brand span{color:var(--accent)}
+.nav{display:flex;gap:4px;overflow-x:auto;margin-left:auto}
+.nav a{flex:none;font-size:14px;font-weight:500;text-decoration:none;color:var(--muted);padding:6px 10px;border-radius:6px}
+.nav a:hover{color:var(--ink);background:var(--soft)}
+.nav a[aria-current=page]{color:var(--accent);background:var(--accent-soft)}
+
+/* home */
+.hero{padding:clamp(40px,7vw,80px) 0 28px}
+.hero h1{font-size:clamp(32px,5vw,48px);line-height:1.08}
+.hero p{color:var(--muted);font-size:18px;max-width:58ch;margin:12px 0 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin:12px 0 8px}
+.tile{display:flex;flex-direction:column;gap:6px;padding:20px;border:1px solid var(--line);border-radius:12px;text-decoration:none;background:var(--bg);transition:border-color .15s,transform .15s}
+a.tile:hover{border-color:var(--accent);transform:translateY(-2px)}
+.tile h2{font-size:18px;display:flex;justify-content:space-between;gap:8px}
+.tile h2::after{content:"→";color:var(--accent)}
+.tile p{margin:0;color:var(--muted);font-size:14.5px}
+.tile.tip{background:var(--soft);border-style:dashed;grid-column:1/-1}
+.tile.tip p{max-width:75ch}
+.tile.tip h2::after{content:none}
+.tile.tip p{color:var(--ink)}
+.eyebrow{font-size:13px;font-weight:600;color:var(--muted);margin:36px 0 4px}
+
+/* mods page */
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin:14px 0 4px}
+.stat b{display:block;font-size:28px;line-height:1.1;font-variant-numeric:tabular-nums}
+.stat span{color:var(--muted);font-size:13px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 0;margin-top:16px}
+.bar .wrap{display:flex;flex-direction:column;gap:10px}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+#q{flex:1 1 260px;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+button.f{font:500 13.5px Inter,system-ui,sans-serif;padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);cursor:pointer;min-height:32px}
+button.f[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.count{color:var(--muted);font-size:13px;margin-left:auto;font-variant-numeric:tabular-nums}
+section{padding:28px 0 4px}
+section h2{font-size:22px;display:flex;gap:10px;align-items:baseline}
+section h2 small{font-weight:500;font-size:14px;color:var(--muted)}
+.blurb{color:var(--muted);margin:4px 0 14px;max-width:65ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.card{border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:6px;scroll-margin-top:150px}
+.card:target,.card.hl{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
+.card h3{font-size:16px;font-weight:600;line-height:1.3}
+.card h3 a{text-decoration:none}
+.card h3 a:hover{text-decoration:underline}
+.card p{margin:0;font-size:14.5px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;font-weight:500;padding:1px 8px;border-radius:999px;background:var(--soft);color:var(--muted)}
+.chip.solid{background:var(--accent-soft);color:var(--accent)}
+.note{font-size:13px;color:var(--muted);border-left:2px solid var(--accent);padding-left:8px}
+.foot{display:flex;justify-content:space-between;gap:8px;margin-top:auto;padding-top:4px;font-size:12.5px;color:var(--muted)}
+.foot a{color:var(--muted)}
+.empty{color:var(--muted);padding:40px 0;text-align:center}
+footer{color:var(--muted);font-size:13px;padding:40px 0 48px;border-top:1px solid var(--line);margin-top:40px}
+
+/* guide pages */
+.page{padding-top:8px;padding-bottom:20px}
+.page>h2:first-child,.page h1{font-size:clamp(28px,4vw,36px);margin:36px 0 8px}
+.page h2{font-size:24px;margin:32px 0 6px}
+.page h3{font-size:18px;margin:28px 0 6px;scroll-margin-top:16px}
+.page p,.page li{max-width:72ch}
+.page ul{padding-left:20px;margin:6px 0}
+.page li{margin:3px 0}
+.box{border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;padding:12px 16px;margin:14px 0;background:var(--soft)}
+.box.warn{border-left-color:var(--warn)}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.toc a{font-size:13.5px;font-weight:500;padding:5px 11px;border:1px solid var(--line);border-radius:999px;text-decoration:none}
+.toc a:hover{border-color:var(--accent);color:var(--accent)}
+kbd{font:600 12.5px Inter,system-ui,sans-serif;padding:1px 7px;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;background:var(--soft)}
+code{font:13px ui-monospace,Consolas,monospace;background:var(--soft);border:1px solid var(--line);border-radius:5px;padding:1px 5px;white-space:nowrap}
+.tw{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--muted);font-size:12.5px;background:var(--soft)}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tier{display:inline-block;white-space:nowrap;font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;background:var(--soft);color:var(--muted);border:1px solid var(--line)}
+.tier.t2{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+.tier.t3{background:var(--accent);color:var(--accent-ink);border-color:transparent}
+.tree{border:1px solid var(--line);border-radius:12px;margin:18px 0;overflow:hidden;scroll-margin-top:16px}
+.tree>header{padding:14px 18px 10px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
+.tree>header h3{margin:0;font-size:20px}
+.tree>header span{color:var(--muted);font-size:14px}
+.core{padding:0 18px 14px;display:flex;flex-wrap:wrap;gap:6px}
+.node{font-size:13px;border-radius:6px;padding:3px 9px;background:var(--soft)}
+.node b{font-weight:600}
+.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1px;background:var(--line);border-top:1px solid var(--line)}
+.spec{background:var(--bg);padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.spec h4{font-size:16px}
+.spec .fl{color:var(--muted);font-size:13.5px;margin:0}
+.spec .st{font-size:13.5px;margin:0}
+.lanes{display:grid;gap:4px;font-size:13.5px}
+.lanes div{border-left:2px solid var(--line);padding-left:8px}
+.lanes .or{border:none;padding:0;color:var(--muted);font-size:12px;font-weight:600}
+.key{margin-top:auto;border-radius:8px;padding:10px 12px;background:var(--accent-soft)}
+.key h5{margin:0 0 4px;font-size:15px;color:var(--accent)}
+.key p{margin:2px 0;font-size:13.5px}
+.spec .key.cap{margin-top:0}
+.spec .mtier{margin:6px 0 0;font-size:12px;font-weight:600;color:var(--muted)}
+html[lang=es] [lang=en],html[lang=en] [lang=es]{display:none!important}
+.dl{border:1px solid var(--line);border-radius:12px;padding:20px;margin:8px 0 28px;background:var(--soft)}
+.dl h2{font-size:22px;margin:0 0 4px}
+.dl>p{margin:4px 0 14px;color:var(--muted)}
+.dlrow{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:600;text-decoration:none}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{border-color:var(--accent)}
+.dl details{border-top:1px solid var(--line);padding:10px 0 0;margin-top:10px}
+.dl summary{cursor:pointer;font-weight:600}
+.dl ol{margin:8px 0 4px;padding-left:22px}.dl li{margin:4px 0;max-width:75ch}
+.dl .small{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+.langbtn{flex:none;font:500 13.5px Inter,system-ui,sans-serif;padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);cursor:pointer;min-height:32px}
+.langbtn:hover{border-color:var(--accent);color:var(--accent)}
+@media (max-width:600px){.top .wrap{gap:4px;padding-block:8px}.nav{margin-left:0;width:100%}table{font-size:13px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#home">Summer Kitchen Sink <span>Wiki</span></a>
+    <nav class="nav" aria-label="Wiki pages">
+      <a href="#mods">Mods</a><a href="#skills"><span lang="en">Skill trees</span><span lang="es">Habilidades</span></a><a href="#quests"><span lang="en">Quest book</span><span lang="es">Quests</span></a><a href="#loot"><span lang="en">Loot and recipes</span><span lang="es">Loot y recetas</span></a><a href="#commands"><span lang="en">Commands</span><span lang="es">Comandos</span></a>
+    </nav>
+    <button class="langbtn" id="langbtn" type="button" lang="">Español</button>
+  </div>
+</header>
+
+<!-- ===================== HOME ===================== -->
+<div id="p-home" class="wrap" hidden>
+<div lang="en">
+  <div class="hero">
+    <h1>Summer Kitchen Sink</h1>
+    <p>Everything you need to know about our modpack: what's in it, how the skill trees and quests work, and the commands you can use. Minecraft 1.21.1 on NeoForge.</p>
+  </div>
+  <section class="dl" id="download">
+    <h2>Download the pack</h2>
+    <p>Minecraft 1.21.1 with NeoForge 21.1.267. Give the game about 8 GB of RAM.</p>
+    <div class="dlrow">
+      <a class="btn primary" href="https://brojo1.github.io/summer-kitchen-sink/downloads/Summer-Kitchen-Sink-Prism.zip">Prism Launcher (recommended)</a>
+      <a class="btn" href="https://github.com/brojo1/summer-kitchen-sink/releases/latest/download/Summer-Kitchen-Sink-mods.zip">Zip for other launchers (~700 MB)</a>
+    </div>
+    <details open><summary>With Prism Launcher (updates itself)</summary><ol>
+      <li>Install <a href="https://prismlauncher.org" target="_blank" rel="noopener">Prism Launcher</a> and sign in with your Microsoft account (Settings, Accounts).</li>
+      <li>Download the Prism file above and drag it onto Prism's window (or <b>Add Instance</b>, <b>Import</b>, and pick the zip).</li>
+      <li>Select the <b>Summer Kitchen Sink</b> instance and press <b>Launch</b>. The first time, a small window downloads all the mods (a few minutes), then the game starts.</li>
+      <li>That's it: every time you start the game it downloads only what changed. You never need to download anything again.</li>
+    </ol></details>
+    <details><summary>With another launcher (zip)</summary><ol>
+      <li>Install NeoForge 21.1.267 with the installer from <a href="https://neoforged.net" target="_blank" rel="noopener">neoforged.net</a> ("Install client").</li>
+      <li>Official launcher: Installations, New installation, version NeoForge 21.1.267, choose a game folder of its own, and under More options add <code>-Xmx8G</code> to the JVM arguments. CurseForge app: Create Custom Profile, 1.21.1 NeoForge, open its folder, and set 8 GB of RAM in the profile settings.</li>
+      <li>Unzip the zip into that folder (you get the mods, config, kubejs and journeymap folders).</li>
+      <li>When the pack updates, download the new zip, <b>delete the old mods folder</b>, and unzip again.</li>
+    </ol></details>
+    <p class="small">We'll share the server address in the group chat once the server is up.</p>
+  </section>
+  <div class="tiles">
+    <a class="tile" href="#mods"><h2>Mods</h2><p>Every mod in the pack, searchable and filterable by type, with links to each mod's page.</p></a>
+    <a class="tile" href="#skills"><h2>Skill trees</h2><p>The four trees, how to earn points, every keystone and capstone perk, and how to respec for free.</p></a>
+    <a class="tile" href="#quests"><h2>Quest book</h2><p>Chapters, rewards, where to find every boss and how to start the fight, and the finale.</p></a>
+    <a class="tile" href="#loot"><h2>Loot and recipes</h2><p>Bonus items in structure chests and from bosses, plus the recipes we changed.</p></a>
+    <a class="tile" href="#commands"><h2>Commands and teleporting</h2><p>Waystones and <code>/tpa</code>, every command you can use, and handy keys.</p></a>
+  </div>
+  <p class="eyebrow">Tips</p>
+  <div class="tiles">
+    <div class="tile tip">
+      <h2>Hang your own pictures</h2>
+      <p>With <b>Immersive Paintings</b> you can put any image in the world: screenshots, memes, photos of your dog. Craft a <b>Painting</b> (8 paper around any dye), place it and right-click it. Drop in an image file, paste a file path or URL, or pick one of your screenshots, then choose the size and a frame.</p>
+      <p>Add a glow ink sac for a <b>Glowing Painting</b> that shows in the dark. <b>Graffiti</b> (dyes, gunpowder and a bucket, makes 8) works the same way for pictures sprayed straight onto walls. Images can be up to 1024×1024 pixels, and everyone can upload up to 200.</p>
+    </div>
+    <div class="tile tip">
+      <h2>Mining dimensions</h2>
+      <p>Allthemodium's <b>Teleport Pad</b> (a diamond pickaxe surrounded by 8 obsidian) takes you to a separate world for mining, so you don't have to dig up the land around your base. Place it, then sneak and right-click it with both hands empty.</p>
+      <p>Where you place it decides where it goes: in the <b>Overworld</b> it leads to the <b>Mining Dimension</b>, in the <b>Nether</b> to <b>The Other</b> (very hostile), and in the <b>End</b> to <b>The Beyond</b>. Careful: the pad doesn't drop when you break it.</p>
+    </div>
+  </div>
+</div>
+<div lang="es">
+  <div class="hero">
+    <h1>Summer Kitchen Sink</h1>
+    <p>Todo lo que tenés que saber de nuestro modpack: qué trae, cómo funcionan los árboles de habilidades y las quests, y los comandos que podés usar. Minecraft 1.21.1 con NeoForge.</p>
+  </div>
+  <section class="dl" id="download">
+    <h2>Descargá el pack</h2>
+    <p>Minecraft 1.21.1 con NeoForge 21.1.267. Dale al juego unos 8 GB de RAM.</p>
+    <div class="dlrow">
+      <a class="btn primary" href="https://brojo1.github.io/summer-kitchen-sink/downloads/Summer-Kitchen-Sink-Prism.zip">Prism Launcher (recomendado)</a>
+      <a class="btn" href="https://github.com/brojo1/summer-kitchen-sink/releases/latest/download/Summer-Kitchen-Sink-mods.zip">Zip para otros launchers (~700 MB)</a>
+    </div>
+    <details open><summary>Con Prism Launcher (se actualiza solo)</summary><ol>
+      <li>Instalá <a href="https://prismlauncher.org" target="_blank" rel="noopener">Prism Launcher</a> y entrá con tu cuenta de Microsoft (Configuración, Cuentas).</li>
+      <li>Descargá el archivo de Prism de arriba y arrastralo a la ventana de Prism (o <b>Añadir instancia</b>, <b>Importar</b>, y elegí el zip).</li>
+      <li>Elegí la instancia <b>Summer Kitchen Sink</b> y apretá <b>Jugar</b>. La primera vez aparece una ventanita que descarga todos los mods (tarda unos minutos); después arranca el juego.</li>
+      <li>Listo: cada vez que abras el juego se baja solo lo que cambió. No tenés que volver a descargar nada.</li>
+    </ol></details>
+    <details><summary>Con otro launcher (zip)</summary><ol>
+      <li>Instalá NeoForge 21.1.267 con el instalador de <a href="https://neoforged.net" target="_blank" rel="noopener">neoforged.net</a> ("Install client").</li>
+      <li>Launcher oficial: Instalaciones, Nueva instalación, versión NeoForge 21.1.267, elegí una carpeta propia para el juego y en Más opciones agregá <code>-Xmx8G</code> a los argumentos de JVM. App de CurseForge: Crear perfil personalizado, 1.21.1 NeoForge, abrí su carpeta y poné 8 GB de RAM en la configuración del perfil.</li>
+      <li>Descomprimí el zip dentro de esa carpeta (te quedan las carpetas mods, config, kubejs y journeymap).</li>
+      <li>Cuando el pack se actualice, descargá el zip nuevo, <b>borrá la carpeta mods vieja</b> y descomprimí de nuevo.</li>
+    </ol></details>
+    <p class="small">La dirección del server la pasamos por el grupo cuando esté listo.</p>
+  </section>
+  <div class="tiles">
+    <a class="tile" href="#mods"><h2>Mods</h2><p>Todos los mods del pack, con buscador y filtros por tipo, y links a la página de cada mod (en inglés).</p></a>
+    <a class="tile" href="#skills"><h2>Árboles de habilidades</h2><p>Los cuatro árboles, cómo ganar puntos, cada perk de keystone y de capstone, y cómo resetearlos gratis.</p></a>
+    <a class="tile" href="#quests"><h2>Libro de quests</h2><p>Capítulos, recompensas, dónde está cada boss y cómo arrancar la pelea, y el final.</p></a>
+    <a class="tile" href="#loot"><h2>Loot y recetas</h2><p>Ítems extra en los cofres de estructuras y de los bosses, y las recetas que cambiamos.</p></a>
+    <a class="tile" href="#commands"><h2>Comandos y teletransporte</h2><p>Waystones y <code>/tpa</code>, todos los comandos que podés usar y teclas útiles.</p></a>
+  </div>
+  <p class="eyebrow">Tips</p>
+  <div class="tiles">
+    <div class="tile tip">
+      <h2>Colgá tus propias imágenes</h2>
+      <p>Con <b>Immersive Paintings</b> podés poner cualquier imagen en el mundo: capturas, memes, fotos de tu perro. Crafteá una <b>Pintura</b> (8 papeles alrededor de cualquier tinte), colocala y hacele clic derecho. Arrastrá un archivo de imagen, pegá una ruta o una URL, o elegí una de tus capturas, y después elegí el tamaño y el marco.</p>
+      <p>Sumale un saco de tinta luminosa para una <b>Pintura luminosa</b> que se ve en la oscuridad. El <b>Graffiti</b> (tintes, pólvora y un balde, da 8) funciona igual, para imágenes pintadas directo en las paredes. Las imágenes pueden ser de hasta 1024×1024 píxeles y cada uno puede subir hasta 200.</p>
+    </div>
+    <div class="tile tip">
+      <h2>Dimensiones mineras</h2>
+      <p>El <b>Teleport Pad</b> de Allthemodium (un pico de diamante rodeado de 8 bloques de obsidiana) te lleva a un mundo aparte para minar, así no agujereás todo alrededor de tu base. Colocalo y hacele clic derecho agachado con las dos manos vacías.</p>
+      <p>Adónde te lleva depende de dónde lo pongas: en el <b>Overworld</b> va a la <b>Mining Dimension</b>, en el <b>Nether</b> a <b>The Other</b> (muy hostil) y en el <b>End</b> a <b>The Beyond</b>. Ojo: el pad no se recupera si lo rompés.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ===================== MODS ===================== -->
+<div id="p-mods" hidden>
+<div class="wrap page" style="padding-bottom:0"><h2>Mods</h2><div class="stats" id="stats"></div><p class="blurb" lang="es" style="margin-top:12px">La lista de mods está solo en inglés. Buscá, filtrá por tipo y hacé clic en el nombre de un mod para abrir su página de descarga.</p><p class="blurb" lang="en" style="margin-top:12px">Search, filter by type, and click a mod's name to open its download page. Library mods that packwiz installs automatically aren't listed. Mods marked Client only or Server only are left out of the other side's install.</p></div>
+<div class="bar">
+  <div class="wrap">
+    <div class="row">
+      <label for="q" style="position:absolute;left:-9999px">Search mods</label>
+      <input id="q" type="search" placeholder="Search by name or what it does…" autocomplete="off">
+    </div>
+    <div class="row" id="cats" role="group" aria-label="Category"></div>
+    <div class="row" id="tags" role="group" aria-label="Content type"></div>
+  </div>
+</div>
+
+<main class="wrap" id="main"></main>
+</div>
+
+<!-- ===================== SKILL TREES ===================== -->
+<div id="p-skills" class="wrap page" hidden>
+<div lang="en">
+  <h2>Skill trees</h2>
+  <p>Press <kbd>K</kbd> to open your skills. There are four trees, <b>Combat</b>, <b>Gathering</b>, <b>Magic</b> and <b>Survival</b>, and each one has its own points that you earn just by playing that way.</p>
+  <div class="toc" id="tree-toc"></div>
+
+  <h3>How a tree works</h3>
+  <ul>
+    <li><b>Root</b> (centre): free, always unlocked.</li>
+    <li><b>Core ring</b>: 6 small nodes around the root that everyone can take.</li>
+    <li><b>Specialisation</b>: 3 big nodes on the outside of the ring. <b>Pick one</b>: taking it locks the other two.</li>
+    <li><b>Paths</b>: each specialisation splits into two paths of 3 nodes. <b>Pick one</b> again: the first node of a path locks the other path.</li>
+    <li><b>Keystone</b>: the end of the specialisation, reachable from either path. Costs <b>2 points</b> and gives a special <b>perk</b> plus one effect that is <b>always on</b>. It works silently: no particles and no icon on screen.</li>
+    <li><b>Mastery branches</b>: past the keystone, two branches of 4 nodes. <b>Pick one</b>: the first node locks the other branch. The last node of each branch is a stronger one.</li>
+    <li><b>Ascendant capstone</b>: the big late-game node. Costs <b>3 points</b> and only opens once you've spent about <b>16 points</b> in that tree (the whole core ring plus your path). Its always-on effect is the keystone's, one level higher.</li>
+    <li><b>Transcendence</b>: 3 last nodes of pure stats after the capstone.</li>
+  </ul>
+  <p>A tree caps at <b>22 points</b>: exactly enough for the whole core ring and one full specialisation. Each point needs a bit more XP than the last (60 for the first, then +40 each): about 3,400 XP for the first 12 (up to the keystone) and about 10,500 XP for all 22.</p>
+
+  <h3>How you earn points</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Tree</th><th>XP comes from</th></tr></thead>
+    <tbody>
+      <tr><td><b>Combat</b></td><td>Killing mobs: half the mob's max health (a zombie gives 10, bosses up to 300). Farms stop counting after 15 kills in one chunk within 5 minutes.</td></tr>
+      <tr><td><b>Gathering</b></td><td>Mining <b>by hand</b> (machines don't count): ore 10, log 2, other stone-type blocks 0.4, anything else 0.2. Fishing: 8 per catch.</td></tr>
+      <tr><td><b>Magic</b></td><td>Magic damage you deal (Iron's Spells, Ars Nouveau, harmful potions): 1.5 per point of damage, max 40 per hit, 20 hits per mob every 5 minutes. Enchanting: 3 per level spent.</td></tr>
+      <tr><td><b>Survival</b></td><td>Travelling, per 100 blocks: sprinting 10, swimming 10, walking 5, elytra 2, boat 2. Eating: 2 per food point.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Respec: <code>/respec &lt;tree&gt;</code></h3>
+  <p>Changed your mind? <code>/respec combat</code>, <code>/respec gathering</code>, <code>/respec magic</code> or <code>/respec survival</code> refunds every point in that tree, for free, as often as you like. The keystone's and capstone's always-on effects fade within 15 seconds.</p>
+  <div class="box tip">Extra hearts from the Survival tree (up to +11) stack with Spice of Life (eat many different foods) and Heart Canisters. Crit chance and life steal also stack with Apotheosis gear.</div>
+
+  <div id="trees"></div>
+</div>
+<div lang="es">
+  <h2>Árboles de habilidades</h2>
+  <p>Apretá <kbd>K</kbd> para abrir tus habilidades. Hay cuatro árboles, <b>Combate</b>, <b>Recolección</b>, <b>Magia</b> y <b>Supervivencia</b>, y cada uno tiene sus propios puntos, que ganás simplemente jugando de esa forma.</p>
+  <div class="toc" id="tree-toc"></div>
+
+  <h3>Cómo funciona un árbol</h3>
+  <ul>
+    <li><b>Raíz</b> (centro): gratis, siempre desbloqueada.</li>
+    <li><b>Anillo central</b>: 6 nodos chicos alrededor de la raíz que puede tomar cualquiera.</li>
+    <li><b>Especialización</b>: 3 nodos grandes por fuera del anillo. <b>Elegí una</b>: tomarla bloquea las otras dos.</li>
+    <li><b>Caminos</b>: cada especialización se divide en dos caminos de 3 nodos. <b>Elegí uno</b> otra vez: el primer nodo de un camino bloquea el otro.</li>
+    <li><b>Keystone</b>: el final de la especialización, al que llegás por cualquiera de los dos caminos. Cuesta <b>2 puntos</b> y da un <b>perk</b> especial más un efecto que está <b>siempre activo</b>. Funciona en silencio: sin partículas y sin ícono en pantalla.</li>
+    <li><b>Ramas de maestría</b>: pasando la keystone, dos ramas de 4 nodos. <b>Elegí una</b>: el primer nodo bloquea la otra rama. El último nodo de cada rama es más fuerte.</li>
+    <li><b>Capstone Ascendente</b>: el nodo grande del late game. Cuesta <b>3 puntos</b> y solo se abre cuando gastaste unos <b>16 puntos</b> en ese árbol (todo el anillo central más tu camino). Su efecto siempre activo es el de la keystone, un nivel más alto.</li>
+    <li><b>Trascendencia</b>: 3 últimos nodos de stats puros después del capstone.</li>
+  </ul>
+  <p>Un árbol llega hasta <b>22 puntos</b>: justo lo necesario para todo el anillo central y una especialización completa. Cada punto pide un poco más de XP que el anterior (60 el primero y después +40 cada uno): unos 3.400 de XP para los primeros 12 (hasta la keystone) y unos 10.500 para los 22.</p>
+
+  <h3>Cómo ganás puntos</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Árbol</th><th>De dónde sale la XP</th></tr></thead>
+    <tbody>
+      <tr><td><b>Combate</b></td><td>Matar mobs: la mitad de la vida máxima del mob (un zombie da 10, los bosses hasta 300). Las granjas dejan de contar después de 15 kills en un mismo chunk en 5 minutos.</td></tr>
+      <tr><td><b>Recolección</b></td><td>Minar <b>a mano</b> (las máquinas no cuentan): mineral 10, tronco 2, otros bloques tipo piedra 0,4, cualquier otra cosa 0,2. Pescar: 8 por pesca.</td></tr>
+      <tr><td><b>Magia</b></td><td>El daño mágico que hacés (Iron's Spells, Ars Nouveau, pociones de daño): 1,5 por punto de daño, máximo 40 por golpe, 20 golpes por mob cada 5 minutos. Encantar: 3 por nivel gastado.</td></tr>
+      <tr><td><b>Supervivencia</b></td><td>Viajar, cada 100 bloques: corriendo 10, nadando 10, caminando 5, con élitros 2, en bote 2. Comer: 2 por punto de comida.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Resetear: <code>/respec &lt;árbol&gt;</code></h3>
+  <p>¿Cambiaste de idea? <code>/respec combat</code>, <code>/respec gathering</code>, <code>/respec magic</code> o <code>/respec survival</code> te devuelve todos los puntos de ese árbol, gratis y todas las veces que quieras (el nombre del árbol va en inglés). Los efectos siempre activos de la keystone y del capstone se van en menos de 15 segundos.</p>
+  <div class="box tip">Los corazones extra del árbol de Supervivencia (hasta +11) se suman a los de Spice of Life (comer muchas comidas distintas) y a los Heart Canisters. La probabilidad de crítico y el robo de vida también se suman al equipo de Apotheosis.</div>
+
+  <div id="trees"></div>
+</div>
+</div>
+
+<!-- ===================== QUEST BOOK ===================== -->
+<div id="p-quests" class="wrap page" hidden>
+<div lang="en">
+  <h2>Quest book</h2>
+  <p>Open it with the quest book button in your inventory (or <code>/ftbquests open_book</code>). The book is a set of <b>optional guides</b>, one chapter per big mod, with 290 quests in total. <b>Nothing is locked:</b> do quests in any order, skip whole chapters, and a quest ticks as soon as its task is done even if the arrows point to earlier ones.</p>
+  <div class="toc"><a href="#quests-chapters">Chapters</a><a href="#quests-rewards">Rewards</a><a href="#quests-bosses">Boss Ladder</a><a href="#quests-finale">The finale</a></div>
+
+  <div class="box tip"><b>Play as a team.</b> Make an FTB Teams party (Teams button in your inventory, or <code>/ftbteams party create &lt;name&gt;</code>, then invite friends). Party members share quest progress and chunk claims.</div>
+
+  <h3 id="quests-chapters">Chapters</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Chapter</th><th>Quests</th><th>Covers</th></tr></thead>
+    <tbody>
+      <tr><td><b>The Shooting Star</b></td><td class="n">1</td><td>The finale (see below). First in the list so you can see the goal.</td></tr>
+      <tr><td><b>Create</b></td><td class="n">50</td><td>Create, Crafts &amp; Additions, Enchantment Industry, Create: Connected, and an Aeronautics row for airships.</td></tr>
+      <tr><td><b>Gear &amp; Enchanting</b></td><td class="n">33</td><td>Hephaestus Forge, Silent Gear, the Apotheosis mods, Ancient Reforging, TrimsEffects, Allthemodium.</td></tr>
+      <tr><td><b>Mekanism</b></td><td class="n">37</td><td>Mekanism and its addons.</td></tr>
+      <tr><td><b>Power</b></td><td class="n">29</td><td>Mekanism Generators, Powah, Colossal Reactors, Flux Networks.</td></tr>
+      <tr><td><b>Storage</b></td><td class="n">24</td><td>Sophisticated Storage and Backpacks, Functional Storage, Dank, Ender Storage.</td></tr>
+      <tr><td><b>Applied Energistics 2</b></td><td class="n">27</td><td>AE2 and its addons, including Applied Mekanistics.</td></tr>
+      <tr><td><b>Ars Nouveau</b></td><td class="n">24</td><td>Ars Nouveau and its addons.</td></tr>
+      <tr><td><b>Iron's Spells</b></td><td class="n">25</td><td>Iron's Spells 'n Spellbooks, Gems 'n Jewelry, Wizard Gear.</td></tr>
+      <tr><td><b>Occultism</b></td><td class="n">17</td><td>Spirits, rituals and familiars.</td></tr>
+      <tr><td><b>Boss Ladder</b></td><td class="n">23</td><td>Every boss in the pack, easiest first. No Twilight Forest chapter: the Forest has its own progression.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 id="quests-rewards">Rewards</h3>
+  <ul>
+    <li>Each quest gives some XP and <b>one random item from that chapter's mods</b> (a few quests give a set item instead).</li>
+    <li>Quests further to the right in a chapter roll from better tables: rare items are about 4× likelier in the middle third and about 16× likelier in the last third. Chapter finales and trophies always use the best table.</li>
+  </ul>
+
+  <h3 id="quests-bosses">Boss Ladder</h3>
+  <p><b>Everyone within 150 blocks</b> of a boss when it dies gets its quest, not just whoever landed the last hit. Each boss also drops a <a href="#loot-boss">bonus roll</a> of the tier shown. An Explorer's Compass finds every boss structure.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Boss</th><th>Bonus</th><th>Where</th><th>How to start the fight</th></tr></thead>
+    <tbody id="boss-rows"></tbody>
+  </table></div>
+
+  <h3 id="quests-finale">The finale: the Stellar Remote</h3>
+  <p>Six <b>trophy quests</b>, one from each of six chapters, form a ring around the final quest. Finish all six and the final quest gives your team <b>the Stellar Remote</b> from The Shooting Star.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Trophy</th><th>Chapter</th><th>What it asks</th></tr></thead>
+    <tbody>
+      <tr><td><b>Mechanical Mastery</b></td><td>Create</td><td>Wand of Symmetry, Extendo Grip and Potato Cannon</td></tr>
+      <tr><td><b>Heart of the Piglich</b></td><td>Gear &amp; Enchanting</td><td>A Piglich Heart, dropped by the Piglich in the Allthemodium dimensions</td></tr>
+      <tr><td><b>Antimatter</b></td><td>Mekanism</td><td>An antimatter pellet</td></tr>
+      <tr><td><b>Archmage</b></td><td>Ars Nouveau</td><td>The Archmage spell book</td></tr>
+      <tr><td><b>Netherite Spell Book</b></td><td>Iron's Spells</td><td>A Netherite spell book</td></tr>
+      <tr><td><b>The Harbinger</b></td><td>Boss Ladder</td><td>Kill the Harbinger</td></tr>
+    </tbody>
+  </table></div>
+  <div class="box warn"><b>The Stellar Remote calls down an orbital strike that wipes out a huge area.</b> It has no recipe: the only one your team gets is the quest reward, and it works <b>once</b> (it disappears a minute after you use it). Agree with the group where to fire it. The server keeps backups.</div>
+</div>
+<div lang="es">
+  <h2>Libro de quests</h2>
+  <p>Abrilo con el botón del libro de quests en tu inventario (o con <code>/ftbquests open_book</code>). El libro es un conjunto de <b>guías opcionales</b>, un capítulo por cada mod grande, con 290 quests en total. <b>No hay nada bloqueado:</b> hacé las quests en el orden que quieras, salteate capítulos enteros, y una quest se completa en cuanto terminás su tarea aunque las flechas apunten a otras anteriores.</p>
+  <div class="toc"><a href="#quests-chapters">Capítulos</a><a href="#quests-rewards">Recompensas</a><a href="#quests-bosses">Escalera de bosses</a><a href="#quests-finale">El final</a></div>
+
+  <div class="box tip"><b>Jugá en equipo.</b> Armá un grupo de FTB Teams (botón Teams en tu inventario, o <code>/ftbteams party create &lt;nombre&gt;</code>, y después invitá a tus amigos). Los miembros del grupo comparten el progreso de las quests y los chunks reclamados.</div>
+
+  <h3 id="quests-chapters">Capítulos</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Capítulo</th><th>Quests</th><th>Qué cubre</th></tr></thead>
+    <tbody>
+      <tr><td><b>The Shooting Star</b></td><td class="n">1</td><td>El final (ver abajo). Está primero en la lista para que veas la meta.</td></tr>
+      <tr><td><b>Create</b></td><td class="n">50</td><td>Create, Crafts &amp; Additions, Enchantment Industry, Create: Connected, y una fila de Aeronautics para dirigibles.</td></tr>
+      <tr><td><b>Equipo y encantamientos</b></td><td class="n">33</td><td>Hephaestus Forge, Silent Gear, los mods de Apotheosis, Ancient Reforging, TrimsEffects, Allthemodium.</td></tr>
+      <tr><td><b>Mekanism</b></td><td class="n">37</td><td>Mekanism y sus addons.</td></tr>
+      <tr><td><b>Energía</b></td><td class="n">29</td><td>Mekanism Generators, Powah, Colossal Reactors, Flux Networks.</td></tr>
+      <tr><td><b>Almacenamiento</b></td><td class="n">24</td><td>Sophisticated Storage y Backpacks, Functional Storage, Dank, Ender Storage.</td></tr>
+      <tr><td><b>Applied Energistics 2</b></td><td class="n">27</td><td>AE2 y sus addons, incluido Applied Mekanistics.</td></tr>
+      <tr><td><b>Ars Nouveau</b></td><td class="n">24</td><td>Ars Nouveau y sus addons.</td></tr>
+      <tr><td><b>Iron's Spells</b></td><td class="n">25</td><td>Iron's Spells 'n Spellbooks, Gems 'n Jewelry, Wizard Gear.</td></tr>
+      <tr><td><b>Occultism</b></td><td class="n">17</td><td>Espíritus, rituales y familiares.</td></tr>
+      <tr><td><b>Escalera de bosses</b></td><td class="n">23</td><td>Todos los bosses del pack, del más fácil al más difícil. No hay capítulo de Twilight Forest: el bosque tiene su propia progresión.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 id="quests-rewards">Recompensas</h3>
+  <ul>
+    <li>Cada quest da algo de XP y <b>un ítem al azar de los mods de ese capítulo</b> (algunas quests dan un ítem fijo).</li>
+    <li>Las quests que están más a la derecha en un capítulo tiran de tablas mejores: los ítems raros son unas 4× más probables en el tercio del medio y unas 16× en el último tercio. Los finales de capítulo y los trofeos siempre usan la mejor tabla.</li>
+  </ul>
+
+  <h3 id="quests-bosses">Escalera de bosses</h3>
+  <p><b>Todos los que estén a menos de 150 bloques</b> de un boss cuando muere se llevan su quest, no solo el que dio el último golpe. Cada boss además dropea una <a href="#loot-boss">tirada extra</a> del nivel que se muestra. La Brújula de exploración encuentra todas las estructuras de bosses.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Boss</th><th>Extra</th><th>Dónde</th><th>Cómo arrancar la pelea</th></tr></thead>
+    <tbody id="boss-rows"></tbody>
+  </table></div>
+
+  <h3 id="quests-finale">El final: el Stellar Remote</h3>
+  <p>Seis <b>quests de trofeo</b>, una de cada uno de seis capítulos, forman un anillo alrededor de la quest final. Completá las seis y la quest final le da a tu equipo <b>el Stellar Remote</b> de The Shooting Star.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Trofeo</th><th>Capítulo</th><th>Qué pide</th></tr></thead>
+    <tbody>
+      <tr><td><b>Maestría mecánica</b></td><td>Create</td><td>Varita de simetría, Agarre extensible y Lanzapatatas</td></tr>
+      <tr><td><b>Corazón del Piglich</b></td><td>Equipo y encantamientos</td><td>Un Piglich Heart, que dropea el Piglich en las dimensiones de Allthemodium</td></tr>
+      <tr><td><b>Antimateria</b></td><td>Mekanism</td><td>Un pellet de antimateria</td></tr>
+      <tr><td><b>Archimago</b></td><td>Ars Nouveau</td><td>El Grimorio de Archimago</td></tr>
+      <tr><td><b>Codex Ancestral</b></td><td>Iron's Spells</td><td>El libro de hechizos de netherita (Codex Ancestral)</td></tr>
+      <tr><td><b>El Heraldo</b></td><td>Escalera de bosses</td><td>Matar al Heraldo (The Harbinger)</td></tr>
+    </tbody>
+  </table></div>
+  <div class="box warn"><b>El Stellar Remote llama un ataque orbital que borra un área enorme.</b> No tiene receta: el único que recibe tu equipo es la recompensa de la quest, y funciona <b>una sola vez</b> (desaparece un minuto después de usarlo). Pónganse de acuerdo en el grupo sobre dónde dispararlo. El server guarda backups.</div>
+</div>
+</div>
+
+<!-- ===================== LOOT ===================== -->
+<div id="p-loot" class="wrap page" hidden>
+<div lang="en">
+  <h2>Loot and recipes</h2>
+  <p>On top of what the mods already add, the pack has a few loot and recipe changes of its own.</p>
+  <div class="toc"><a href="#loot-chests">Structure chests</a><a href="#loot-boss">Boss drops</a><a href="#loot-recipes">Recipe changes</a></div>
+
+  <h3 id="loot-chests">Structure chests</h3>
+  <p>Chests in <b>YUNG's Better Nether Fortresses</b>, <b>YUNG's Better Strongholds</b>, <b>When Dungeons Arise</b> and <b>ChoiceTheorem's villages</b> roll <b>one extra item</b> from the lists below (these structures miss out on the modded loot other mods add to vanilla chests). Thanks to Lootr, <b>every player gets their own loot</b> from each chest, so nobody has to rush.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Common (90% of rolls)</th><th>Amount</th><th>Chance</th></tr></thead>
+    <tbody id="loot-common"></tbody>
+  </table></div>
+  <div class="tw"><table>
+    <thead><tr><th>Rare (10% of rolls)</th><th>Amount</th><th>Chance</th></tr></thead>
+    <tbody id="loot-rare"></tbody>
+  </table></div>
+
+  <h3 id="loot-boss">Boss bonus drops</h3>
+  <p>Every boss on the <a href="#quests-bosses">Boss Ladder</a> drops <b>one bonus roll</b> on top of its normal loot. It lands at the killer's feet (or the nearest player within 150 blocks), so it never falls into lava or the void. The Bosses'Rise bosses (Sirok, Skor, Ashlord, Helvar and the Kraken) drop it where they die instead. One of these four, equally likely:</p>
+  <div class="tw"><table>
+    <thead><tr><th>Item</th><th><span class="tier">Tier 1</span></th><th><span class="tier t2">Tier 2</span></th><th><span class="tier t3">Tier 3</span></th></tr></thead>
+    <tbody>
+      <tr><td>Bottles o' Enchanting</td><td class="n">8-16</td><td class="n">16-32</td><td class="n">32-64</td></tr>
+      <tr><td>Upgrade Orb (Iron's Spells)</td><td class="n">1</td><td class="n">1-2</td><td class="n">2-3</td></tr>
+      <tr><td>Allthemodium Ingot</td><td class="n">1-2</td><td class="n">2-4</td><td class="n">4-8</td></tr>
+      <tr><td>Supremium Essence</td><td class="n">1-2</td><td class="n">2-4</td><td class="n">4-8</td></tr>
+    </tbody>
+  </table></div>
+  <p>The <b>Warden</b> also drops 2-4 extra Echo Shards.</p>
+
+  <h3 id="loot-recipes">Recipe changes</h3>
+  <ul>
+    <li><b>Saddle</b> is craftable: three leather on top, then string, iron ingot, string.</li>
+    <li><b>ME Infinity Lava Cell</b> (new, AE2): endless lava in your ME system, next to ExtendedAE's water and cobblestone cells. Made from quartz glass, 4 lava buckets, a 64k cell component and 3 diamonds.</li>
+    <li><b>Mega Torch</b> (Torchmaster) costs more (blaze rods, soul torch, ghast tear, diamond blocks, crying obsidian, logs), but stops natural mob spawns 128 blocks in every direction, so everyone can build close together.</li>
+    <li><b>Removed:</b> Excessive Utilities' Magnum Torch (the Mega Torch covers it), the Pylons Expulsion Pylon, and items that don't work yet (Lux Saber, Precision Shears and other unfinished Excessive Utilities items, Mystical Agriculture's Essence Staffs, Ars Nouveau's Planarium). They're hidden from JEI too.</li>
+    <li><b>Teleport Pad</b> (Allthemodium): a diamond pickaxe surrounded by 8 obsidian, so the mining dimensions open up early.</li>
+    <li><b>New players</b> start with 16 steak in the last hotbar slot.</li>
+  </ul>
+</div>
+<div lang="es">
+  <h2>Loot y recetas</h2>
+  <p>Además de lo que ya agregan los mods, el pack tiene algunos cambios propios de loot y recetas.</p>
+  <div class="toc"><a href="#loot-chests">Cofres de estructuras</a><a href="#loot-boss">Drops de bosses</a><a href="#loot-recipes">Cambios de recetas</a></div>
+
+  <h3 id="loot-chests">Cofres de estructuras</h3>
+  <p>Los cofres de <b>YUNG's Better Nether Fortresses</b>, <b>YUNG's Better Strongholds</b>, <b>When Dungeons Arise</b> y <b>las aldeas de ChoiceTheorem</b> tiran <b>un ítem extra</b> de las listas de abajo (estas estructuras se pierden el loot modeado que otros mods suman a los cofres vanilla). Gracias a Lootr, <b>cada jugador tiene su propio loot</b> en cada cofre, así que nadie tiene que apurarse.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Común (90% de las tiradas)</th><th>Cantidad</th><th>Probabilidad</th></tr></thead>
+    <tbody id="loot-common"></tbody>
+  </table></div>
+  <div class="tw"><table>
+    <thead><tr><th>Raro (10% de las tiradas)</th><th>Cantidad</th><th>Probabilidad</th></tr></thead>
+    <tbody id="loot-rare"></tbody>
+  </table></div>
+
+  <h3 id="loot-boss">Drops extra de los bosses</h3>
+  <p>Cada boss de la <a href="#quests-bosses">Escalera de bosses</a> dropea <b>una tirada extra</b> además de su loot normal. Cae a los pies de quien lo mató (o del jugador más cercano a menos de 150 bloques), así nunca se pierde en lava o en el vacío. Los bosses de Bosses'Rise (Sirok, Skor, Ashlord, Helvar y el Kraken) la dropean donde mueren. Una de estas cuatro cosas, con la misma probabilidad:</p>
+  <div class="tw"><table>
+    <thead><tr><th>Ítem</th><th><span class="tier">Nivel 1</span></th><th><span class="tier t2">Nivel 2</span></th><th><span class="tier t3">Nivel 3</span></th></tr></thead>
+    <tbody>
+      <tr><td>Frascos de experiencia</td><td class="n">8-16</td><td class="n">16-32</td><td class="n">32-64</td></tr>
+      <tr><td>Orbe de mejora (Iron's Spells)</td><td class="n">1</td><td class="n">1-2</td><td class="n">2-3</td></tr>
+      <tr><td>Allthemodium Ingot</td><td class="n">1-2</td><td class="n">2-4</td><td class="n">4-8</td></tr>
+      <tr><td>Esencia de supremium</td><td class="n">1-2</td><td class="n">2-4</td><td class="n">4-8</td></tr>
+    </tbody>
+  </table></div>
+  <p>El <b>Warden</b> además dropea 2-4 fragmentos de eco extra.</p>
+
+  <h3 id="loot-recipes">Cambios de recetas</h3>
+  <ul>
+    <li>La <b>montura</b> se puede craftear: tres cueros arriba, y abajo hilo, lingote de hierro, hilo.</li>
+    <li><b>Celda ME infinita (lava)</b> (nueva, AE2): lava infinita en tu sistema ME, junto a las celdas de agua y de piedra de ExtendedAE. Se hace con vidrio de cuarzo, 4 baldes de lava, un componente de celda de 64k y 3 diamantes.</li>
+    <li>La <b>Mega Torch</b> (Torchmaster) cuesta más (varas de blaze, antorcha de almas, lágrima de ghast, bloques de diamante, obsidiana llorosa, troncos), pero frena el spawn natural de mobs en 128 bloques para cada lado, así todos pueden construir cerca.</li>
+    <li><b>Sacados:</b> la Magnum Torch de Excessive Utilities (la Mega Torch la cubre), el Expulsion Pylon de Pylons, y los ítems que todavía no funcionan (Lux Saber, Precision Shears y otros ítems sin terminar de Excessive Utilities, los Essence Staffs de Mystical Agriculture y el Planarium de Ars Nouveau). Tampoco aparecen en JEI.</li>
+    <li><b>Teleport Pad</b> (Allthemodium): un pico de diamante rodeado de 8 bloques de obsidiana, así las dimensiones mineras se abren temprano.</li>
+    <li>Los <b>jugadores nuevos</b> arrancan con 16 filetes en el último espacio de la barra rápida.</li>
+  </ul>
+</div>
+</div>
+
+<!-- ===================== COMMANDS ===================== -->
+<div id="p-commands" class="wrap page" hidden>
+<div lang="en">
+  <h2>Commands and teleporting</h2>
+  <div class="toc"><a href="#commands-tp">Teleporting</a><a href="#commands-list">Player commands</a><a href="#commands-keys">Handy keys</a></div>
+
+  <h3 id="commands-tp">Teleporting</h3>
+  <ul>
+    <li><b>Waystones</b> are the main way to travel: activate them as you find them, then jump between them. They cost at most about 3 levels, and global waystones are free.</li>
+    <li><b>Allthemodium teleport pads</b> take you to the mining dimension and the other Allthemodium dimensions.</li>
+    <li><b><code>/tpa &lt;player&gt;</code></b> asks to teleport <b>to a friend</b>. They get clickable <b>[Accept]</b> / <b>[Deny]</b> buttons (or type <code>/tpaccept</code> / <code>/tpdeny</code>). Requests expire after 60 seconds.</li>
+  </ul>
+  <div class="tw"><table>
+    <thead><tr><th><code>/tpa</code> cost (paid by whoever travels)</th><th>Levels</th></tr></thead>
+    <tbody>
+      <tr><td>Same dimension</td><td class="n">1 per 500 blocks (minimum 1, maximum 10)</td></tr>
+      <tr><td>Different dimension</td><td class="n">10</td></tr>
+    </tbody>
+  </table></div>
+  <p>You pay when your friend accepts. The distance is measured again at that moment, and if you can no longer afford it nothing happens and nothing is charged. For long trips a waystone is cheaper.</p>
+
+  <h3 id="commands-list">Player commands</h3>
+  <p>These work for everyone on the server. Most other commands are for server admins only; a few that aren't useful to players are switched off and reply <i>"That command is disabled on this server."</i> Press <kbd>T</kbd>, type <code>/</code> and use <kbd>Tab</kbd> to see what a command accepts.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Command</th><th>What it does</th></tr></thead>
+    <tbody id="cmd-rows"></tbody>
+  </table></div>
+  <div class="box tip">Looking for a structure or biome? <code>/locate</code> is admin-only; use an <b>Explorer's Compass</b> (structures) or a <b>Nature's Compass</b> (biomes).</div>
+
+  <h3 id="commands-keys">Handy keys (defaults)</h3>
+  <div class="tw"><table>
+    <tbody>
+      <tr><td><kbd>K</kbd></td><td>Skill trees</td></tr>
+      <tr><td><kbd>J</kbd></td><td>JourneyMap (full map); waypoints too</td></tr>
+      <tr><td><kbd>M</kbd></td><td>FTB Chunks map: drag to claim chunks (and force-load them so machines keep running while you're offline)</td></tr>
+      <tr><td>Ultimine key</td><td>Hold it while mining to break a whole vein or a tree. Set it in Options, Controls.</td></tr>
+      <tr><td>Shift + right-click</td><td>With empty hands: pick up a chest or animal (Carry On). Villagers and piglins go into your inventory instead (Easy Villagers / Easy Piglins).</td></tr>
+    </tbody>
+  </table></div>
+  <div class="box">Died? Your items wait in your <b>corpse</b> where you fell. It never despawns while it holds items, and friends can open it for you.</div>
+</div>
+<div lang="es">
+  <h2>Comandos y teletransporte</h2>
+  <div class="toc"><a href="#commands-tp">Teletransporte</a><a href="#commands-list">Comandos de jugador</a><a href="#commands-keys">Teclas útiles</a></div>
+
+  <h3 id="commands-tp">Teletransporte</h3>
+  <ul>
+    <li>Las <b>Waystones</b> son la forma principal de viajar: activalas a medida que las encontrás y después saltá entre ellas. Cuestan como mucho unos 3 niveles, y las waystones globales son gratis.</li>
+    <li>Los <b>teleport pads de Allthemodium</b> te llevan a la dimensión minera y a las otras dimensiones de Allthemodium.</li>
+    <li><b><code>/tpa &lt;jugador&gt;</code></b> pide teletransportarte <b>hasta un amigo</b>. Le aparecen botones <b>[Aceptar]</b> / <b>[Rechazar]</b> para hacer clic (o puede escribir <code>/tpaccept</code> / <code>/tpdeny</code>). Los pedidos vencen a los 60 segundos.</li>
+  </ul>
+  <div class="tw"><table>
+    <thead><tr><th>Costo de <code>/tpa</code> (lo paga el que viaja)</th><th>Niveles</th></tr></thead>
+    <tbody>
+      <tr><td>Misma dimensión</td><td class="n">1 cada 500 bloques (mínimo 1, máximo 10)</td></tr>
+      <tr><td>Otra dimensión</td><td class="n">10</td></tr>
+    </tbody>
+  </table></div>
+  <p>Pagás cuando tu amigo acepta. La distancia se vuelve a medir en ese momento, y si ya no te alcanza no pasa nada y no se cobra nada. Para viajes largos, una waystone sale más barata.</p>
+
+  <h3 id="commands-list">Comandos de jugador</h3>
+  <p>Estos funcionan para todos en el server. La mayoría de los otros comandos son solo para admins; algunos que no les sirven a los jugadores están apagados y responden <i>"Ese comando está desactivado en este server."</i> Apretá <kbd>T</kbd>, escribí <code>/</code> y usá <kbd>Tab</kbd> para ver qué acepta un comando.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Comando</th><th>Qué hace</th></tr></thead>
+    <tbody id="cmd-rows"></tbody>
+  </table></div>
+  <div class="box tip">¿Buscás una estructura o un bioma? <code>/locate</code> es solo para admins; usá una <b>Brújula de exploración</b> (estructuras) o una <b>Brújula de la naturaleza</b> (biomas).</div>
+
+  <h3 id="commands-keys">Teclas útiles (por defecto)</h3>
+  <div class="tw"><table>
+    <tbody>
+      <tr><td><kbd>K</kbd></td><td>Árboles de habilidades</td></tr>
+      <tr><td><kbd>J</kbd></td><td>JourneyMap (mapa completo); también waypoints</td></tr>
+      <tr><td><kbd>M</kbd></td><td>Mapa de FTB Chunks: arrastrá para reclamar chunks (y forzar su carga para que las máquinas sigan andando cuando no estás conectado)</td></tr>
+      <tr><td>Tecla de Ultimine</td><td>Mantenela mientras minás para romper una veta o un árbol entero. Se configura en Opciones, Controles.</td></tr>
+      <tr><td>Shift + clic derecho</td><td>Con las manos vacías: levantá un cofre o un animal (Carry On). Los aldeanos y los piglins van a tu inventario (Easy Villagers / Easy Piglins).</td></tr>
+    </tbody>
+  </table></div>
+  <div class="box">¿Te moriste? Tus ítems te esperan en tu <b>cadáver</b>, donde caíste. No desaparece mientras tenga ítems, y tus amigos pueden abrirlo por vos.</div>
+</div>
+</div>
+
+<footer class="wrap"><span lang="en">Mod list last checked against Modrinth and CurseForge on 9 Nov 2026; guide pages updated 16 Dec 2026 (now also in Spanish). "Beta" and "unofficial port" notes mark mods that may be less stable.</span><span lang="es">Lista de mods revisada contra Modrinth y CurseForge el 9 nov 2026; guías actualizadas el 16 dic 2026. Las notas "Beta" y "unofficial port" marcan mods que pueden ser menos estables.</span></footer>
+
+<script>
+// ---- Data: one entry per mod. Extend entries with more fields (guide, recipes, tips) to grow this into a full wiki. ----
+// cat: content | qol | perf    tag: content type (content mods only)    side: client | server (omit = both)
+const MR = s => `https://modrinth.com/mod/${s}`, CF = s => `https://www.curseforge.com/minecraft/mc-mods/${s}`;
+const TAGS = {
+  tech:["Tech","--t-tech"], magic:["Magic","--t-magic"], storage:["Storage","--t-storage"], logistics:["Logistics","--t-logistics"],
+  gear:["Gear","--t-gear"], trinkets:["Trinkets","--t-trinkets"], bosses:["Bosses","--t-bosses"], dim:["Dimension","--t-dim"],
+  world:["Worldgen","--t-world"], struct:["Structures","--t-struct"], adv:["Adventure","--t-adv"], build:["Building","--t-build"],
+  farm:["Farming","--t-farm"], util:["Utility","--t-util"], prog:["Progression","--t-prog"]
+};
+const CATS = {
+  content:{name:"Content", blurb:"Mods that add new things to do, build, fight or explore."},
+  qol:{name:"Quality of life", blurb:"Interface helpers, maps, quests, claims and the glue that makes the pack work together."},
+  perf:{name:"Performance", blurb:"Frame rate, memory and server-tick improvements. You won't notice them, which is the point."}
+};
+const M = [
+// --- Tech ---
+["Create","create","mr","content","tech","Build rotating machines from gears, shafts and belts to automate almost anything."],
+["Create Crafts & Additions","createaddition","mr","content","tech","Links Create to electricity: alternators make power from rotation, electric motors do the reverse."],
+["Create Aeronautics","create-aeronautics","mr","content","tech","Turn Create contraptions into working airships, planes and cars."],
+["Mekanism","mekanism","mr","content","tech","Industrial machines, ore multiplication, jetpacks and the digital miner."],
+["Mekanism: More Machine","mekanism-more-machine","cf","content","tech","More Mekanism machines and factories, so more processing steps can be done in bulk."],
+["Mekanism Generators","mekanism-generators","mr","content","tech","Mekanism's power plants, from solar panels up to fission reactors."],
+["Mekanism Additions","mekanism-additions","mr","content","tech","Small Mekanism extras: glow panels, balloons, walkie-talkies and more."],
+["Industrial Foregoing","industrial-foregoing","mr","content","tech","Machines that automate farming, mob handling and resource production."],
+["Powah!","powah","mr","content","tech","Energy generators, batteries and cables, with a simple tier progression."],
+["Ender IO","enderio","mr","content","tech","Classic tech mod: machines, all-in-one conduits, tools and armor.","Beta on 1.21.1"],
+["Excessive Utilities","excessive-utilities","mr","content","tech","Remake of Extra Utilities: generators, angel rings, quarries, unstable ingots and two extra dimensions.","New mod, expect occasional bugs"],
+["Colossal Reactors","colossal-reactors","mr","content","tech","Build big multiblock nuclear reactors for huge amounts of power."],
+["Iron Furnaces","iron-furnaces","mr","content","tech","Faster furnaces in metal tiers, from copper to netherite."],
+["CC: Tweaked","cc-tweaked","mr","content","tech","Programmable computers and robot turtles using the Lua language."],
+["Advanced Peripherals","advancedperipherals","mr","content","tech","Extra devices for CC: Tweaked computers, like player detectors and ME bridges."],
+["Little Big Redstone","little-big-redstone","mr","content","tech","Shrink a big redstone circuit down into a single block."],
+["Just Dire Things","just-dire-things","cf","content","tech","Odd automation blocks and items, plus powerful tools."],
+["Hephaestus Forge","hephaestus-forge","cf","content","tech","A smeltery-style forge that melts ores and old gear into liquid metal."],
+["Hostile Neural Networks","hostile-neural-networks","mr","content","tech","Train data models on mobs, then simulate them to get their drops without a mob farm."],
+["Infinity Drives","infinity-drives","mr","content","tech","Drives that give endless water, lava or cobblestone. Works with AE2."],
+["Flux Networks","flux-networks","cf","content","tech","Send power wirelessly between any of your machines, even across dimensions."],
+["Compact Machines","compact-machines","cf","content","tech","Whole rooms that fit inside a single block. Build a factory in a tiny space."],
+["Create: Connected","create-connected","cf","content","tech","Extra Create parts: new gearboxes, chain drives, a kinetic battery and more."],
+["Create Enchantment Industry","create-enchantment-industry","cf","content","tech","Automate enchanting and XP handling with Create machines."],
+// --- Storage & logistics ---
+["Applied Energistics 2","ae2","mr","content","storage","Digital storage network with terminals, autocrafting and channels."],
+["Extended AE","extended-ae","mr","content","storage","More AE2 blocks: bigger pattern providers, faster assemblers, wireless connectors."],
+["AE2 Wireless Terminals","applied-energistics-2-wireless-terminals","mr","content","storage","Access your AE2 network from anywhere. Its booster card removes the range limit, even across dimensions."],
+["MEGA Cells","mega-cells","cf","content","storage","Much larger AE2 storage cells and crafting storage."],
+["Applied Flux","applied-flux","cf","content","storage","Store energy (FE) inside your AE2 network."],
+["Applied Mekanistics","applied-mekanistics","mr","content","storage","Lets AE2 store and autocraft Mekanism chemicals."],
+["ME Requester","merequester","mr","content","storage","Keeps a set amount of chosen items in stock by autocrafting them."],
+["Sophisticated Storage","sophisticated-storage","mr","content","storage","Upgradeable chests, barrels and shulker boxes with sorting and filter upgrades."],
+["Sophisticated Backpacks","sophisticated-backpacks","mr","content","storage","Upgradeable backpacks: magnet, auto-pickup, feeding and more."],
+["Dank Storage","dank-storage","cf","content","storage","Portable storage that holds huge stacks of a few item types."],
+["Functional Storage","functional-storage","mr","content","storage","Storage drawers that hold lots of one item, with upgrades and a controller to link them."],
+["Ender Storage","ender-storage-1-8","cf","content","storage","Chests and tanks linked by a colour code, so friends can share items between bases."],
+["Advanced AE","advancedae","cf","content","storage","Big late-game AE2 upgrades, including a multiblock Quantum Computer for fast autocrafting."],
+["AE2 Crafting Tree","ae2-crafting-tree","cf","content","storage","See and plan the full ingredient tree for an AE2 autocrafting job."],
+["AE2 Network Analyser","ae2-network-analyser","cf","content","storage","Shows your AE2 network's cables and channels visually, to find problems fast."],
+["Ars Énergistique","ars-energistique","cf","content","storage","Lets AE2 store and move Ars Nouveau's magic energy (Source)."],
+["Pipez","pipez","mr","content","logistics","Simple, efficient pipes for items, fluids, energy and gas."],
+["Modular Routers","modular-routers","mr","content","logistics","Small blocks that move items, fluids and energy, configured with plug-in modules."],
+["Logistics Network","logistics-network","cf","content","logistics","Item and fluid logistics system for moving things between machines."],
+// --- Magic ---
+["Iron's Spells 'n Spellbooks","irons-spells-n-spellbooks","mr","content","magic","RPG-style spellcasting with spellbooks, scrolls, mana and boss fights."],
+["Iron's Gems 'n Jewelry","irons-jewelry","mr","content","magic","Craft rings and amulets from gems, with bonuses you mix and match."],
+["Ars Nouveau","ars-nouveau","mr","content","magic","Design your own spells from glyphs, plus magical automation."],
+["Ars Additions","ars-additions","mr","content","magic","Small Ars Nouveau tweaks and handy extras."],
+["Ars Elemental","ars-elemental","cf","content","magic","Ars Nouveau addon with elemental glyphs, foci and armor."],
+["Occultism","occultism","mr","content","magic","Summon spirits for rituals, mining, storage and familiars."],
+["Toil and Trouble","toil-and-trouble","mr","content","magic","Brew potions and more in an upgraded cauldron."],
+["Reliquary Reincarnations","reliquary-reincarnations","mr","content","magic","Collection of magical items, guns and handy relics."],
+["Pylons","pylons","cf","content","magic","Infusion Pylon: keep potion effects active on yourself from anywhere.","Expulsion Pylon disabled in this pack"],
+// --- Gear & trinkets ---
+["All The Arcanist Gear","all-the-arcanist-gear","cf","content","magic","Late-game Ars Nouveau armor made from Allthemodium, Vibranium and Unobtainium."],
+["All The Wizard Gear","all-the-wizard-gear","cf","content","magic","Late-game Iron's Spells armor made from Allthemodium, Vibranium and Unobtainium."],
+["Silent Gear","silent-gear","mr","content","gear","Build tools, weapons and armor from parts; the materials decide the stats."],
+["Apotheosis","apotheosis","mr","content","gear","Loot-game style gear: random affixes, rarities and socketed gems. Its sword button in your inventory shows all your stats."],
+["Apothic Enchanting","apothic-enchanting","mr","content","gear","Reworked enchanting with better shelves and enchantment levels past vanilla."],
+["Apothic Spawners","apothic-spawners","mr","content","util","Pick up spawners and upgrade them with items."],
+["Ancient Reforging","ancient-reforging","mr","content","gear","Reforge Apotheosis gear into stronger 'ancient' versions."],
+["Allthemodium","allthemodium","cf","content","gear","Three late-game ores and the gear made from them."],
+["TrimsEffects","trimseffects","mr","content","gear","Armor trims give you effects as well as looks."],
+["Curios API","curios","mr","qol","","Adds the extra equipment slots (rings, necklaces, belts) that trinket mods use."],
+["Artifacts","artifacts","mr","content","trinkets","Rare trinkets found while exploring, like cloud boots and night-vision goggles."],
+["Relics","relics-mod","mr","content","trinkets","Trinkets with unique abilities that level up as you use them."],
+["Reliquified Artifacts","reliquified-artifacts","mr","content","trinkets","Makes Artifacts items level up like Relics."],
+["Charm of Undying","charm-of-undying","mr","content","trinkets","Wear a Totem of Undying in a trinket slot instead of holding it."],
+["Elytra Slot","elytra-slot","mr","content","trinkets","Wear an elytra and a chestplate at the same time."],
+["Reliquified Ars Nouveau","reliquified-ars-nouveau","cf","content","trinkets","Turns Ars Nouveau trinkets into levelling Relics."],
+["Baubley Heart Canisters","baubley-heart-canisters","mr","content","trinkets","Wearable heart canisters that add extra max health."],
+// --- Dimensions, bosses, adventure ---
+["The Twilight Forest","the-twilight-forest","cf","content","dim","A dark fantasy dimension with a chain of bosses to work through."],
+["Twilight Forest Final Boss","twilight-forest-final-boss-remake","cf","content","bosses","Adds the Castle Keeper, a final boss for the Twilight Forest with its own phases and loot."],
+["L_Ender's Cataclysm","l_enders-cataclysm","mr","content","bosses","Tough boss fights in custom dungeons, with powerful rewards."],
+["Bosses of Mass Destruction","bosses-of-mass-destruction-forge","mr","content","bosses","Four big bosses with their own structures."],
+["Bosses'Rise","bossesrise","mr","content","bosses","Souls-like boss fights spread around the world."],
+["Aquamirae","aquamirae","mr","content","adv","Ice-ocean ship graveyards full of deep-sea monsters and loot."],
+["Raids: Enhanced","raidsenhanced","mr","content","adv","Adds mini-bosses to village raids. Only triggers when you start a raid."],
+["Repeatable Trial Vaults","repeatable-trial-vaults","cf","content","adv","Every player can loot trial vaults, not just the first one there."],
+["Gateways to Eternity","gateways-to-eternity","mr","content","adv","Open portals that unleash waves of mobs. A good group activity."],
+// --- Worldgen & structures ---
+["Terralith","terralith","mr","content","world","Nearly 100 new overworld biomes, all made from vanilla blocks."],
+["Tectonic","tectonic","mr","content","world","Bigger, more dramatic terrain: tall mountains, deep valleys."],
+["Nullscape","nullscape","mr","content","world","Turns the End into strange, alien-looking terrain."],
+["YUNG's Better Mineshafts","yungs-better-mineshafts","mr","content","struct","Redesigned abandoned mineshafts."],
+["YUNG's Better Strongholds","yungs-better-strongholds","mr","content","struct","Redesigned strongholds."],
+["YUNG's Better Dungeons","yungs-better-dungeons","mr","content","struct","Redesigned dungeons."],
+["YUNG's Better Nether Fortresses","yungs-better-nether-fortresses","mr","content","struct","Redesigned Nether fortresses."],
+["When Dungeons Arise","when-dungeons-arise","mr","content","struct","Huge dungeon structures like castles, airships and towers."],
+["ChoiceTheorem's Overhauled Village","ct-overhaul-village","mr","content","struct","Better villages that match each biome."],
+["Towns and Towers","towns-and-towers","mr","content","struct","New villages, pillager outposts and ships."],
+// --- Building, farming, utility, progression ---
+["Supplementaries","supplementaries","mr","content","build","Vanilla-style blocks: jars, signposts, planters, sconces and more."],
+["Chipped","chipped","mr","content","build","Hundreds of decorative variants of vanilla blocks."],
+["FramedBlocks","framedblocks","mr","content","build","Shape blocks that copy the look of any block you put in them."],
+["Building Gadgets","building-gadgets","cf","content","build","Place, copy and paste whole sections of blocks at once."],
+["Construction Sticks","construction-sticks","cf","content","build","Extend a wall or floor by a whole row in one click."],
+["Crystalix","crystalix","cf","content","build","Glass blocks you can fully customize: colour, light level, and whether they connect."],
+["Immersive Paintings","immersive-paintings","mr","content","build","Turn any image into a painting that everyone on the server sees.","How to hang your own pictures: see Tips on the home page."],
+["Farmer's Delight","farmers-delight","mr","content","farm","Cooking, new crops and meals."],
+["Re:Animal","re-animal","mr","content","farm","New wild animals with their own behaviour. Most can be tamed and bred for resources, new food and decorations."],
+["Spice of Life: Carrot Edition","spice-of-life-carrot-edition","cf","content","farm","Eat lots of different foods to permanently earn extra hearts."],
+["Mystical Agriculture","mystical-agriculture","mr","content","farm","Grow crops that produce ores and other resources."],
+["Mystical Automation","mystical-automation","cf","content","farm","Machines that automate Mystical Agriculture: planting, harvesting and crafting essence."],
+["Mob Grinding Utils","mob-grinding-utils","cf","content","farm","Blocks for building efficient mob farms."],
+["Torchmaster","torchmaster","cf","content","util","The Mega Torch stops hostile mobs spawning in a large area around it.","Mega Torch recipe made harder in this pack"],
+["Trash Cans","trash-cans","cf","content","util","Blocks that delete unwanted items, fluids or energy."],
+["Crafting on a Stick","crafting-on-a-stick","cf","content","","Portable work stations: crafting table, anvil, loom, grindstone, cartography table, stonecutter and smithing table on a stick. Open them from your hand anywhere."],
+["Infinite Water Block","infinite-water-block","cf","content","util","One block that gives endless water: pushes it out to every side (pipes, machines, tanks), can be turned off with redstone."],
+["Comforts","comforts","cf","content","util","Sleeping bags and hammocks for camping out or skipping to night."],
+["Carry On","carry-on","mr","content","util","Pick up chests (with their contents) and animals and carry them in your arms."],
+["OpenBlocks Elevator","openblocks-elevator","cf","content","util","Elevator blocks: stand on one and jump or crouch to teleport to the next elevator above or below."],
+["Easy Piglins","easy-piglins","mr","content","util","Pick up piglins as items and use compact blocks for bartering with them."],
+["MmmMmmMmmMmm","mmmmmmmmmmmm","cf","content","util","Target dummies that show the damage you deal. Good for testing gear and spells."],
+["MineColonies","minecolonies","cf","content","util","Found a town of NPC colonists who build, farm, mine and craft for you. Colonies get raided, so build defences."],
+["Waystones","waystones","mr","content","util","Teleport between waystones you've found or placed."],
+["Easy Villagers","easy-villagers","mr","content","util","Pick villagers up as items and use compact trading, breeding and farming blocks."],
+["Time in a Bottle","time-in-a-bottle-universal","mr","content","util","Speed up machines, crops and furnaces using stored time."],
+["The Shooting Star","the-shooting-star-demo","cf","content","prog","A 'TV remote' that calls down orbital strikes with big cinematic visuals. This pack's final-quest reward.","Wipes out huge areas of terrain. End-of-season finale: back up the world first"],
+["Pufferfish's Skills","skills","mr","content","prog","Skill trees you unlock with experience.","Our 4 custom trees are explained in the Skill trees tab."],
+// --- QoL ---
+["FTB Quests","ftb-quests-forge","cf","qol","","The pack's quest book: optional guides with loot crate rewards."],
+["FTB Teams","ftb-teams-forge","cf","qol","","Make a team with friends to share quest progress and land claims."],
+["FTB Chunks","ftb-chunks-forge","cf","qol","","Claim chunks to protect your base and keep them loaded while you're offline."],
+["FTB Ultimine","ftb-ultimine-forge","cf","qol","","Hold a key to mine whole ore veins or chop whole trees at once."],
+["FTB Library","ftb-library-forge","cf","qol","","Shared code needed by the FTB mods."],
+["FTB XMod Compat","ftb-xmod-compat","cf","qol","","Connects FTB mods with JEI, KubeJS and others."],
+["JEI","jei","mr","qol","","Look up any item's recipe (R) or uses (U)."],
+["Jade","jade","mr","qol","","Shows what you're looking at, plus machine and crop info."],
+["JourneyMap","journeymap","mr","qol","","Minimap, full map and waypoints."],
+["AppleSkin","appleskin","mr","qol","","Shows food saturation and how much a food will restore."],
+["Mouse Tweaks","mouse-tweaks","mr","qol","","Faster inventory handling with the mouse and scroll wheel."],
+["Inventory Essentials","inventory-essentials","mr","qol","","Inventory shortcuts: Ctrl-click moves one item, Shift+Ctrl-click moves every stack of that item, Shift-drag moves items as you pass over them, middle-click sorts."],
+["Sophisticated Inventory Interactions","sophisticated-inventory-interactions","mr","qol","","Adds Sophisticated Storage-style search, sort and transfer buttons to vanilla and other mods' containers, and sorts your own inventory."],
+["Controlling","controlling","mr","qol","","Search bar and conflict finder for key bindings."],
+["Enchantment Descriptions","enchantment-descriptions","mr","qol","","Explains what each enchantment does in its tooltip."],
+["Polymorph","polymorph","mr","qol","","Pick which result you want when two mods' recipes clash."],
+["Lootr","lootr","mr","qol","","Every player gets their own loot from each dungeon chest."],
+["Corpse","corpse","mr","qol","","When you die, your items stay safe in a corpse you can return to."],
+["Nature's Compass","natures-compass","mr","qol","","Find any biome."],
+["Explorer's Compass","explorers-compass","mr","qol","","Find any structure."],
+["Leaderboards","leaderboards","cf","qol","","Server leaderboards everyone can see: deaths, mob kills, play time, distance travelled and more."],
+["Accelerated Decay","accelerated-decay","mr","qol","","Leaves fall quickly after you cut down a tree."],
+["Bobby","bobby-reneoforged","mr","qol","","Keeps chunks you've visited loaded on your side, so you can see further than the server allows.","Unofficial NeoForge port"],
+["Iris Shaders","iris","mr","qol","","Load shader packs for nicer lighting."],
+["Extreme Sound Muffler","extreme-sound-muffler","cf","qol","","Mute or turn down any individual sound, everywhere or just in chosen areas like your base. Each player sets their own."],
+["AE2 JEI Integration","ae2-jei-integration","cf","qol","","Brings back JEI support for Applied Energistics 2: drag items and fluids from JEI into AE2 filter slots, fill crafting grids from recipes, and see AE2 machine recipes."],
+["MezzConfig GUI","mezzconfiggui","cf","qol","","One settings screen for mods that use MezzConfig (JEI and others): change their options in game instead of editing files."],
+["FTB Backups 3","ftb-backups-3","cf","qol","","Automatic world backups on a schedule. Restore one if something goes wrong."],
+["Colorful Hearts","colorful-hearts","cf","qol","","Shows extra health as coloured rows of hearts instead of a wall of them."],
+["AttributeFix","attributefix","cf","qol","","Raises vanilla's hidden limits on health, armor and other stats."],
+["Crash Assistant","crash-assistant","cf","qol","","When the game crashes, gathers the logs into one easy-to-share report."],
+["Crafting Tweaks","crafting-tweaks","cf","qol","","Buttons to rotate, balance or clear the crafting grid."],
+["Pufferfish's Attributes","puffish-attributes","cf","qol","","Extra stats for Pufferfish's Skills trees to use."],
+["Apotheosis x Iron's Spellbooks Compat","apotheosis-x-irons-spellbooks-compat","cf","qol","","Adds Apotheosis gems and affixes for spellcasting gear."],
+["Almost Unified","almostunified","mr","qol","","Merges duplicate metals and materials from different mods into one."],
+["KubeJS","kubejs","mr","qol","","Lets the pack change recipes and add custom items."],
+["Create: Addon Compatibility","createaddoncompatibility","mr","qol","","Makes Create addons work well together."],
+["Apothic Compats","apothic-compats","cf","qol","","Adds Apotheosis gems and affixes for other mods' gear."],
+// --- Performance ---
+["Sodium","sodium","mr","perf","","Much faster rendering and smoother frame rates."],
+["Entity Culling","entityculling","mr","perf","","Skips drawing mobs and blocks you can't see."],
+["More Culling","moreculling","mr","perf","","Skips drawing even more hidden surfaces, like leaves."],
+["ImmediatelyFast","immediatelyfast","mr","perf","","Speeds up drawing of HUD, text and item icons."],
+["Dynamic FPS","dynamic-fps","mr","perf","","Lowers frame rate when the game is in the background."],
+["Lithium","lithium","mr","perf","","Optimizes game logic like mob AI and block ticking."],
+["FerriteCore","ferrite-core","mr","perf","","Cuts memory use."],
+["ModernFix","modernfix","mr","perf","","Faster loading, less memory and many bug fixes."],
+["Clumps","clumps","mr","perf","","Merges XP orbs to reduce lag."],
+["Neruina","neruina","mr","perf","","Stops a broken mob or block from crashing the world."],
+["AllTheLeaks","alltheleaks","cf","perf","","Fixes memory leaks in NeoForge and many mods, so long sessions don't slowly eat your RAM. Used by All the Mods 10 and Craftoria."],
+["ServerCore","servercore","mr","perf","","Server-side optimizations that adjust load as more players join."],
+["Chunky","chunky","mr","perf","","Pre-generates the world so exploring doesn't lag the server."],
+["spark","spark","mr","perf","","Profiler to find what's causing lag."]
+];
+const SIDE = {client:"mezzconfiggui sodium iris entityculling immediatelyfast dynamic-fps moreculling mouse-tweaks controlling enchantment-descriptions bobby-reneoforged extreme-sound-muffler".split(" "),
+  server:"servercore chunky".split(" ")};
+const sideOf = s => SIDE.client.includes(s) ? "Client only" : SIDE.server.includes(s) ? "Server only" : "";
+const mods = M.map(([name,slug,src,cat,tag,desc,note]) => ({name,slug,src,cat,tag,desc,note,side:sideOf(slug),url:(src==="mr"?MR:CF)(slug)}));
+
+// ---- UI ----
+const state = {q:"", cat:"all", tag:null};
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+const n = c => mods.filter(m => m.cat === c).length;
+$("stats").innerHTML =
+  `<div class="stat total"><b>${mods.length}</b><span>mods in total</span></div>` +
+  Object.entries(CATS).map(([k,c]) => `<div class="stat"><b>${n(k)}</b><span>${c.name}</span></div>`).join("");
+
+$("cats").innerHTML = [["all","All"], ...Object.entries(CATS).map(([k,c]) => [k,c.name])]
+  .map(([k,l]) => `<button class="f" data-cat="${k}" aria-pressed="${k==="all"}">${l}</button>`).join("");
+$("tags").innerHTML = Object.entries(TAGS).map(([k,[l]]) =>
+  `<button class="f tag" data-tag="${k}" aria-pressed="false">${l}</button>`).join("") +
+  `<span class="count" id="count"></span>`;
+
+function card(m){
+  const chips = [];
+  if (m.tag) chips.push(`<span class="chip solid">${TAGS[m.tag][0]}</span>`);
+  if (m.side) chips.push(`<span class="chip">${m.side}</span>`);
+  return `<article class="card" id="mod-${m.slug}">
+    <div class="chips">${chips.join("")}</div>
+    <h3><a href="${m.url}" target="_blank" rel="noopener">${esc(m.name)}</a></h3>
+    <p>${esc(m.desc)}</p>
+    ${m.note ? `<div class="note">${esc(m.note)}</div>` : ""}
+    <div class="foot"><span>${m.src==="mr"?"Modrinth":"CurseForge"}</span><a href="#mod-${m.slug}" aria-label="Link to ${esc(m.name)}">#</a></div>
+  </article>`;
+}
+
+function render(){
+  const q = state.q.toLowerCase();
+  const list = mods.filter(m =>
+    (state.cat==="all" || m.cat===state.cat) &&
+    (!state.tag || m.tag===state.tag) &&
+    (!q || (m.name+" "+m.desc+" "+m.side+" "+(m.tag?TAGS[m.tag][0]:"")).toLowerCase().includes(q)));
+  $("count").textContent = `${list.length} shown`;
+  const html = Object.entries(CATS).map(([k,c]) => {
+    const items = list.filter(m => m.cat===k).sort((a,b) => (a.tag||"").localeCompare(b.tag||"") || a.name.localeCompare(b.name));
+    if (!items.length) return "";
+    return `<section id="${k}"><h2>${c.name} <small>${items.length}</small></h2><p class="blurb">${c.blurb}</p>
+      <div class="grid">${items.map(card).join("")}</div></section>`;
+  }).join("");
+  $("main").innerHTML = html || `<p class="empty">No mods match that. Try a different word or clear the filters.</p>`;
+}
+
+$("q").addEventListener("input", e => { state.q = e.target.value; render(); });
+$("cats").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  state.cat = b.dataset.cat;
+  if (state.cat !== "all" && state.cat !== "content") { state.tag = null; }
+  document.querySelectorAll("[data-cat]").forEach(x => x.setAttribute("aria-pressed", x===b));
+  document.querySelectorAll("[data-tag]").forEach(x => x.setAttribute("aria-pressed", x.dataset.tag===state.tag));
+  render();
+});
+$("tags").addEventListener("click", e => {
+  const b = e.target.closest("button[data-tag]"); if (!b) return;
+  state.tag = state.tag===b.dataset.tag ? null : b.dataset.tag;
+  if (state.tag) { state.cat = "content"; document.querySelectorAll("[data-cat]").forEach(x => x.setAttribute("aria-pressed", x.dataset.cat==="content")); }
+  document.querySelectorAll("[data-tag]").forEach(x => x.setAttribute("aria-pressed", x.dataset.tag===state.tag));
+  render();
+});
+
+function focusHash(){
+  const id = location.hash.slice(1); if (!id.startsWith("mod-")) return;
+  const el = document.getElementById(id); if (!el) return;
+  document.querySelectorAll(".card.hl").forEach(c => c.classList.remove("hl"));
+  el.classList.add("hl"); el.scrollIntoView({block:"center"});
+}
+render();
+
+// ---- Guide pages ----
+// SKILLS + SKILLS_ES are written by tools/gen_skills.py; BOSSES (+ BOSSES_ES below) mirror tools/gen_quests.py (edit by hand if bosses change; see HANDOFF).
+const SKILLS = [{"id": "combat", "title": "Combat", "color": "#E05545", "root": {"t": "Fighter's Resolve", "s": ["+1 armour"], "f": "Every warrior starts somewhere."}, "core": [{"t": "Keen Edge", "s": ["+5% melee damage"]}, {"t": "Quick Hands", "s": ["+5% attack speed"]}, {"t": "Steady Eye", "s": ["+5% ranged damage"]}, {"t": "Battle Rhythm", "s": ["+5% attack speed"]}, {"t": "Thick Skin", "s": ["+1 armour"]}, {"t": "Weapon Training", "s": ["+5% melee damage", "+5% ranged damage"]}], "specs": [{"name": "Berserker", "f": "Hit harder, hit faster, heal through it.", "entry": {"t": "Berserker", "s": ["+5% melee damage", "+5% attack speed"]}, "a": {"t": "Savage Blows I", "s": ["+7% melee damage"], "n": 3}, "b": {"t": "Bloodthirst I", "s": ["+1% life steal", "+5% attack speed"], "n": 3}, "key": {"t": "Bloodlust", "s": ["+2% life steal"], "perk": "Kills give Strength II for 6 s and heal 1 ❤", "aura": "Strength I"}, "ma": {"t": "Reaver I", "s": ["+12% melee damage", "+5% armour shred"], "n": 3, "end": {"t": "Executioner", "s": ["+12% melee damage", "+5% of the target's current health as bonus damage"]}}, "mb": {"t": "Bloodbath I", "s": ["+2% life steal", "+8% attack speed"], "n": 3, "end": {"t": "Overflow", "s": ["+3% life steal", "+25% overheal (extra healing becomes a shield)"]}}, "cap": {"t": "Warlord", "s": ["+10% melee damage", "+2% life steal"], "perk": "Kills give Strength III and Speed I for 8 s", "aura": "Strength II", "req": 16}, "trans": {"t": "Carnage I", "s": ["+12% melee damage", "+5% attack speed"], "n": 3}}, {"name": "Marksman", "f": "Pick your target and never miss.", "entry": {"t": "Marksman", "s": ["+5% ranged damage", "+5% critical hit chance"]}, "a": {"t": "Deadly Aim I", "s": ["+7% ranged damage"], "n": 3}, "b": {"t": "Precision I", "s": ["+7% critical hit chance"], "n": 3}, "key": {"t": "Hunter's Mark", "s": ["+9% critical hit chance"], "perk": "Your projectiles mark targets (glowing, 8 s); marked targets take +15% damage from everyone", "aura": "Speed I"}, "ma": {"t": "Sniper I", "s": ["+12% ranged damage", "+10% critical hit damage"], "n": 3, "end": {"t": "Piercing Shot", "s": ["+12% ranged damage", "+5 armour pierce", "+25% arrow speed"]}}, "mb": {"t": "Volley I", "s": ["+10% bow draw speed", "+8% projectile damage", "+4% critical hit chance"], "n": 3, "end": {"t": "Rain of Arrows", "s": ["+15% bow draw speed", "+6% critical hit chance"]}}, "cap": {"t": "Deadeye", "s": ["+10% ranged damage", "+5% critical hit chance"], "perk": "Your projectile hits also give Slowness II and Weakness I for 4 s; killing a marked mob marks every mob within 8 blocks", "aura": "Speed II", "req": 16}, "trans": {"t": "Hawkeye I", "s": ["+12% ranged damage", "+5% critical hit damage"], "n": 3}}, {"name": "Guardian", "f": "Stand your ground; let them break on you.", "entry": {"t": "Guardian", "s": ["+1 armour", "+1 armour toughness"]}, "a": {"t": "Bulwark I", "s": ["+1 armour"], "n": 3}, "b": {"t": "Steadfast I", "s": ["+1 armour toughness", "+5% knockback resistance"], "n": 3}, "key": {"t": "Retribution", "s": ["+25% damage reflection", "+10% knockback resistance"], "perk": "Reflects 25% of the damage you take back at the attacker", "aura": "Resistance I"}, "ma": {"t": "Bastion I", "s": ["+2 armour", "+5% damage resistance"], "n": 3, "end": {"t": "Immovable", "s": ["+2 armour", "+50% knockback resistance"]}}, "mb": {"t": "Thornwall I", "s": ["+8% damage reflection", "+5% melee damage resistance"], "n": 3, "end": {"t": "Spiked Shell", "s": ["+11% damage reflection", "+2 armour toughness"]}}, "cap": {"t": "Unbreakable", "s": ["+4 armour", "+2 armour toughness"], "perk": "Below 50% health: Resistance II and Absorption I for 5 s (30 s cooldown)", "req": 16}, "trans": {"t": "Fortress I", "s": ["+2 armour", "+1 armour toughness"], "n": 3}}]}, {"id": "gathering", "title": "Gathering", "color": "#E0B040", "root": {"t": "Prospector", "s": ["+1 luck"], "f": "Better fishing and better chest loot."}, "core": [{"t": "Pick Practice", "s": ["+5% mining speed"]}, {"t": "Well-Read", "s": ["+5% experience"]}, {"t": "Swing Practice", "s": ["+5% axe speed"]}, {"t": "Long Arms", "s": ["+0.3 block reach"]}, {"t": "Spade Practice", "s": ["+5% shovel speed"]}, {"t": "Steady Hands", "s": ["+5% mining speed"]}], "specs": [{"name": "Miner", "f": "The deeper you dig, the richer you get.", "entry": {"t": "Miner", "s": ["+5% mining speed"]}, "a": {"t": "Deep Delver I", "s": ["+7% mining speed"], "n": 3}, "b": {"t": "Long Reach I", "s": ["+0.3 block reach"], "n": 3}, "key": {"t": "Motherlode", "s": ["+1 Fortune"], "perk": "15% chance for ores to drop double", "aura": "Haste I"}, "ma": {"t": "Deep Core I", "s": ["+12% mining speed"], "n": 3, "end": {"t": "Rich Veins", "s": ["+12% mining speed", "+1 Fortune"], "perk": "Motherlode's double-drop chance rises from 15% to 30%"}}, "mb": {"t": "Tunneler I", "s": ["+15% mining speed", "+0.5 block reach"], "n": 3, "end": {"t": "Bore", "s": ["+20% mining speed", "+0.5 block reach"]}}, "cap": {"t": "Earthshaper", "s": ["+2 Fortune", "+15% mining speed"], "perk": "Ores give far more drops (+2 Fortune)", "aura": "Haste II", "req": 16}, "trans": {"t": "Mountain Breaker I", "s": ["+15% mining speed"], "n": 3}}, {"name": "Lumberjack", "f": "Forests fall before you.", "entry": {"t": "Lumberjack", "s": ["+7% axe speed"]}, "a": {"t": "Timber Craft I", "s": ["+7% axe speed"], "n": 3}, "b": {"t": "Woodsman's Edge I", "s": ["+7% axe damage"], "n": 3}, "key": {"t": "Timber!", "s": ["+7% axe damage"], "perk": "20% chance for logs to drop double", "aura": "Strength I"}, "ma": {"t": "Feller I", "s": ["+15% axe speed"], "n": 3, "end": {"t": "Clear-Cut", "s": ["+15% axe speed"], "perk": "Timber!'s double-drop chance rises from 20% to 40%"}}, "mb": {"t": "Woodsman Warrior I", "s": ["+12% axe damage", "+4% armour shred"], "n": 3, "end": {"t": "Splitting Maul", "s": ["+15% axe damage", "+10% attack speed"]}}, "cap": {"t": "Forest Lord", "s": ["+15% axe speed", "+10% axe damage"], "perk": "Logs always drop double", "aura": "Haste II + Strength I", "req": 16}, "trans": {"t": "Old Growth I", "s": ["+12% axe speed", "+8% axe damage"], "n": 3}}, {"name": "Excavator", "f": "There's always something in the dirt.", "entry": {"t": "Excavator", "s": ["+7% shovel speed"]}, "a": {"t": "Earthmover I", "s": ["+7% shovel speed"], "n": 3}, "b": {"t": "Keen Eye I", "s": ["+7% experience"], "n": 3}, "key": {"t": "Treasure Hunter", "s": ["+7% experience"], "perk": "3% chance to dig up a small find (flint, clay, nuggets, bones, amethyst, rarely an emerald)", "aura": "Luck I"}, "ma": {"t": "Landshaper I", "s": ["+15% shovel speed", "+0.4 block reach"], "n": 3, "end": {"t": "Trencher", "s": ["+20% shovel speed", "+0.8 block reach"]}}, "mb": {"t": "Archaeologist I", "s": ["+10% experience", "+1 luck"], "n": 3, "end": {"t": "Dig Site", "s": ["+10% experience", "+1 luck"], "perk": "Treasure Hunter's find chance rises from 3% to 8%"}}, "cap": {"t": "Fortune Seeker", "s": ["+2 luck", "+10% experience"], "perk": "Finds can also be diamonds, Allthemodium nuggets or Inferium Essence", "aura": "Luck II", "req": 16}, "trans": {"t": "Deep Earth I", "s": ["+12% shovel speed", "+8% experience"], "n": 3}}]}, {"id": "magic", "title": "Magic", "color": "#B070F0", "root": {"t": "Apprentice", "s": ["+10 max mana (Iron's)", "+10 max mana (Ars)"], "f": "Iron's Spells and Ars Nouveau both count."}, "core": [{"t": "Arcane Spark", "s": ["+5% magic damage"]}, {"t": "Deep Breath", "s": ["+7% max mana (Iron's)"]}, {"t": "Focus", "s": ["+5% magic damage"]}, {"t": "Source Attunement", "s": ["+7 max mana (Ars)"]}, {"t": "Steady Flow", "s": ["+7% mana regen (Iron's)"]}, {"t": "Source Flow", "s": ["+0.35 mana/s (Ars)"]}], "specs": [{"name": "Battlemage", "f": "Magic is just another weapon.", "entry": {"t": "Battlemage", "s": ["+5% magic damage", "+5% spell power (Iron's)"]}, "a": {"t": "Destruction I", "s": ["+7% magic damage"], "n": 3}, "b": {"t": "Empower I", "s": ["+7% spell power (Iron's)"], "n": 3}, "key": {"t": "Mana Siphon", "s": ["+9% spell power (Iron's)"], "perk": "Kills refill mana (Iron's Instant Mana + Ars Mana Regeneration)", "aura": "Spell Damage I (Ars) + Charged I (Iron's)"}, "ma": {"t": "Elementalist I", "s": ["+8% fire spell power (Iron's)", "+8% ice spell power (Iron's)", "+8% lightning spell power (Iron's)"], "n": 3, "end": {"t": "Elemental Fury", "s": ["+2 fire damage per hit", "+2 cold damage per hit", "+10% magic damage"]}}, "mb": {"t": "Spellblade I", "s": ["+10% magic damage", "+8% melee damage"], "n": 3, "end": {"t": "Runeblade", "s": ["+10% magic damage", "+10% melee damage", "+10% attack speed"]}}, "cap": {"t": "Archon", "s": ["+10% magic damage", "+10% spell power (Iron's)"], "perk": "Magic kills give Iron's Instant Mana and Strength I for 5 s", "aura": "Spell Damage II (Ars) + Charged II (Iron's)", "req": 16}, "trans": {"t": "Arcane Mastery I", "s": ["+12% magic damage", "+5% spell power (Iron's)"], "n": 3}}, {"name": "Scholar", "f": "A deeper well, a faster spring.", "entry": {"t": "Scholar", "s": ["+7% max mana (Iron's)", "+7 max mana (Ars)"]}, "a": {"t": "Deep Reserves I", "s": ["+7% max mana (Iron's)", "+7 max mana (Ars)"], "n": 3}, "b": {"t": "Flowing Mana I", "s": ["+7% mana regen (Iron's)", "+0.35 mana/s (Ars)"], "n": 3}, "key": {"t": "Meditation", "s": ["+7% mana regen (Iron's)", "+0.35 mana/s (Ars)"], "perk": "Crouch and stand still to regain mana fast", "aura": "Mana Regen I (Ars) + Instant Mana I (Iron's) every 10 s"}, "ma": {"t": "Archive I", "s": ["+15% max mana (Iron's)", "+20 max mana (Ars)"], "n": 3, "end": {"t": "Grand Library", "s": ["+20% max mana (Iron's)", "+30 max mana (Ars)"]}}, "mb": {"t": "Wellspring I", "s": ["+15% mana regen (Iron's)", "+0.75 mana/s (Ars)"], "n": 3, "end": {"t": "Ley Line", "s": ["+20% mana regen (Iron's)", "+1 mana/s (Ars)"]}}, "cap": {"t": "Infinite Well", "s": ["+15% max mana (Iron's)", "+15% mana regen (Iron's)"], "perk": "Iron's Instant Mana every 4 s instead of every 10 s", "aura": "Mana Regen II (Ars) + Instant Mana I (Iron's) every 4 s", "req": 16}, "trans": {"t": "Boundless I", "s": ["+10% max mana (Iron's)", "+10% mana regen (Iron's)", "+10 max mana (Ars)", "+0.35 mana/s (Ars)"], "n": 3}}, {"name": "Chronomancer", "f": "Cast sooner, cast again.", "entry": {"t": "Chronomancer", "s": ["+7% spell cooldown reduction", "+0.35 mana/s (Ars)"]}, "a": {"t": "Haste I", "s": ["+7% spell cooldown reduction", "+0.35 mana/s (Ars)"], "n": 3}, "b": {"t": "Quick Tongue I", "s": ["+7% faster casting", "+7 max mana (Ars)"], "n": 3}, "key": {"t": "Time Warp", "s": ["+7% spell cooldown reduction", "+14% faster casting"], "perk": "Magic kills give Speed II and Haste I for 5 s", "aura": "Hastened I (Iron's)"}, "ma": {"t": "Quickcast I", "s": ["+8% faster casting", "+5% spell cooldown reduction"], "n": 3, "end": {"t": "Snapcast", "s": ["+12% faster casting", "+8% spell cooldown reduction"]}}, "mb": {"t": "Timeless I", "s": ["+5% spell cooldown reduction", "+3% movement speed"], "n": 3, "end": {"t": "Unbound", "s": ["+5% spell cooldown reduction", "+25% movement while casting (Iron's)"]}}, "cap": {"t": "Paradox", "s": ["+5% spell cooldown reduction", "+8% faster casting"], "perk": "Below 30% health: Speed III and Invisibility for 4 s (2 min cooldown)", "aura": "Hastened II (Iron's)", "req": 16}, "trans": {"t": "Eternity I", "s": ["+6% faster casting", "+0.35 mana/s (Ars)"], "n": 3}}]}, {"id": "survival", "title": "Survival", "color": "#5CC060", "root": {"t": "Wanderer", "s": ["+2% movement speed"], "f": "Out there, the land is the real enemy."}, "core": [{"t": "Tough", "s": ["+1 ❤ max health"]}, {"t": "Second Breakfast", "s": ["+7% stamina (slower hunger)"]}, {"t": "Light Step", "s": ["+7% sprint speed"]}, {"t": "Soft Landing", "s": ["+7% less fall damage"]}, {"t": "Hardy", "s": ["+1 ❤ max health"]}, {"t": "Mending", "s": ["+7% natural regeneration"]}], "specs": [{"name": "Ironhide", "f": "Too stubborn to die.", "entry": {"t": "Ironhide", "s": ["+1 ❤ max health"]}, "a": {"t": "Vitality I", "s": ["+1 ❤ max health"], "n": 2}, "b": {"t": "Iron Skin I", "s": ["+4% damage resistance"], "n": 3}, "key": {"t": "Second Wind", "s": ["+8% damage resistance"], "perk": "Below 30% health: Absorption II + Regeneration II for 6 s (3 min cooldown)", "aura": "Fire Resistance I"}, "ma": {"t": "Juggernaut I", "s": ["+1 ❤ max health"], "n": 3, "end": {"t": "Colossus", "s": ["+1 ❤ max health", "+25% knockback resistance"]}}, "mb": {"t": "Stoneskin I", "s": ["+4% damage resistance", "+10% healing received"], "n": 3, "end": {"t": "Granite", "s": ["+4% damage resistance", "+10% healing received"]}}, "cap": {"t": "Undying", "s": ["+2 ❤ max health"], "perk": "Second Wind gets stronger: triggers below 40% health, gives Absorption IV, Regeneration III and Resistance II for 8 s, 2 min cooldown", "req": 15}, "trans": {"t": "Unyielding I", "s": ["+10% natural regeneration", "+3% damage resistance"], "n": 3}}, {"name": "Scout", "f": "First in, first out.", "entry": {"t": "Scout", "s": ["+7% sprint speed"]}, "a": {"t": "Fleet Foot I", "s": ["+7% sprint speed"], "n": 3}, "b": {"t": "Spring Step I", "s": ["+5% jump strength", "+7% less fall damage"], "n": 3}, "key": {"t": "Night Owl", "s": ["+7% less fall damage"], "perk": "Night vision while underground", "aura": "Jump Boost I"}, "ma": {"t": "Windrunner I", "s": ["+10% sprint speed", "+4% movement speed"], "n": 3, "end": {"t": "Mountain Goat", "s": ["+10% sprint speed", "+0.5 step height (walk up full blocks)"]}}, "mb": {"t": "Skydancer I", "s": ["+8% jump strength", "+15% less fall damage"], "n": 3, "end": {"t": "Featherweight", "s": ["+8% jump strength", "+25% less fall damage"]}}, "cap": {"t": "Sky Walker", "s": ["+5% movement speed", "+5% jump strength"], "perk": "Fall into the void and you get Levitation IV for 30 s (crouch to stop rising) and Slow Falling for 60 s", "aura": "Jump Boost II + Speed I", "req": 16}, "trans": {"t": "Wayfarer I", "s": ["+8% sprint speed", "+3% movement speed", "+5% less fall damage"], "n": 3}}, {"name": "Forager", "f": "Live off the land.", "entry": {"t": "Forager", "s": ["+7% natural regeneration"]}, "a": {"t": "Natural Healing I", "s": ["+7% natural regeneration"], "n": 3}, "b": {"t": "Iron Stomach I", "s": ["+7% stamina (slower hunger)"], "n": 3}, "key": {"t": "Hearty Appetite", "s": ["+7% stamina (slower hunger)"], "perk": "Eating gives Regeneration I for 5 s", "aura": "Water Breathing I"}, "ma": {"t": "Gourmet I", "s": ["+5% stamina (slower hunger)", "+15% faster eating"], "n": 3, "end": {"t": "Feast", "s": ["+5% stamina (slower hunger)", "+15% healing received"]}}, "mb": {"t": "Herbalist I", "s": ["+15% natural regeneration", "+8% healing received"], "n": 3, "end": {"t": "Lifebloom", "s": ["+20% natural regeneration", "+12% healing received"]}}, "cap": {"t": "Evergreen", "s": ["+15% natural regeneration", "+5% stamina (slower hunger)"], "perk": "Eating gives Regeneration II for 8 s and Absorption I for 30 s", "aura": "Water Breathing I + Dolphin’s Grace I", "req": 16}, "trans": {"t": "Bountiful I", "s": ["+10% natural regeneration", "+3% stamina (slower hunger)"], "n": 3}}]}]; const SKILLS_ES = [{"id": "combat", "title": "Combate", "color": "#E05545", "root": {"t": "Temple de luchador", "s": ["+1 armadura"], "f": "Todo guerrero arranca por algún lado."}, "core": [{"t": "Filo letal", "s": ["+5% daño cuerpo a cuerpo"]}, {"t": "Manos rápidas", "s": ["+5% velocidad de ataque"]}, {"t": "Pulso firme", "s": ["+5% daño a distancia"]}, {"t": "Ritmo de guerra", "s": ["+5% velocidad de ataque"]}, {"t": "Cuero duro", "s": ["+1 armadura"]}, {"t": "Escuela de armas", "s": ["+5% daño cuerpo a cuerpo", "+5% daño a distancia"]}], "specs": [{"name": "Berserker", "f": "Pegá más fuerte, pegá más rápido y curate en el camino.", "entry": {"t": "Berserker", "s": ["+5% daño cuerpo a cuerpo", "+5% velocidad de ataque"]}, "a": {"t": "Golpes salvajes I", "s": ["+7% daño cuerpo a cuerpo"], "n": 3}, "b": {"t": "Hambre de sangre I", "s": ["+1% robo de vida", "+5% velocidad de ataque"], "n": 3}, "key": {"t": "Sed de sangre", "s": ["+2% robo de vida"], "perk": "Cada mob que matás te da Fuerza II por 6 s y te cura 1 ❤", "aura": "Fuerza I"}, "ma": {"t": "Despedazador I", "s": ["+12% daño cuerpo a cuerpo", "+5% desgarro de armadura"], "n": 3, "end": {"t": "Verdugo", "s": ["+12% daño cuerpo a cuerpo", "+5% de la vida actual del objetivo como daño extra"]}}, "mb": {"t": "Baño de sangre I", "s": ["+2% robo de vida", "+8% velocidad de ataque"], "n": 3, "end": {"t": "Desborde", "s": ["+3% robo de vida", "+25% sobrecuración (la curación que sobra se vuelve escudo)"]}}, "cap": {"t": "Señor de la guerra", "s": ["+10% daño cuerpo a cuerpo", "+2% robo de vida"], "perk": "Cada mob que matás te da Fuerza III y Velocidad I por 8 s", "aura": "Fuerza II", "req": 16}, "trans": {"t": "Carnicería I", "s": ["+12% daño cuerpo a cuerpo", "+5% velocidad de ataque"], "n": 3}}, {"name": "Tirador", "f": "Elegí tu blanco y no le erres nunca.", "entry": {"t": "Tirador", "s": ["+5% daño a distancia", "+5% probabilidad de crítico"]}, "a": {"t": "Puntería letal I", "s": ["+7% daño a distancia"], "n": 3}, "b": {"t": "Precisión quirúrgica I", "s": ["+7% probabilidad de crítico"], "n": 3}, "key": {"t": "Marca del cazador", "s": ["+9% probabilidad de crítico"], "perk": "Tus proyectiles marcan al objetivo (brilla 8 s); los objetivos marcados reciben +15% de daño de todos", "aura": "Velocidad I"}, "ma": {"t": "Francotirador I", "s": ["+12% daño a distancia", "+10% daño crítico"], "n": 3, "end": {"t": "Disparo perforante", "s": ["+12% daño a distancia", "+5 perforación de armadura", "+25% velocidad de flecha"]}}, "mb": {"t": "Andanada I", "s": ["+10% velocidad para tensar el arco", "+8% daño de proyectiles", "+4% probabilidad de crítico"], "n": 3, "end": {"t": "Lluvia de flechas", "s": ["+15% velocidad para tensar el arco", "+6% probabilidad de crítico"]}}, "cap": {"t": "Ojo letal", "s": ["+10% daño a distancia", "+5% probabilidad de crítico"], "perk": "Tus proyectiles además dan Lentitud II y Debilidad I por 4 s; matar un mob marcado marca a todos los mobs a 8 bloques", "aura": "Velocidad II", "req": 16}, "trans": {"t": "Ojo de halcón I", "s": ["+12% daño a distancia", "+5% daño crítico"], "n": 3}}, {"name": "Guardián", "f": "Plantate y que se rompan contra vos.", "entry": {"t": "Guardián", "s": ["+1 armadura", "+1 dureza de armadura"]}, "a": {"t": "Baluarte I", "s": ["+1 armadura"], "n": 3}, "b": {"t": "Pie firme I", "s": ["+1 dureza de armadura", "+5% resistencia al empuje"], "n": 3}, "key": {"t": "Represalia", "s": ["+25% reflejo de daño", "+10% resistencia al empuje"], "perk": "Le devuelve al atacante el 25% del daño que recibís", "aura": "Resistencia I"}, "ma": {"t": "Bastión I", "s": ["+2 armadura", "+5% resistencia al daño"], "n": 3, "end": {"t": "Inamovible", "s": ["+2 armadura", "+50% resistencia al empuje"]}}, "mb": {"t": "Muro de espinas I", "s": ["+8% reflejo de daño", "+5% resistencia al daño cuerpo a cuerpo"], "n": 3, "end": {"t": "Caparazón de púas", "s": ["+11% reflejo de daño", "+2 dureza de armadura"]}}, "cap": {"t": "Inquebrantable", "s": ["+4 armadura", "+2 dureza de armadura"], "perk": "Con menos del 50% de vida: Resistencia II y Absorción I por 5 s (se recarga en 30 s)", "req": 16}, "trans": {"t": "Fortaleza I", "s": ["+2 armadura", "+1 dureza de armadura"], "n": 3}}]}, {"id": "gathering", "title": "Recolección", "color": "#E0B040", "root": {"t": "Cateador", "s": ["+1 suerte"], "f": "Mejor pesca y mejor loot en los cofres."}, "core": [{"t": "Mano de pico", "s": ["+5% velocidad de minado"]}, {"t": "Ratón de biblioteca", "s": ["+5% experiencia"]}, {"t": "Mano de hacha", "s": ["+5% velocidad con hacha"]}, {"t": "Brazos largos", "s": ["+0,3 de alcance"]}, {"t": "Mano de pala", "s": ["+5% velocidad con pala"]}, {"t": "Pulso de minero", "s": ["+5% velocidad de minado"]}], "specs": [{"name": "Minero", "f": "Cuanto más hondo cavás, más rico te hacés.", "entry": {"t": "Minero", "s": ["+5% velocidad de minado"]}, "a": {"t": "Hasta el fondo I", "s": ["+7% velocidad de minado"], "n": 3}, "b": {"t": "Largo alcance I", "s": ["+0,3 de alcance"], "n": 3}, "key": {"t": "Veta madre", "s": ["+1 Fortuna"], "perk": "15% de probabilidad de que los minerales suelten el doble", "aura": "Prisa minera I"}, "ma": {"t": "Núcleo profundo I", "s": ["+12% velocidad de minado"], "n": 3, "end": {"t": "Vetas ricas", "s": ["+12% velocidad de minado", "+1 Fortuna"], "perk": "La probabilidad de doble drop de Veta madre sube de 15% a 30%"}}, "mb": {"t": "Tunelero I", "s": ["+15% velocidad de minado", "+0,5 de alcance"], "n": 3, "end": {"t": "Perforadora", "s": ["+20% velocidad de minado", "+0,5 de alcance"]}}, "cap": {"t": "Forjador de la tierra", "s": ["+2 Fortuna", "+15% velocidad de minado"], "perk": "Los minerales sueltan mucho más (+2 Fortuna)", "aura": "Prisa minera II", "req": 16}, "trans": {"t": "Rompemontañas I", "s": ["+15% velocidad de minado"], "n": 3}}, {"name": "Hachero", "f": "Los bosques caen a tu paso.", "entry": {"t": "Hachero", "s": ["+7% velocidad con hacha"]}, "a": {"t": "Oficio maderero I", "s": ["+7% velocidad con hacha"], "n": 3}, "b": {"t": "Filo del monte I", "s": ["+7% daño con hacha"], "n": 3}, "key": {"t": "¡Cae el árbol!", "s": ["+7% daño con hacha"], "perk": "20% de probabilidad de que los troncos suelten el doble", "aura": "Fuerza I"}, "ma": {"t": "Talador I", "s": ["+15% velocidad con hacha"], "n": 3, "end": {"t": "Tala rasa", "s": ["+15% velocidad con hacha"], "perk": "La probabilidad de doble drop de ¡Cae el árbol! sube de 20% a 40%"}}, "mb": {"t": "Guerrero del monte I", "s": ["+12% daño con hacha", "+4% desgarro de armadura"], "n": 3, "end": {"t": "Partetroncos", "s": ["+15% daño con hacha", "+10% velocidad de ataque"]}}, "cap": {"t": "Señor del bosque", "s": ["+15% velocidad con hacha", "+10% daño con hacha"], "perk": "Los troncos siempre sueltan el doble", "aura": "Prisa minera II + Fuerza I", "req": 16}, "trans": {"t": "Bosque milenario I", "s": ["+12% velocidad con hacha", "+8% daño con hacha"], "n": 3}}, {"name": "Excavador", "f": "Siempre hay algo enterrado.", "entry": {"t": "Excavador", "s": ["+7% velocidad con pala"]}, "a": {"t": "Topadora I", "s": ["+7% velocidad con pala"], "n": 3}, "b": {"t": "Ojo atento I", "s": ["+7% experiencia"], "n": 3}, "key": {"t": "Cazatesoros", "s": ["+7% experiencia"], "perk": "3% de probabilidad de desenterrar un hallazgo (pedernal, arcilla, pepitas, huesos, amatista y, muy de vez en cuando, una esmeralda)", "aura": "Suerte I"}, "ma": {"t": "Escultor de tierras I", "s": ["+15% velocidad con pala", "+0,4 de alcance"], "n": 3, "end": {"t": "Zanjadora", "s": ["+20% velocidad con pala", "+0,8 de alcance"]}}, "mb": {"t": "Arqueólogo I", "s": ["+10% experiencia", "+1 suerte"], "n": 3, "end": {"t": "Yacimiento", "s": ["+10% experiencia", "+1 suerte"], "perk": "La probabilidad de hallazgo de Cazatesoros sube de 3% a 8%"}}, "cap": {"t": "Buscafortunas", "s": ["+2 suerte", "+10% experiencia"], "perk": "Los hallazgos también pueden ser diamantes, pepitas de Allthemodium o Esencia de inferium", "aura": "Suerte II", "req": 16}, "trans": {"t": "Entrañas de la tierra I", "s": ["+12% velocidad con pala", "+8% experiencia"], "n": 3}}]}, {"id": "magic", "title": "Magia", "color": "#B070F0", "root": {"t": "Aprendiz", "s": ["+10 maná máximo (Iron's)", "+10 maná máximo (Ars)"], "f": "Cuentan tanto Iron's Spells como Ars Nouveau."}, "core": [{"t": "Chispa arcana", "s": ["+5% daño mágico"]}, {"t": "Respiro hondo", "s": ["+7% maná máximo (Iron's)"]}, {"t": "Concentración", "s": ["+5% daño mágico"]}, {"t": "Sintonía de Fuente", "s": ["+7 maná máximo (Ars)"]}, {"t": "Flujo constante", "s": ["+7% regeneración de maná (Iron's)"]}, {"t": "Caudal de Fuente", "s": ["+0,35 maná/s (Ars)"]}], "specs": [{"name": "Mago de batalla", "f": "La magia es un arma más.", "entry": {"t": "Mago de batalla", "s": ["+5% daño mágico", "+5% poder de hechizos (Iron's)"]}, "a": {"t": "Destrucción I", "s": ["+7% daño mágico"], "n": 3}, "b": {"t": "Poder desatado I", "s": ["+7% poder de hechizos (Iron's)"], "n": 3}, "key": {"t": "Sifón de maná", "s": ["+9% poder de hechizos (Iron's)"], "perk": "Matar mobs te recarga el maná (Maná instantáneo de Iron's + Regeneración de maná de Ars)", "aura": "Daño de hechizo I (Ars) + Cargado I (Iron's)"}, "ma": {"t": "Elementalista I", "s": ["+8% poder de hechizos de fuego (Iron's)", "+8% poder de hechizos de hielo (Iron's)", "+8% poder de hechizos de rayo (Iron's)"], "n": 3, "end": {"t": "Furia elemental", "s": ["+2 daño de fuego por golpe", "+2 daño de frío por golpe", "+10% daño mágico"]}}, "mb": {"t": "Hoja hechizada I", "s": ["+10% daño mágico", "+8% daño cuerpo a cuerpo"], "n": 3, "end": {"t": "Filo rúnico", "s": ["+10% daño mágico", "+10% daño cuerpo a cuerpo", "+10% velocidad de ataque"]}}, "cap": {"t": "Arconte", "s": ["+10% daño mágico", "+10% poder de hechizos (Iron's)"], "perk": "Matar con magia te da Maná instantáneo (Iron's) y Fuerza I por 5 s", "aura": "Daño de hechizo II (Ars) + Cargado II (Iron's)", "req": 16}, "trans": {"t": "Maestría arcana I", "s": ["+12% daño mágico", "+5% poder de hechizos (Iron's)"], "n": 3}}, {"name": "Erudito", "f": "Un pozo más hondo, un manantial más rápido.", "entry": {"t": "Erudito", "s": ["+7% maná máximo (Iron's)", "+7 maná máximo (Ars)"]}, "a": {"t": "Reservas profundas I", "s": ["+7% maná máximo (Iron's)", "+7 maná máximo (Ars)"], "n": 3}, "b": {"t": "Río de maná I", "s": ["+7% regeneración de maná (Iron's)", "+0,35 maná/s (Ars)"], "n": 3}, "key": {"t": "Meditación", "s": ["+7% regeneración de maná (Iron's)", "+0,35 maná/s (Ars)"], "perk": "Agachate y quedate quieto para recuperar maná rápido", "aura": "Regeneración de maná I (Ars) + Maná instantáneo I (Iron's) cada 10 s"}, "ma": {"t": "Archivo prohibido I", "s": ["+15% maná máximo (Iron's)", "+20 maná máximo (Ars)"], "n": 3, "end": {"t": "Gran Biblioteca", "s": ["+20% maná máximo (Iron's)", "+30 maná máximo (Ars)"]}}, "mb": {"t": "Manantial I", "s": ["+15% regeneración de maná (Iron's)", "+0,75 maná/s (Ars)"], "n": 3, "end": {"t": "Línea ley", "s": ["+20% regeneración de maná (Iron's)", "+1 maná/s (Ars)"]}}, "cap": {"t": "Pozo infinito", "s": ["+15% maná máximo (Iron's)", "+15% regeneración de maná (Iron's)"], "perk": "Maná instantáneo (Iron's) cada 4 s en vez de cada 10 s", "aura": "Regeneración de maná II (Ars) + Maná instantáneo I (Iron's) cada 4 s", "req": 16}, "trans": {"t": "Sin límites I", "s": ["+10% maná máximo (Iron's)", "+10% regeneración de maná (Iron's)", "+10 maná máximo (Ars)", "+0,35 maná/s (Ars)"], "n": 3}}, {"name": "Cronomante", "f": "Lanzá antes, lanzá de nuevo.", "entry": {"t": "Cronomante", "s": ["+7% reducción del enfriamiento de hechizos", "+0,35 maná/s (Ars)"]}, "a": {"t": "Apuro I", "s": ["+7% reducción del enfriamiento de hechizos", "+0,35 maná/s (Ars)"], "n": 3}, "b": {"t": "Lengua suelta I", "s": ["+7% lanzamiento más rápido", "+7 maná máximo (Ars)"], "n": 3}, "key": {"t": "Distorsión temporal", "s": ["+7% reducción del enfriamiento de hechizos", "+14% lanzamiento más rápido"], "perk": "Matar con magia te da Velocidad II y Prisa minera I por 5 s", "aura": "Acelerado I (Iron's)"}, "ma": {"t": "Conjuro al toque I", "s": ["+8% lanzamiento más rápido", "+5% reducción del enfriamiento de hechizos"], "n": 3, "end": {"t": "En un chasquido", "s": ["+12% lanzamiento más rápido", "+8% reducción del enfriamiento de hechizos"]}}, "mb": {"t": "Atemporal I", "s": ["+5% reducción del enfriamiento de hechizos", "+3% velocidad de movimiento"], "n": 3, "end": {"t": "Desatado", "s": ["+5% reducción del enfriamiento de hechizos", "+25% movimiento mientras lanzás (Iron's)"]}}, "cap": {"t": "Paradoja", "s": ["+5% reducción del enfriamiento de hechizos", "+8% lanzamiento más rápido"], "perk": "Con menos del 30% de vida: Velocidad III e Invisibilidad por 4 s (se recarga en 2 min)", "aura": "Acelerado II (Iron's)", "req": 16}, "trans": {"t": "Eternidad I", "s": ["+6% lanzamiento más rápido", "+0,35 maná/s (Ars)"], "n": 3}}]}, {"id": "survival", "title": "Supervivencia", "color": "#5CC060", "root": {"t": "Trotamundos", "s": ["+2% velocidad de movimiento"], "f": "Allá afuera, el verdadero enemigo es el terreno."}, "core": [{"t": "Duro de matar", "s": ["+1 ❤ de vida máxima"]}, {"t": "Segundo desayuno", "s": ["+7% aguante (el hambre baja más lento)"]}, {"t": "Paso ligero", "s": ["+7% velocidad al correr"]}, {"t": "Aterrizaje suave", "s": ["+7% menos daño por caída"]}, {"t": "Curtido", "s": ["+1 ❤ de vida máxima"]}, {"t": "Remiendo", "s": ["+7% regeneración natural"]}], "specs": [{"name": "Coraza de hierro", "f": "Demasiado terco para morir.", "entry": {"t": "Coraza de hierro", "s": ["+1 ❤ de vida máxima"]}, "a": {"t": "Vitalidad I", "s": ["+1 ❤ de vida máxima"], "n": 2}, "b": {"t": "Piel de acero I", "s": ["+4% resistencia al daño"], "n": 3}, "key": {"t": "Segundo aire", "s": ["+8% resistencia al daño"], "perk": "Con menos del 30% de vida: Absorción II + Regeneración II por 6 s (se recarga en 3 min)", "aura": "Resistencia al fuego I"}, "ma": {"t": "Imparable I", "s": ["+1 ❤ de vida máxima"], "n": 3, "end": {"t": "Coloso", "s": ["+1 ❤ de vida máxima", "+25% resistencia al empuje"]}}, "mb": {"t": "Piel de piedra I", "s": ["+4% resistencia al daño", "+10% curación recibida"], "n": 3, "end": {"t": "Granito", "s": ["+4% resistencia al daño", "+10% curación recibida"]}}, "cap": {"t": "Inmortal", "s": ["+2 ❤ de vida máxima"], "perk": "Segundo aire se potencia: salta con menos del 40% de vida y da Absorción IV, Regeneración III y Resistencia II por 8 s (se recarga en 2 min)", "req": 15}, "trans": {"t": "Indoblegable I", "s": ["+10% regeneración natural", "+3% resistencia al daño"], "n": 3}}, {"name": "Explorador", "f": "El primero en entrar y el primero en salir.", "entry": {"t": "Explorador", "s": ["+7% velocidad al correr"]}, "a": {"t": "Pies ligeros I", "s": ["+7% velocidad al correr"], "n": 3}, "b": {"t": "Paso elástico I", "s": ["+5% fuerza de salto", "+7% menos daño por caída"], "n": 3}, "key": {"t": "Búho", "s": ["+7% menos daño por caída"], "perk": "Visión nocturna bajo tierra", "aura": "Impulso I"}, "ma": {"t": "Corredor del viento I", "s": ["+10% velocidad al correr", "+4% velocidad de movimiento"], "n": 3, "end": {"t": "Cabra montés", "s": ["+10% velocidad al correr", "+0,5 altura de paso (subís bloques enteros caminando)"]}}, "mb": {"t": "Danzante del cielo I", "s": ["+8% fuerza de salto", "+15% menos daño por caída"], "n": 3, "end": {"t": "Peso pluma", "s": ["+8% fuerza de salto", "+25% menos daño por caída"]}}, "cap": {"t": "Caminante celeste", "s": ["+5% velocidad de movimiento", "+5% fuerza de salto"], "perk": "Si caés al vacío, recibís Levitación IV por 30 s (agachate para dejar de subir) y Caída lenta por 60 s", "aura": "Impulso II + Velocidad I", "req": 16}, "trans": {"t": "Peregrino I", "s": ["+8% velocidad al correr", "+3% velocidad de movimiento", "+5% menos daño por caída"], "n": 3}}, {"name": "Buscavidas", "f": "Viví de lo que da la tierra.", "entry": {"t": "Buscavidas", "s": ["+7% regeneración natural"]}, "a": {"t": "Curación natural I", "s": ["+7% regeneración natural"], "n": 3}, "b": {"t": "Estómago de hierro I", "s": ["+7% aguante (el hambre baja más lento)"], "n": 3}, "key": {"t": "Buen diente", "s": ["+7% aguante (el hambre baja más lento)"], "perk": "Comer te da Regeneración I por 5 s", "aura": "Respiración acuática I"}, "ma": {"t": "Gourmet I", "s": ["+5% aguante (el hambre baja más lento)", "+15% comer más rápido"], "n": 3, "end": {"t": "Asado completo", "s": ["+5% aguante (el hambre baja más lento)", "+15% curación recibida"]}}, "mb": {"t": "Herbolario I", "s": ["+15% regeneración natural", "+8% curación recibida"], "n": 3, "end": {"t": "Flor de vida", "s": ["+20% regeneración natural", "+12% curación recibida"]}}, "cap": {"t": "Siempreverde", "s": ["+15% regeneración natural", "+5% aguante (el hambre baja más lento)"], "perk": "Comer te da Regeneración II por 8 s y Absorción I por 30 s", "aura": "Respiración acuática I + Gracia de delfín I", "req": 16}, "trans": {"t": "Abundancia I", "s": ["+10% regeneración natural", "+3% aguante (el hambre baja más lento)"], "n": 3}}]}];
+const BOSSES = [["Sirok, the Sandworm", 1, "Sandworm Nest, in deserts.", "He circles under the sand nearby and bursts out on his own; hit him only while he is above the sand. Tip: an Explorer's Compass finds every boss structure in this chapter."], ["Skor, the Yeti", 1, "Yeti Hideout, in snowy plains.", "He is frozen in ice: break a plain Ice block near him (not Packed or Blue Ice)."], ["Maze Mother", 1, "The Ice Maze (frozen oceans).", "Spawns there on its own; explore the maze."], ["Captain Cornelia", 1, "The Ice Maze (frozen oceans).", "Loot a Shell Horn from a frozen pirate ship, then use it near water in the maze."], ["Ashlord, the Infernal Dragon", 1, "Dragon Tower, in plains, jungles, swamps and savannas.", "Fight up through the guards and get close to the Boss Spawner at the top."], ["Helvar, the Underworld Knight", 1, "Underworld Arena, under the Nether Wastes and Soul Sand Valleys.", "Open the arena door with an Underworld Arena Key (from the arena's rare chests, trial spawners, Soul Skeletons and Wither Knights)."], ["The Dead King", 1, "The Catacombs, underground in the Overworld. A Wayward Compass points there.", "He waits at the end of the catacombs."], ["Echo of Tyros", 1, "The Lost Citadel, in the Nether.", "Use a Cinderous Soulcaller next to the Cinderous Soul Rune."], ["Nerakyss, the Kraken", 1, "A pirate ship in deep oceans.", "Get close to the ship's front, kill the 3 pirates, then fire the ship's cannons at the Kraken."], ["The Wither", 2, "", "Three skulls, soul sand, and a safe place to fight."], ["Night Lich", 2, "Lich Tower, in cold biomes.", "Every 50 undead you kill drops a Soul Star (throw it to find the tower). Put Soul Stars in the altars at the top."], ["Obsidilith", 2, "Obsidilith Arena, in the End.", "Put an Eye of Ender in each Obsidian Altar."], ["Nether Gauntlet", 2, "Gauntlet Arena, underground in the Nether.", "It wakes when you get close."], ["Void Blossom", 2, "Deep underground in the Overworld. Void Lilies point toward it.", "It wakes when you get close."], ["The Ender Dragon", 2, "", "The classic."], ["Netherite Monstrosity", 2, "Soul Forge, in the Nether.", "It sleeps in the lava; hit it to wake it up."], ["Ignis", 2, "Burning Arena, in the Nether Wastes.", "Place Burning Ashes on the Altar of Fire."], ["Ender Guardian", 2, "Ruined Citadel, in the End's outer islands.", "It appears when you get close to the Altar of Void."], ["Ancient Remnant", 3, "Cursed Pyramid, in deserts.", "Brush the suspicious sand inside the pyramid to wake it."], ["Scylla", 3, "The Acropolis, in warm oceans.", "Right-click her to wake her."], ["Maledictus", 3, "Frosted Prison, in snowy plains.", "Right-click the Cursed Tombstone (it needs a while to charge)."], ["The Leviathan", 3, "Sunken City, in deep oceans.", "Place an Abyssal Sacrifice on the Altar of Abyss."], ["The Harbinger", 3, "Ancient Factory, underground in the Overworld.", "Right-click it with a Nether Star."]]; // [name, bonus tier, where, how]
+// [item, amount, chance %] from tools/gen_loot.py (COMMON / RARE)
+const LOOT_COMMON = [["Inferium Essence","4-12",15],["Warp Scroll","1",12],["Return Scroll","1",12],["Prosperity Shard","2-6",12],
+  ["Andesite Alloy","4-8",12],["Source Gem","2-4",9],["Arcane Essence","1-3",9],["Experience Nugget (Create)","3-8",9]];
+const LOOT_RARE = [["Warp Stone","1",1],["Allthemodium Nugget","1-3",1],["Upgrade Orb (Iron's Spells)","1",0.7],["Grains of Infinity","1-2",0.7],
+  ["1k ME Storage Component","1",0.7],["Infused Alloy","1-2",0.7],["Precision Mechanism","1",0.7],["Basic Capacitor (Ender IO)","1-2",0.7],
+  ["Blank Data Model","1",0.7],["Dielectric Paste","2-4",0.7],["Crimson Iron Ingot","1-3",0.7],["4k ME Storage Component","1",0.3],
+  ["Reinforced Alloy","1",0.3],["Speed Upgrade (Mekanism)","1",0.3],["Energy Upgrade (Mekanism)","1",0.3],
+  ["Double-Layer Capacitor","1",0.3],["Azure Silver Ingot","1-3",0.3]];
+// [command, what it does] — what non-ops can use (Commands Sheet minus kubejs/server_scripts/command_blocker.js)
+const CMDS = [
+  ["Pack", [["/tpa <player>","Ask to teleport to a friend (costs XP levels, see above)."],["/tpaccept, /tpdeny","Accept or refuse the latest teleport request."],
+    ["/respec <tree>","Refund every point in one skill tree, free."]]],
+  ["Teams and claims", [["/ftbteams party create <name>","Make a party; then invite, leave, info and list under the same command. Same as the Teams screen in your inventory."],
+    ["/ftbteams msg <text>","Chat with your party only."],
+    ["/ftbchunks claim, unclaim, load, unload, info","Claim or force-load the chunk you stand in (alias /chunks). The M map does the same by dragging."]]],
+  ["Chat", [["/msg <player> <text>","Private message (also /tell, /w)."],["/me <text>","Action message (* you do something)."],
+    ["/list","Who's online."],["/help","Every command you can use."]]],
+  ["Fun", [["/random roll <range>","Roll a random number, e.g. /random roll 1..6."],["/moonlight roll","Roll dice."]]],
+  ["Mods", [["/ftbquests open_book","Open the quest book."],["/jm waypoint","Create or share JourneyMap waypoints."],
+    ["/compactmachines eject","Get out of a Compact Machine room if you're stuck. /compactmachines rooms lists yours."],
+    ["/minecolonies home, colony, citizens, whereami","Colony info (short: /mc)."],
+    ["/excessive-utilities grid","Your Excessive Utilities GP power grid."],["/ftbbackups3 time","When the next server backup runs."],
+    ["/foodlist size","How many different foods you've eaten (Spice of Life gives extra hearts)."],
+    ["/carryon clear","Drop whatever you're carrying if you get stuck holding it."],
+    ["/ars-light on|off","Turn Ars Nouveau's light from held torches on or off for yourself."],
+    ["/buildinggadgets2 redprints","Manage saved Building Gadgets copy-paste templates."],
+    ["/computercraft help, queue","CC: Tweaked help."],["/ftbultimine config","Your own Ultimine settings."]]]
+];
+
+// Spanish versions of the guide data (session 11). Keep in step with the English arrays above.
+const BOSSES_ES = [["Sirok, el Gusano de Arena", 1, "El Nido del Gusano de Arena, en desiertos.", "Da vueltas bajo la arena cerca y sale solo; pegale solo cuando está afuera. Tip: la Brújula de exploración encuentra todas las estructuras de bosses de este capítulo."],
+  ["Skor, el Yeti", 1, "El Escondite del Yeti, en llanuras nevadas.", "Está congelado en hielo: rompé un bloque de hielo común cerca de él (no hielo compacto ni azul)."],
+  ["Madre del laberinto", 1, "El Laberinto de Hielo (océanos congelados).", "Spawnea ahí sola; explorá el laberinto."],
+  ["Capitana Cornelia", 1, "El Laberinto de Hielo (océanos congelados).", "Looteá un Cuerno de concha de un barco pirata congelado y usalo cerca del agua en el laberinto."],
+  ["Ashlord, el Dragón Infernal", 1, "La Torre del Dragón, en llanuras, junglas, pantanos y sabanas.", "Subí peleando contra los guardias y acercate al spawner del boss arriba de todo."],
+  ["Helvar, el Caballero del Inframundo", 1, "La Arena del Inframundo, bajo los Páramos del Nether y los Valles de Arena de Almas.", "Abrí la puerta de la arena con una Underworld Arena Key (sale de los cofres raros de la arena, los trial spawners, los Soul Skeletons y los Wither Knights)."],
+  ["El Rey Muerto", 1, "Las Catacumbas, bajo tierra en el Overworld. La Brújula Descarriada apunta hacia ahí.", "Te espera al final de las catacumbas."],
+  ["Eco de Tyros", 1, "La Ciudadela Perdida, en el Nether.", "Usá un Cinderous Soulcaller al lado de la Cinderous Soul Rune."],
+  ["Nerakyss, el Kraken", 1, "Un barco pirata en océanos profundos.", "Acercate a la proa, matá a los 3 piratas y después disparale al Kraken con los cañones del barco."],
+  ["El Wither", 2, "", "Tres calaveras, arena de almas y un lugar seguro para pelear."],
+  ["Night Lich", 2, "La Torre del Lich, en biomas fríos.", "Cada 50 no-muertos que matás dropeás una Soul Star (tirala para encontrar la torre). Poné Soul Stars en los altares de arriba."],
+  ["Obsidilith", 2, "La Arena del Obsidilith, en el End.", "Poné un Ojo de ender en cada Altar de Obsidiana."],
+  ["Nether Gauntlet", 2, "La Arena del Gauntlet, bajo tierra en el Nether.", "Se despierta cuando te acercás."],
+  ["Void Blossom", 2, "Bien abajo en el subsuelo del Overworld. Los Void Lilies apuntan hacia ella.", "Se despierta cuando te acercás."],
+  ["El Dragón del End", 2, "", "El clásico."],
+  ["Monstrosidad de Netherita", 2, "La Forja de Almas, en el Nether.", "Duerme en la lava; pegale para despertarla."],
+  ["Ignis", 2, "La Arena Ardiente, en los Páramos del Nether.", "Poné Cenizas ardientes en el Altar de Fuego."],
+  ["Guardián Ender", 2, "La Ciudadela en Ruinas, en las islas exteriores del End.", "Aparece cuando te acercás al Altar del Vacío."],
+  ["Ancient Remnant", 3, "La Pirámide Maldita, en desiertos.", "Cepillá la arena sospechosa dentro de la pirámide para despertarlo."],
+  ["Scylla", 3, "La Acrópolis, en océanos cálidos.", "Hacele clic derecho para despertarla."],
+  ["Maledictus", 3, "La Prisión Helada, en llanuras nevadas.", "Hacé clic derecho en la Lápida Maldita (tarda un rato en cargarse)."],
+  ["El Leviatán", 3, "La Ciudad Hundida, en océanos profundos.", "Poné un Abyssal Sacrifice en el Altar del Abismo."],
+  ["El Heraldo", 3, "La Fábrica Antigua, bajo tierra en el Overworld.", "Hacele clic derecho con una Estrella del Nether."]];
+const LOOT_COMMON_ES = [["Esencia de inferium","4-12",15],["Warp en Pergamino (Waystones)","1",12],["Pergamino para volver","1",12],["Fragmento de prosperidad","2-6",12],
+  ["Aleación de andesita","4-8",12],["Gema fuente","2-4",9],["Esencia Arcana","1-3",9],["Pepita de experiencia (Create)","3-8",9]];
+const LOOT_RARE_ES = [["Warp Stone","1",1],["Allthemodium Nugget","1-3",1],["Orbe de mejora (Iron's Spells)","1",0.7],["Grains of Infinity","1-2",0.7],
+  ["1k ME Componente de Almacenamiento","1",0.7],["Aleación Infusionada","1-2",0.7],["Mecanismo de precisión","1",0.7],["Basic Capacitor (Ender IO)","1-2",0.7],
+  ["Blank Data Model","1",0.7],["Dielectric Paste","2-4",0.7],["Crimson Iron Ingot","1-3",0.7],["4k ME Componente de Almacenamiento","1",0.3],
+  ["Aleación reforzada","1",0.3],["Mejora de velocidad (Mekanism)","1",0.3],["Mejora de energía (Mekanism)","1",0.3],
+  ["Double-Layer Capacitor","1",0.3],["Azure Silver Ingot","1-3",0.3]];
+const CMDS_ES = [
+  ["Del pack", [["/tpa <jugador>","Pedí teletransportarte hasta un amigo (cuesta niveles de XP, ver arriba)."],["/tpaccept, /tpdeny","Aceptá o rechazá el último pedido de teletransporte."],
+    ["/respec <árbol>","Te devuelve todos los puntos de un árbol de habilidades, gratis (combat, gathering, magic o survival)."]]],
+  ["Equipos y chunks", [["/ftbteams party create <nombre>","Armá un grupo; invite, leave, info y list van en el mismo comando. Es lo mismo que la pantalla Teams de tu inventario."],
+    ["/ftbteams msg <texto>","Chat solo con tu grupo."],
+    ["/ftbchunks claim, unclaim, load, unload, info","Reclamá o forzá la carga del chunk donde estás parado (alias /chunks). El mapa de la M hace lo mismo arrastrando."]]],
+  ["Chat", [["/msg <jugador> <texto>","Mensaje privado (también /tell, /w)."],["/me <texto>","Mensaje de acción (* hacés algo)."],
+    ["/list","Quién está conectado."],["/help","Todos los comandos que podés usar."]]],
+  ["Para divertirse", [["/random roll <rango>","Tirá un número al azar, por ejemplo /random roll 1..6."],["/moonlight roll","Tirá dados."]]],
+  ["Mods", [["/ftbquests open_book","Abrí el libro de quests."],["/jm waypoint","Creá o compartí waypoints de JourneyMap."],
+    ["/compactmachines eject","Salí de una sala de Compact Machine si quedaste trabado. /compactmachines rooms lista las tuyas."],
+    ["/minecolonies home, colony, citizens, whereami","Info de la colonia (corto: /mc)."],
+    ["/excessive-utilities grid","Tu red de energía GP de Excessive Utilities."],["/ftbbackups3 time","Cuándo es el próximo backup del server."],
+    ["/foodlist size","Cuántas comidas distintas comiste (Spice of Life da corazones extra)."],
+    ["/carryon clear","Soltá lo que estés cargando si quedaste trabado con eso."],
+    ["/ars-light on|off","Prendé o apagá la luz de antorchas en mano de Ars Nouveau, solo para vos."],
+    ["/buildinggadgets2 redprints","Manejá las plantillas guardadas de copiar y pegar de Building Gadgets."],
+    ["/computercraft help, queue","Ayuda de CC: Tweaked."],["/ftbultimine config","Tu propia configuración de Ultimine."]]]
+];
+// UI words used by the guide renderers
+const UI = {
+  en: {tier: "Tier", root: "Root", entry: "Entry", nodes: "nodes", each: "each", then: "then", or: "or", always: "Always on", stats: "Stats",
+       cost2: "costs 2 points", mastery: "Mastery (pick one branch)", ascendant: "Ascendant", cost3: "costs 3 points",
+       needs: n => `needs ${n} points spent in this tree`, numeral: / I$/},
+  es: {tier: "Nivel", root: "Raíz", entry: "Entrada", nodes: "nodos", each: "cada uno", then: "y después", or: "o", always: "Siempre activo", stats: "Stats",
+       cost2: "cuesta 2 puntos", mastery: "Maestría (elegí una rama)", ascendant: "Ascendente", cost3: "cuesta 3 puntos",
+       needs: n => `requiere ${n} puntos gastados en este árbol`, numeral: / I$/}
+};
+
+const pct = v => (v < 1 ? v.toFixed(1) : v) + "%";
+const DATA = {en: {SKILLS, BOSSES, LOOT_COMMON, LOOT_RARE, CMDS},
+              es: {SKILLS: SKILLS_ES, BOSSES: BOSSES_ES, LOOT_COMMON: LOOT_COMMON_ES, LOOT_RARE: LOOT_RARE_ES, CMDS: CMDS_ES}};
+// Each guide page exists twice (<div lang="en"> / <div lang="es">) with the same element IDs; each copy is filled with its own data.
+function renderGuides(lang){
+  const D = DATA[lang], U = UI[lang], box = id => document.querySelector(`div[lang="${lang}"] #${id}`);
+  const pc = v => lang === "es" ? pct(v).replace(".", ",") : pct(v);
+  const lootRow = ([i,a,c]) => `<tr><td>${esc(i)}</td><td class="n">${a}</td><td class="n">${pc(c)}</td></tr>`;
+  box("loot-common").innerHTML = D.LOOT_COMMON.map(lootRow).join("");
+  box("loot-rare").innerHTML = D.LOOT_RARE.map(lootRow).join("");
+  box("boss-rows").innerHTML = D.BOSSES.map(([n,t,w,h]) =>
+    `<tr><td><b>${esc(n)}</b></td><td><span class="tier t${t}">${U.tier} ${t}</span></td><td>${esc(w || "—")}</td><td>${esc(h)}</td></tr>`).join("");
+  box("cmd-rows").innerHTML = D.CMDS.map(([g, rows]) =>
+    `<tr><th colspan="2">${g}</th></tr>` + rows.map(([c,d]) => `<tr><td><code>${esc(c)}</code></td><td>${esc(d)}</td></tr>`).join("")).join("");
+  const stats = n => esc(n.s.join(", "));
+  const node = n => `<span class="node"><b>${esc(n.t)}</b>: ${stats(n)}</span>`;
+  const lane = l => `<div><b>${esc(l.t.replace(U.numeral, ""))}</b> (${l.n} ${U.nodes}): ${stats(l)} ${U.each}</div>`;
+  const branch = m => `<div><b>${esc(m.t.replace(U.numeral, ""))}</b> (${m.n} ${U.nodes}): ${stats(m)} ${U.each}, ${U.then} <b>${esc(m.end.t)}</b>: ${m.end.perk ? "✦ " + esc(m.end.perk) + ", " : ""}${stats(m.end)}</div>`;
+  box("tree-toc").innerHTML = D.SKILLS.map(t => `<a href="#skills-${t.id}">${esc(t.title)}</a>`).join("");
+  box("trees").innerHTML = D.SKILLS.map(t => `<section class="tree" id="skills-${t.id}">
+  <header><h3>${esc(t.title)}</h3><span>${U.root}: <b>${esc(t.root.t)}</b> (${stats(t.root)}). ${esc(t.root.f || "")}</span></header>
+  <div class="core">${t.core.map(node).join("")}</div>
+  <div class="specs">${t.specs.map(s => `<div class="spec">
+    <h4>${esc(s.name)}</h4><p class="fl">${esc(s.f)}</p>
+    <p class="st"><b>${U.entry}:</b> ${stats(s.entry)}</p>
+    <div class="lanes">${lane(s.a)}<div class="or">${U.or}</div>${lane(s.b)}</div>
+    <div class="key"><h5>✦ ${esc(s.key.t)}</h5>
+      <p>${esc(s.key.perk)}</p>
+      <p><b>${U.always}:</b> ${esc(s.key.aura)}</p>
+      <p><b>${U.stats}:</b> ${stats(s.key)} · ${U.cost2}</p></div>
+    <p class="mtier">${U.mastery}</p>
+    <div class="lanes">${branch(s.ma)}<div class="or">${U.or}</div>${branch(s.mb)}</div>
+    <div class="key cap"><h5>✦ ${esc(s.cap.t)} (${U.ascendant})</h5>
+      <p>${esc(s.cap.perk)}</p>
+      ${s.cap.aura ? `<p><b>${U.always}:</b> ${esc(s.cap.aura)}</p>` : ""}
+      <p><b>${U.stats}:</b> ${stats(s.cap)} · ${U.cost3} · ${U.needs(s.cap.req)}</p></div>
+    <div class="lanes">${lane(s.trans)}</div>
+  </div>`).join("")}</div>
+</section>`).join("");
+}
+["en", "es"].forEach(renderGuides);
+
+// ---- Pages: #home (default), #mods (or #mod-<slug>), #skills, #quests, #loot, #commands; "#quests-bosses" opens the tab, then scrolls ----
+const PAGES = ["home","mods","skills","quests","loot","commands"];
+function route(){
+  const h = location.hash.slice(1);
+  const page = h.startsWith("mod-") ? "mods" : PAGES.includes(h.split("-")[0]) ? h.split("-")[0] : "home";
+  PAGES.forEach(p => $("p-" + p).hidden = p !== page);
+  document.querySelectorAll(".nav a").forEach(a =>
+    a.getAttribute("href") === "#" + page ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  const el = h.includes("-") && !h.startsWith("mod-")
+    ? document.querySelector(`div[lang="${LANG}"] [id="${CSS.escape(h)}"]`) || document.getElementById(h) : null;
+  if (el) el.scrollIntoView();
+  else if (!h.startsWith("mod-")) window.scrollTo(0, 0);
+  focusHash();
+}
+// ---- Language: English / Spanish (guide tabs and home; the mod list stays English). Remembered per browser; Spanish is the default. ----
+let LANG = "";
+try { LANG = localStorage.getItem("ssk-lang") || ""; } catch (e) {}
+if (LANG !== "en" && LANG !== "es") LANG = "es";   // Spanish by default (user, 2026-12-18); the button switches and is remembered
+function setLang(l){
+  LANG = l;
+  document.documentElement.lang = l;
+  $("langbtn").textContent = l === "es" ? "English" : "Español";
+  try { localStorage.setItem("ssk-lang", l); } catch (e) {}
+}
+$("langbtn").addEventListener("click", () => { setLang(LANG === "es" ? "en" : "es"); route(); });
+setLang(LANG);
+window.addEventListener("hashchange", route);
+route();
+</script>
+</body>
+</html>

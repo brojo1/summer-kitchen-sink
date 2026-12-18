@@ -2,7 +2,6 @@
 HANDOFF.md
 README.md
 tools/
-wiki/
 mods-modrinth.txt
 mods-curseforge.txt
 mods-sides.txt
@@ -18,3 +17,6 @@ packwiz-installer-bootstrap.jar
 
 # Collapsible Groups was removed 2026-12-16; its generated group files stay here (tools/gen_jei_groups.py) but are not served.
 config/collapsiblegroups/
+
+# The website (GitHub Pages): the wiki and the Prism download are public on purpose (2026-12-18)
+!downloads/*.zip

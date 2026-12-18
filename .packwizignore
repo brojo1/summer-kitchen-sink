@@ -22,3 +22,7 @@ config/collapsiblegroups/
 # Git / GitHub Pages files (2026-12-18)
 .gitignore
 .nojekyll
+
+# Website files (GitHub Pages), not part of the pack (2026-12-18)
+/index.html
+downloads/
