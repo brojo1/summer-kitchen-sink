@@ -2534,12 +2534,12 @@ metafile = true
 
 [[files]]
 file = "mods/mekanism-additions.pw.toml"
-hash = "086e5173f9d4dd76196a67e6604b5787b5f17312a6c3db49b1651fe2d972fe16"
+hash = "c05acee9513dd19f732833a22605f34cb652822990c67e74077e729913c79ca9"
 metafile = true
 
 [[files]]
 file = "mods/mekanism-generators.pw.toml"
-hash = "0ec2ceb5602df266d2e07bdc0bc409cdd3d325a6b5136554787779cdf8057a27"
+hash = "ea216db4f83ab5b784865c18848f928235f2a9e2e3a73171de73f7ae672cc7e9"
 metafile = true
 
 [[files]]
@@ -2548,8 +2548,18 @@ hash = "1ae2201a9318f0812587573e893dd525470276aa379fa0413265a82830658267"
 metafile = true
 
 [[files]]
+file = "mods/mekanism-tools.pw.toml"
+hash = "c015d5962f213e02a3629ada95a6b3f90cd70ce0c5eb019b0e8ac15e44ba44fa"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-weapons.pw.toml"
+hash = "a203b584c63c2e1abe232056fb79b61adc9c9b0188403e473c0f2dc1fbe60c05"
+metafile = true
+
+[[files]]
 file = "mods/mekanism.pw.toml"
-hash = "290b13afab94146d1159d821b73c8c98f5299b4df75fd28e826f9fd409e9bb40"
+hash = "22a4a8dafa79977f3459968c593fea7bc466c386e718b8bf6ca91a26f4b93909"
 metafile = true
 
 [[files]]
