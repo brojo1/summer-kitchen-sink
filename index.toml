@@ -50,7 +50,7 @@ hash = "1c04a06721638a3b6d5bce26eaa2037ea0b8baf8ef927808b5dcb84d5c3aa776"
 
 [[files]]
 file = "config/ftbbackups3-server.snbt"
-hash = "da10d12cb07e9b8e53ba1cf11cd924d24f65e8220b88f5ee0f0669651963532a"
+hash = "71c4541592266dd728ede379d0a62a6eefc6de0f6c4b9038a2c72a94337e48ea"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -2544,7 +2544,7 @@ metafile = true
 
 [[files]]
 file = "mods/mekanism-more-machine.pw.toml"
-hash = "1ae2201a9318f0812587573e893dd525470276aa379fa0413265a82830658267"
+hash = "f93cafd24d51249795186e294a6478599bb81231c505a3cd41c299e4bf22cd13"
 metafile = true
 
 [[files]]
